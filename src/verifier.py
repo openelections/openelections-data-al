@@ -99,9 +99,12 @@ class Verifier(object):
 		r'^(?:'
 		r'Public Service Commission(?:er)?(?:,? Place(?: No\.?)? \d+)?'
 		r'|Proposed Statewide Amendment(?: (?:One|Two|\d+))?'
+		r'|Local Amendment(?: (?:One|Two|\d+))?'
 		r'|(?=.*\bFire District\b).*'
 		r'|State (?:Democratic|Republican) Exec(?:utive)? Comm(?:ittee)?.*'
 		r'|(?:Circuit|District) Court Judge\b.*'
+		r'|Court Of (?:Civil|Criminal) Appeals Judge.*'
+		r'|Associate Justice Of The Supreme Court.*'
 		r'|(?=.*\bCounty\b)(?=.*\b(?:Sheriff|Coroner|Revenue Commissioner|Property Tax Commissioner|Commission|Board of Education|School Board|School District|Executive Committee|Superintendent|Chairman)\b).*'
 		r')$',
 		re.IGNORECASE)
@@ -279,7 +282,11 @@ class Verifier(object):
 
 	def verifyParty(self, row):
 		if self.showPartiesError:
-			if row['candidate'] not in Verifier.pseudocandidates and not row['party']:
+			# Constitutional-amendment results use Yes/No candidates with no
+			# party; pseudocandidates (Write-ins, etc.) are exempted above.
+			if row['candidate'] not in Verifier.pseudocandidates \
+					and row['candidate'] not in ('Yes', 'No') \
+					and not row['party']:
 				self.printError("Party missing", row)
 
 	def verifyVotes(self, row):
@@ -289,7 +296,7 @@ class Verifier(object):
 			self.printError("Vote count must be greater than or equal to zero", row)
 
 	def verifyRowIsUnique(self, row):
-		rowTuple = tuple(row[col] for col in Verifier.uniqueRowIDSet)
+		rowTuple = tuple(row[col] for col in self.uniqueRowIDSet)
 
 		if rowTuple in self.uniqueRowIDs:
 			self.printError("Line is duplicated (original line {})".format(self.uniqueRowIDs[rowTuple]), row)
@@ -328,6 +335,9 @@ class SpecialPrecinctVerifier(Verifier):
 
 
 class PrimaryVerifier(Verifier):
+	# Same county-level column set as GeneralVerifier (see its comment).
+	uniqueRowIDSet = Verifier.uniqueRowIDSet - set(['precinct'])
+
 	def requiredColumns(self):
 		return Verifier.requiredColumnSet - set(['precinct'])
 
@@ -336,6 +346,10 @@ class PrimaryVerifier(Verifier):
 
 
 class GeneralVerifier(Verifier):
+	# County-level files have no precinct column; the row-uniqueness check
+	# must drop it too (uniqueRowIDSet is read off the base class).
+	uniqueRowIDSet = Verifier.uniqueRowIDSet - set(['precinct'])
+
 	def requiredColumns(self):
 		return Verifier.requiredColumnSet - set(['precinct'])
 
