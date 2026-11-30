@@ -1,0 +1,2443 @@
+county,precinct,office,district,party,candidate,votes
+Henry,ABBEVILLE 1ST BAPT CH,Registered Voters,,,Registered Voters - Total,0
+Henry,ABSENTEE,Registered Voters,,,Registered Voters - Total,0
+Henry,BALKUM BAPTIST CH,Registered Voters,,,Registered Voters - Total,0
+Henry,EDWIN METHODIST CH,Registered Voters,,,Registered Voters - Total,0
+Henry,GREATER SHILOH BAPT,Registered Voters,,,Registered Voters - Total,0
+Henry,HALEBURG CITY HALL,Registered Voters,,,Registered Voters - Total,0
+Henry,HEADLAND METHODIST,Registered Voters,,,Registered Voters - Total,0
+Henry,JACKSON'S CHAPEL CH,Registered Voters,,,Registered Voters - Total,0
+Henry,JUDSON BAPT CH,Registered Voters,,,Registered Voters - Total,0
+Henry,NEWVILLE SENIOR CTR,Registered Voters,,,Registered Voters - Total,0
+Henry,OLD ZION BAPTIST CH,Registered Voters,,,Registered Voters - Total,0
+Henry,PROVISIONAL,Registered Voters,,,Registered Voters - Total,3
+Henry,SARDIS BAPT CH-NORTH,Registered Voters,,,Registered Voters - Total,0
+Henry,SARDIS BAPT CH-SOUTH,Registered Voters,,,Registered Voters - Total,0
+Henry,SHORTERVILLE BAPT CH,Registered Voters,,,Registered Voters - Total,0
+Henry,UNION FREEWILL BAPT,Registered Voters,,,Registered Voters - Total,0
+Henry,ABBEVILLE 1ST BAPT CH,Ballots Cast,,,Ballots Cast - Total,912
+Henry,ABSENTEE,Ballots Cast,,,Ballots Cast - Total,160
+Henry,BALKUM BAPTIST CH,Ballots Cast,,,Ballots Cast - Total,287
+Henry,EDWIN METHODIST CH,Ballots Cast,,,Ballots Cast - Total,149
+Henry,GREATER SHILOH BAPT,Ballots Cast,,,Ballots Cast - Total,986
+Henry,HALEBURG CITY HALL,Ballots Cast,,,Ballots Cast - Total,181
+Henry,HEADLAND METHODIST,Ballots Cast,,,Ballots Cast - Total,1600
+Henry,JACKSON'S CHAPEL CH,Ballots Cast,,,Ballots Cast - Total,317
+Henry,JUDSON BAPT CH,Ballots Cast,,,Ballots Cast - Total,715
+Henry,NEWVILLE SENIOR CTR,Ballots Cast,,,Ballots Cast - Total,575
+Henry,OLD ZION BAPTIST CH,Ballots Cast,,,Ballots Cast - Total,192
+Henry,PROVISIONAL,Ballots Cast,,,Ballots Cast - Total,3
+Henry,SARDIS BAPT CH-NORTH,Ballots Cast,,,Ballots Cast - Total,169
+Henry,SARDIS BAPT CH-SOUTH,Ballots Cast,,,Ballots Cast - Total,278
+Henry,SHORTERVILLE BAPT CH,Ballots Cast,,,Ballots Cast - Total,141
+Henry,UNION FREEWILL BAPT,Ballots Cast,,,Ballots Cast - Total,175
+Henry,ABBEVILLE 1ST BAPT CH,Ballots Cast,,,Ballots Cast - Total,0
+Henry,ABSENTEE,Ballots Cast,,,Ballots Cast - Total,0
+Henry,BALKUM BAPTIST CH,Ballots Cast,,,Ballots Cast - Total,0
+Henry,EDWIN METHODIST CH,Ballots Cast,,,Ballots Cast - Total,0
+Henry,GREATER SHILOH BAPT,Ballots Cast,,,Ballots Cast - Total,0
+Henry,HALEBURG CITY HALL,Ballots Cast,,,Ballots Cast - Total,0
+Henry,HEADLAND METHODIST,Ballots Cast,,,Ballots Cast - Total,0
+Henry,JACKSON'S CHAPEL CH,Ballots Cast,,,Ballots Cast - Total,0
+Henry,JUDSON BAPT CH,Ballots Cast,,,Ballots Cast - Total,0
+Henry,NEWVILLE SENIOR CTR,Ballots Cast,,,Ballots Cast - Total,0
+Henry,OLD ZION BAPTIST CH,Ballots Cast,,,Ballots Cast - Total,0
+Henry,PROVISIONAL,Ballots Cast,,,Ballots Cast - Total,0
+Henry,SARDIS BAPT CH-NORTH,Ballots Cast,,,Ballots Cast - Total,0
+Henry,SARDIS BAPT CH-SOUTH,Ballots Cast,,,Ballots Cast - Total,0
+Henry,SHORTERVILLE BAPT CH,Ballots Cast,,,Ballots Cast - Total,0
+Henry,UNION FREEWILL BAPT,Ballots Cast,,,Ballots Cast - Total,0
+Henry,ABBEVILLE 1ST BAPT CH,Straight Party,,DEM,Alabama Democratic Party,351
+Henry,ABSENTEE,Straight Party,,DEM,Alabama Democratic Party,41
+Henry,BALKUM BAPTIST CH,Straight Party,,DEM,Alabama Democratic Party,18
+Henry,EDWIN METHODIST CH,Straight Party,,DEM,Alabama Democratic Party,44
+Henry,GREATER SHILOH BAPT,Straight Party,,DEM,Alabama Democratic Party,317
+Henry,HALEBURG CITY HALL,Straight Party,,DEM,Alabama Democratic Party,21
+Henry,HEADLAND METHODIST,Straight Party,,DEM,Alabama Democratic Party,173
+Henry,JACKSON'S CHAPEL CH,Straight Party,,DEM,Alabama Democratic Party,119
+Henry,JUDSON BAPT CH,Straight Party,,DEM,Alabama Democratic Party,107
+Henry,NEWVILLE SENIOR CTR,Straight Party,,DEM,Alabama Democratic Party,189
+Henry,OLD ZION BAPTIST CH,Straight Party,,DEM,Alabama Democratic Party,42
+Henry,PROVISIONAL,Straight Party,,DEM,Alabama Democratic Party,2
+Henry,SARDIS BAPT CH-NORTH,Straight Party,,DEM,Alabama Democratic Party,62
+Henry,SARDIS BAPT CH-SOUTH,Straight Party,,DEM,Alabama Democratic Party,20
+Henry,SHORTERVILLE BAPT CH,Straight Party,,DEM,Alabama Democratic Party,57
+Henry,UNION FREEWILL BAPT,Straight Party,,DEM,Alabama Democratic Party,34
+Henry,ABBEVILLE 1ST BAPT CH,Straight Party,,REP,Alabama Republican Party,283
+Henry,ABSENTEE,Straight Party,,REP,Alabama Republican Party,59
+Henry,BALKUM BAPTIST CH,Straight Party,,REP,Alabama Republican Party,177
+Henry,EDWIN METHODIST CH,Straight Party,,REP,Alabama Republican Party,57
+Henry,GREATER SHILOH BAPT,Straight Party,,REP,Alabama Republican Party,385
+Henry,HALEBURG CITY HALL,Straight Party,,REP,Alabama Republican Party,117
+Henry,HEADLAND METHODIST,Straight Party,,REP,Alabama Republican Party,833
+Henry,JACKSON'S CHAPEL CH,Straight Party,,REP,Alabama Republican Party,107
+Henry,JUDSON BAPT CH,Straight Party,,REP,Alabama Republican Party,434
+Henry,NEWVILLE SENIOR CTR,Straight Party,,REP,Alabama Republican Party,233
+Henry,OLD ZION BAPTIST CH,Straight Party,,REP,Alabama Republican Party,92
+Henry,PROVISIONAL,Straight Party,,REP,Alabama Republican Party,1
+Henry,SARDIS BAPT CH-NORTH,Straight Party,,REP,Alabama Republican Party,54
+Henry,SARDIS BAPT CH-SOUTH,Straight Party,,REP,Alabama Republican Party,187
+Henry,SHORTERVILLE BAPT CH,Straight Party,,REP,Alabama Republican Party,53
+Henry,UNION FREEWILL BAPT,Straight Party,,REP,Alabama Republican Party,80
+Henry,ABBEVILLE 1ST BAPT CH,Straight Party,,,Over Votes,0
+Henry,ABSENTEE,Straight Party,,,Over Votes,0
+Henry,BALKUM BAPTIST CH,Straight Party,,,Over Votes,0
+Henry,EDWIN METHODIST CH,Straight Party,,,Over Votes,0
+Henry,GREATER SHILOH BAPT,Straight Party,,,Over Votes,0
+Henry,HALEBURG CITY HALL,Straight Party,,,Over Votes,0
+Henry,HEADLAND METHODIST,Straight Party,,,Over Votes,0
+Henry,JACKSON'S CHAPEL CH,Straight Party,,,Over Votes,0
+Henry,JUDSON BAPT CH,Straight Party,,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,Straight Party,,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,Straight Party,,,Over Votes,0
+Henry,PROVISIONAL,Straight Party,,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,Straight Party,,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,Straight Party,,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,Straight Party,,,Over Votes,0
+Henry,UNION FREEWILL BAPT,Straight Party,,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,Straight Party,,,Under Votes,278
+Henry,ABSENTEE,Straight Party,,,Under Votes,60
+Henry,BALKUM BAPTIST CH,Straight Party,,,Under Votes,92
+Henry,EDWIN METHODIST CH,Straight Party,,,Under Votes,48
+Henry,GREATER SHILOH BAPT,Straight Party,,,Under Votes,284
+Henry,HALEBURG CITY HALL,Straight Party,,,Under Votes,43
+Henry,HEADLAND METHODIST,Straight Party,,,Under Votes,594
+Henry,JACKSON'S CHAPEL CH,Straight Party,,,Under Votes,91
+Henry,JUDSON BAPT CH,Straight Party,,,Under Votes,174
+Henry,NEWVILLE SENIOR CTR,Straight Party,,,Under Votes,153
+Henry,OLD ZION BAPTIST CH,Straight Party,,,Under Votes,58
+Henry,PROVISIONAL,Straight Party,,,Under Votes,0
+Henry,SARDIS BAPT CH-NORTH,Straight Party,,,Under Votes,53
+Henry,SARDIS BAPT CH-SOUTH,Straight Party,,,Under Votes,71
+Henry,SHORTERVILLE BAPT CH,Straight Party,,,Under Votes,31
+Henry,UNION FREEWILL BAPT,Straight Party,,,Under Votes,61
+Henry,ABBEVILLE 1ST BAPT CH,Governor,,DEM,Doug Jones,461
+Henry,ABSENTEE,Governor,,DEM,Doug Jones,67
+Henry,BALKUM BAPTIST CH,Governor,,DEM,Doug Jones,34
+Henry,EDWIN METHODIST CH,Governor,,DEM,Doug Jones,56
+Henry,GREATER SHILOH BAPT,Governor,,DEM,Doug Jones,408
+Henry,HALEBURG CITY HALL,Governor,,DEM,Doug Jones,27
+Henry,HEADLAND METHODIST,Governor,,DEM,Doug Jones,337
+Henry,JACKSON'S CHAPEL CH,Governor,,DEM,Doug Jones,147
+Henry,JUDSON BAPT CH,Governor,,DEM,Doug Jones,147
+Henry,NEWVILLE SENIOR CTR,Governor,,DEM,Doug Jones,239
+Henry,OLD ZION BAPTIST CH,Governor,,DEM,Doug Jones,68
+Henry,PROVISIONAL,Governor,,DEM,Doug Jones,2
+Henry,SARDIS BAPT CH-NORTH,Governor,,DEM,Doug Jones,78
+Henry,SARDIS BAPT CH-SOUTH,Governor,,DEM,Doug Jones,40
+Henry,SHORTERVILLE BAPT CH,Governor,,DEM,Doug Jones,66
+Henry,UNION FREEWILL BAPT,Governor,,DEM,Doug Jones,47
+Henry,ABBEVILLE 1ST BAPT CH,Governor,,REP,Tommy Tuberville,447
+Henry,ABSENTEE,Governor,,REP,Tommy Tuberville,93
+Henry,BALKUM BAPTIST CH,Governor,,REP,Tommy Tuberville,249
+Henry,EDWIN METHODIST CH,Governor,,REP,Tommy Tuberville,90
+Henry,GREATER SHILOH BAPT,Governor,,REP,Tommy Tuberville,568
+Henry,HALEBURG CITY HALL,Governor,,REP,Tommy Tuberville,151
+Henry,HEADLAND METHODIST,Governor,,REP,Tommy Tuberville,1251
+Henry,JACKSON'S CHAPEL CH,Governor,,REP,Tommy Tuberville,169
+Henry,JUDSON BAPT CH,Governor,,REP,Tommy Tuberville,564
+Henry,NEWVILLE SENIOR CTR,Governor,,REP,Tommy Tuberville,332
+Henry,OLD ZION BAPTIST CH,Governor,,REP,Tommy Tuberville,124
+Henry,PROVISIONAL,Governor,,REP,Tommy Tuberville,1
+Henry,SARDIS BAPT CH-NORTH,Governor,,REP,Tommy Tuberville,91
+Henry,SARDIS BAPT CH-SOUTH,Governor,,REP,Tommy Tuberville,234
+Henry,SHORTERVILLE BAPT CH,Governor,,REP,Tommy Tuberville,75
+Henry,UNION FREEWILL BAPT,Governor,,REP,Tommy Tuberville,128
+Henry,ABBEVILLE 1ST BAPT CH,Governor,,NON,Write-ins,1
+Henry,ABSENTEE,Governor,,NON,Write-ins,0
+Henry,BALKUM BAPTIST CH,Governor,,NON,Write-ins,1
+Henry,EDWIN METHODIST CH,Governor,,NON,Write-ins,2
+Henry,GREATER SHILOH BAPT,Governor,,NON,Write-ins,5
+Henry,HALEBURG CITY HALL,Governor,,NON,Write-ins,0
+Henry,HEADLAND METHODIST,Governor,,NON,Write-ins,4
+Henry,JACKSON'S CHAPEL CH,Governor,,NON,Write-ins,0
+Henry,JUDSON BAPT CH,Governor,,NON,Write-ins,1
+Henry,NEWVILLE SENIOR CTR,Governor,,NON,Write-ins,0
+Henry,OLD ZION BAPTIST CH,Governor,,NON,Write-ins,0
+Henry,PROVISIONAL,Governor,,NON,Write-ins,0
+Henry,SARDIS BAPT CH-NORTH,Governor,,NON,Write-ins,0
+Henry,SARDIS BAPT CH-SOUTH,Governor,,NON,Write-ins,2
+Henry,SHORTERVILLE BAPT CH,Governor,,NON,Write-ins,0
+Henry,UNION FREEWILL BAPT,Governor,,NON,Write-ins,0
+Henry,ABBEVILLE 1ST BAPT CH,Governor,,,Over Votes,0
+Henry,ABSENTEE,Governor,,,Over Votes,0
+Henry,BALKUM BAPTIST CH,Governor,,,Over Votes,0
+Henry,EDWIN METHODIST CH,Governor,,,Over Votes,0
+Henry,GREATER SHILOH BAPT,Governor,,,Over Votes,1
+Henry,HALEBURG CITY HALL,Governor,,,Over Votes,0
+Henry,HEADLAND METHODIST,Governor,,,Over Votes,0
+Henry,JACKSON'S CHAPEL CH,Governor,,,Over Votes,0
+Henry,JUDSON BAPT CH,Governor,,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,Governor,,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,Governor,,,Over Votes,0
+Henry,PROVISIONAL,Governor,,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,Governor,,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,Governor,,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,Governor,,,Over Votes,0
+Henry,UNION FREEWILL BAPT,Governor,,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,Governor,,,Under Votes,3
+Henry,ABSENTEE,Governor,,,Under Votes,0
+Henry,BALKUM BAPTIST CH,Governor,,,Under Votes,3
+Henry,EDWIN METHODIST CH,Governor,,,Under Votes,1
+Henry,GREATER SHILOH BAPT,Governor,,,Under Votes,4
+Henry,HALEBURG CITY HALL,Governor,,,Under Votes,3
+Henry,HEADLAND METHODIST,Governor,,,Under Votes,8
+Henry,JACKSON'S CHAPEL CH,Governor,,,Under Votes,1
+Henry,JUDSON BAPT CH,Governor,,,Under Votes,3
+Henry,NEWVILLE SENIOR CTR,Governor,,,Under Votes,4
+Henry,OLD ZION BAPTIST CH,Governor,,,Under Votes,0
+Henry,PROVISIONAL,Governor,,,Under Votes,0
+Henry,SARDIS BAPT CH-NORTH,Governor,,,Under Votes,0
+Henry,SARDIS BAPT CH-SOUTH,Governor,,,Under Votes,2
+Henry,SHORTERVILLE BAPT CH,Governor,,,Under Votes,0
+Henry,UNION FREEWILL BAPT,Governor,,,Under Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,Lieutenant Governor,,DEM,Phillip Ensler,441
+Henry,ABSENTEE,Lieutenant Governor,,DEM,Phillip Ensler,64
+Henry,BALKUM BAPTIST CH,Lieutenant Governor,,DEM,Phillip Ensler,25
+Henry,EDWIN METHODIST CH,Lieutenant Governor,,DEM,Phillip Ensler,53
+Henry,GREATER SHILOH BAPT,Lieutenant Governor,,DEM,Phillip Ensler,385
+Henry,HALEBURG CITY HALL,Lieutenant Governor,,DEM,Phillip Ensler,25
+Henry,HEADLAND METHODIST,Lieutenant Governor,,DEM,Phillip Ensler,294
+Henry,JACKSON'S CHAPEL CH,Lieutenant Governor,,DEM,Phillip Ensler,143
+Henry,JUDSON BAPT CH,Lieutenant Governor,,DEM,Phillip Ensler,137
+Henry,NEWVILLE SENIOR CTR,Lieutenant Governor,,DEM,Phillip Ensler,230
+Henry,OLD ZION BAPTIST CH,Lieutenant Governor,,DEM,Phillip Ensler,65
+Henry,PROVISIONAL,Lieutenant Governor,,DEM,Phillip Ensler,2
+Henry,SARDIS BAPT CH-NORTH,Lieutenant Governor,,DEM,Phillip Ensler,75
+Henry,SARDIS BAPT CH-SOUTH,Lieutenant Governor,,DEM,Phillip Ensler,33
+Henry,SHORTERVILLE BAPT CH,Lieutenant Governor,,DEM,Phillip Ensler,65
+Henry,UNION FREEWILL BAPT,Lieutenant Governor,,DEM,Phillip Ensler,40
+Henry,ABBEVILLE 1ST BAPT CH,Lieutenant Governor,,REP,John Wahl,465
+Henry,ABSENTEE,Lieutenant Governor,,REP,John Wahl,93
+Henry,BALKUM BAPTIST CH,Lieutenant Governor,,REP,John Wahl,258
+Henry,EDWIN METHODIST CH,Lieutenant Governor,,REP,John Wahl,93
+Henry,GREATER SHILOH BAPT,Lieutenant Governor,,REP,John Wahl,590
+Henry,HALEBURG CITY HALL,Lieutenant Governor,,REP,John Wahl,154
+Henry,HEADLAND METHODIST,Lieutenant Governor,,REP,John Wahl,1289
+Henry,JACKSON'S CHAPEL CH,Lieutenant Governor,,REP,John Wahl,172
+Henry,JUDSON BAPT CH,Lieutenant Governor,,REP,John Wahl,573
+Henry,NEWVILLE SENIOR CTR,Lieutenant Governor,,REP,John Wahl,341
+Henry,OLD ZION BAPTIST CH,Lieutenant Governor,,REP,John Wahl,127
+Henry,PROVISIONAL,Lieutenant Governor,,REP,John Wahl,1
+Henry,SARDIS BAPT CH-NORTH,Lieutenant Governor,,REP,John Wahl,93
+Henry,SARDIS BAPT CH-SOUTH,Lieutenant Governor,,REP,John Wahl,242
+Henry,SHORTERVILLE BAPT CH,Lieutenant Governor,,REP,John Wahl,76
+Henry,UNION FREEWILL BAPT,Lieutenant Governor,,REP,John Wahl,133
+Henry,ABBEVILLE 1ST BAPT CH,Lieutenant Governor,,NON,Write-ins,1
+Henry,ABSENTEE,Lieutenant Governor,,NON,Write-ins,0
+Henry,BALKUM BAPTIST CH,Lieutenant Governor,,NON,Write-ins,1
+Henry,EDWIN METHODIST CH,Lieutenant Governor,,NON,Write-ins,1
+Henry,GREATER SHILOH BAPT,Lieutenant Governor,,NON,Write-ins,0
+Henry,HALEBURG CITY HALL,Lieutenant Governor,,NON,Write-ins,0
+Henry,HEADLAND METHODIST,Lieutenant Governor,,NON,Write-ins,1
+Henry,JACKSON'S CHAPEL CH,Lieutenant Governor,,NON,Write-ins,0
+Henry,JUDSON BAPT CH,Lieutenant Governor,,NON,Write-ins,1
+Henry,NEWVILLE SENIOR CTR,Lieutenant Governor,,NON,Write-ins,0
+Henry,OLD ZION BAPTIST CH,Lieutenant Governor,,NON,Write-ins,0
+Henry,PROVISIONAL,Lieutenant Governor,,NON,Write-ins,0
+Henry,SARDIS BAPT CH-NORTH,Lieutenant Governor,,NON,Write-ins,0
+Henry,SARDIS BAPT CH-SOUTH,Lieutenant Governor,,NON,Write-ins,0
+Henry,SHORTERVILLE BAPT CH,Lieutenant Governor,,NON,Write-ins,0
+Henry,UNION FREEWILL BAPT,Lieutenant Governor,,NON,Write-ins,0
+Henry,ABBEVILLE 1ST BAPT CH,Lieutenant Governor,,,Over Votes,1
+Henry,ABSENTEE,Lieutenant Governor,,,Over Votes,0
+Henry,BALKUM BAPTIST CH,Lieutenant Governor,,,Over Votes,0
+Henry,EDWIN METHODIST CH,Lieutenant Governor,,,Over Votes,0
+Henry,GREATER SHILOH BAPT,Lieutenant Governor,,,Over Votes,0
+Henry,HALEBURG CITY HALL,Lieutenant Governor,,,Over Votes,0
+Henry,HEADLAND METHODIST,Lieutenant Governor,,,Over Votes,0
+Henry,JACKSON'S CHAPEL CH,Lieutenant Governor,,,Over Votes,0
+Henry,JUDSON BAPT CH,Lieutenant Governor,,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,Lieutenant Governor,,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,Lieutenant Governor,,,Over Votes,0
+Henry,PROVISIONAL,Lieutenant Governor,,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,Lieutenant Governor,,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,Lieutenant Governor,,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,Lieutenant Governor,,,Over Votes,0
+Henry,UNION FREEWILL BAPT,Lieutenant Governor,,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,Lieutenant Governor,,,Under Votes,4
+Henry,ABSENTEE,Lieutenant Governor,,,Under Votes,3
+Henry,BALKUM BAPTIST CH,Lieutenant Governor,,,Under Votes,3
+Henry,EDWIN METHODIST CH,Lieutenant Governor,,,Under Votes,2
+Henry,GREATER SHILOH BAPT,Lieutenant Governor,,,Under Votes,11
+Henry,HALEBURG CITY HALL,Lieutenant Governor,,,Under Votes,2
+Henry,HEADLAND METHODIST,Lieutenant Governor,,,Under Votes,16
+Henry,JACKSON'S CHAPEL CH,Lieutenant Governor,,,Under Votes,2
+Henry,JUDSON BAPT CH,Lieutenant Governor,,,Under Votes,4
+Henry,NEWVILLE SENIOR CTR,Lieutenant Governor,,,Under Votes,4
+Henry,OLD ZION BAPTIST CH,Lieutenant Governor,,,Under Votes,0
+Henry,PROVISIONAL,Lieutenant Governor,,,Under Votes,0
+Henry,SARDIS BAPT CH-NORTH,Lieutenant Governor,,,Under Votes,1
+Henry,SARDIS BAPT CH-SOUTH,Lieutenant Governor,,,Under Votes,3
+Henry,SHORTERVILLE BAPT CH,Lieutenant Governor,,,Under Votes,0
+Henry,UNION FREEWILL BAPT,Lieutenant Governor,,,Under Votes,2
+Henry,ABBEVILLE 1ST BAPT CH,U.S. Senate,,DEM,Everett Wess,438
+Henry,ABSENTEE,U.S. Senate,,DEM,Everett Wess,62
+Henry,BALKUM BAPTIST CH,U.S. Senate,,DEM,Everett Wess,27
+Henry,EDWIN METHODIST CH,U.S. Senate,,DEM,Everett Wess,54
+Henry,GREATER SHILOH BAPT,U.S. Senate,,DEM,Everett Wess,385
+Henry,HALEBURG CITY HALL,U.S. Senate,,DEM,Everett Wess,24
+Henry,HEADLAND METHODIST,U.S. Senate,,DEM,Everett Wess,287
+Henry,JACKSON'S CHAPEL CH,U.S. Senate,,DEM,Everett Wess,140
+Henry,JUDSON BAPT CH,U.S. Senate,,DEM,Everett Wess,133
+Henry,NEWVILLE SENIOR CTR,U.S. Senate,,DEM,Everett Wess,226
+Henry,OLD ZION BAPTIST CH,U.S. Senate,,DEM,Everett Wess,62
+Henry,PROVISIONAL,U.S. Senate,,DEM,Everett Wess,2
+Henry,SARDIS BAPT CH-NORTH,U.S. Senate,,DEM,Everett Wess,78
+Henry,SARDIS BAPT CH-SOUTH,U.S. Senate,,DEM,Everett Wess,35
+Henry,SHORTERVILLE BAPT CH,U.S. Senate,,DEM,Everett Wess,64
+Henry,UNION FREEWILL BAPT,U.S. Senate,,DEM,Everett Wess,42
+Henry,ABBEVILLE 1ST BAPT CH,U.S. Senate,,REP,Barry Moore,470
+Henry,ABSENTEE,U.S. Senate,,REP,Barry Moore,96
+Henry,BALKUM BAPTIST CH,U.S. Senate,,REP,Barry Moore,257
+Henry,EDWIN METHODIST CH,U.S. Senate,,REP,Barry Moore,93
+Henry,GREATER SHILOH BAPT,U.S. Senate,,REP,Barry Moore,598
+Henry,HALEBURG CITY HALL,U.S. Senate,,REP,Barry Moore,155
+Henry,HEADLAND METHODIST,U.S. Senate,,REP,Barry Moore,1304
+Henry,JACKSON'S CHAPEL CH,U.S. Senate,,REP,Barry Moore,176
+Henry,JUDSON BAPT CH,U.S. Senate,,REP,Barry Moore,581
+Henry,NEWVILLE SENIOR CTR,U.S. Senate,,REP,Barry Moore,343
+Henry,OLD ZION BAPTIST CH,U.S. Senate,,REP,Barry Moore,128
+Henry,PROVISIONAL,U.S. Senate,,REP,Barry Moore,1
+Henry,SARDIS BAPT CH-NORTH,U.S. Senate,,REP,Barry Moore,91
+Henry,SARDIS BAPT CH-SOUTH,U.S. Senate,,REP,Barry Moore,242
+Henry,SHORTERVILLE BAPT CH,U.S. Senate,,REP,Barry Moore,77
+Henry,UNION FREEWILL BAPT,U.S. Senate,,REP,Barry Moore,133
+Henry,ABBEVILLE 1ST BAPT CH,U.S. Senate,,NON,Write-ins,1
+Henry,ABSENTEE,U.S. Senate,,NON,Write-ins,1
+Henry,BALKUM BAPTIST CH,U.S. Senate,,NON,Write-ins,1
+Henry,EDWIN METHODIST CH,U.S. Senate,,NON,Write-ins,1
+Henry,GREATER SHILOH BAPT,U.S. Senate,,NON,Write-ins,0
+Henry,HALEBURG CITY HALL,U.S. Senate,,NON,Write-ins,0
+Henry,HEADLAND METHODIST,U.S. Senate,,NON,Write-ins,2
+Henry,JACKSON'S CHAPEL CH,U.S. Senate,,NON,Write-ins,0
+Henry,JUDSON BAPT CH,U.S. Senate,,NON,Write-ins,0
+Henry,NEWVILLE SENIOR CTR,U.S. Senate,,NON,Write-ins,0
+Henry,OLD ZION BAPTIST CH,U.S. Senate,,NON,Write-ins,0
+Henry,PROVISIONAL,U.S. Senate,,NON,Write-ins,0
+Henry,SARDIS BAPT CH-NORTH,U.S. Senate,,NON,Write-ins,0
+Henry,SARDIS BAPT CH-SOUTH,U.S. Senate,,NON,Write-ins,0
+Henry,SHORTERVILLE BAPT CH,U.S. Senate,,NON,Write-ins,0
+Henry,UNION FREEWILL BAPT,U.S. Senate,,NON,Write-ins,0
+Henry,ABBEVILLE 1ST BAPT CH,U.S. Senate,,,Over Votes,0
+Henry,ABSENTEE,U.S. Senate,,,Over Votes,0
+Henry,BALKUM BAPTIST CH,U.S. Senate,,,Over Votes,0
+Henry,EDWIN METHODIST CH,U.S. Senate,,,Over Votes,0
+Henry,GREATER SHILOH BAPT,U.S. Senate,,,Over Votes,0
+Henry,HALEBURG CITY HALL,U.S. Senate,,,Over Votes,0
+Henry,HEADLAND METHODIST,U.S. Senate,,,Over Votes,0
+Henry,JACKSON'S CHAPEL CH,U.S. Senate,,,Over Votes,0
+Henry,JUDSON BAPT CH,U.S. Senate,,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,U.S. Senate,,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,U.S. Senate,,,Over Votes,0
+Henry,PROVISIONAL,U.S. Senate,,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,U.S. Senate,,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,U.S. Senate,,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,U.S. Senate,,,Over Votes,0
+Henry,UNION FREEWILL BAPT,U.S. Senate,,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,U.S. Senate,,,Under Votes,3
+Henry,ABSENTEE,U.S. Senate,,,Under Votes,1
+Henry,BALKUM BAPTIST CH,U.S. Senate,,,Under Votes,2
+Henry,EDWIN METHODIST CH,U.S. Senate,,,Under Votes,1
+Henry,GREATER SHILOH BAPT,U.S. Senate,,,Under Votes,3
+Henry,HALEBURG CITY HALL,U.S. Senate,,,Under Votes,2
+Henry,HEADLAND METHODIST,U.S. Senate,,,Under Votes,7
+Henry,JACKSON'S CHAPEL CH,U.S. Senate,,,Under Votes,1
+Henry,JUDSON BAPT CH,U.S. Senate,,,Under Votes,1
+Henry,NEWVILLE SENIOR CTR,U.S. Senate,,,Under Votes,6
+Henry,OLD ZION BAPTIST CH,U.S. Senate,,,Under Votes,2
+Henry,PROVISIONAL,U.S. Senate,,,Under Votes,0
+Henry,SARDIS BAPT CH-NORTH,U.S. Senate,,,Under Votes,0
+Henry,SARDIS BAPT CH-SOUTH,U.S. Senate,,,Under Votes,1
+Henry,SHORTERVILLE BAPT CH,U.S. Senate,,,Under Votes,0
+Henry,UNION FREEWILL BAPT,U.S. Senate,,,Under Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,U.S. House,2,DEM,Shomari C. Figures,455
+Henry,ABSENTEE,U.S. House,2,DEM,Shomari C. Figures,65
+Henry,BALKUM BAPTIST CH,U.S. House,2,DEM,Shomari C. Figures,28
+Henry,EDWIN METHODIST CH,U.S. House,2,DEM,Shomari C. Figures,57
+Henry,GREATER SHILOH BAPT,U.S. House,2,DEM,Shomari C. Figures,401
+Henry,HALEBURG CITY HALL,U.S. House,2,DEM,Shomari C. Figures,26
+Henry,HEADLAND METHODIST,U.S. House,2,DEM,Shomari C. Figures,308
+Henry,JACKSON'S CHAPEL CH,U.S. House,2,DEM,Shomari C. Figures,145
+Henry,JUDSON BAPT CH,U.S. House,2,DEM,Shomari C. Figures,139
+Henry,NEWVILLE SENIOR CTR,U.S. House,2,DEM,Shomari C. Figures,238
+Henry,OLD ZION BAPTIST CH,U.S. House,2,DEM,Shomari C. Figures,65
+Henry,PROVISIONAL,U.S. House,2,DEM,Shomari C. Figures,2
+Henry,SARDIS BAPT CH-NORTH,U.S. House,2,DEM,Shomari C. Figures,79
+Henry,SARDIS BAPT CH-SOUTH,U.S. House,2,DEM,Shomari C. Figures,38
+Henry,SHORTERVILLE BAPT CH,U.S. House,2,DEM,Shomari C. Figures,65
+Henry,UNION FREEWILL BAPT,U.S. House,2,DEM,Shomari C. Figures,45
+Henry,ABBEVILLE 1ST BAPT CH,U.S. House,2,REP,Rhett Marques,452
+Henry,ABSENTEE,U.S. House,2,REP,Rhett Marques,94
+Henry,BALKUM BAPTIST CH,U.S. House,2,REP,Rhett Marques,252
+Henry,EDWIN METHODIST CH,U.S. House,2,REP,Rhett Marques,91
+Henry,GREATER SHILOH BAPT,U.S. House,2,REP,Rhett Marques,580
+Henry,HALEBURG CITY HALL,U.S. House,2,REP,Rhett Marques,153
+Henry,HEADLAND METHODIST,U.S. House,2,REP,Rhett Marques,1281
+Henry,JACKSON'S CHAPEL CH,U.S. House,2,REP,Rhett Marques,170
+Henry,JUDSON BAPT CH,U.S. House,2,REP,Rhett Marques,571
+Henry,NEWVILLE SENIOR CTR,U.S. House,2,REP,Rhett Marques,331
+Henry,OLD ZION BAPTIST CH,U.S. House,2,REP,Rhett Marques,123
+Henry,PROVISIONAL,U.S. House,2,REP,Rhett Marques,1
+Henry,SARDIS BAPT CH-NORTH,U.S. House,2,REP,Rhett Marques,90
+Henry,SARDIS BAPT CH-SOUTH,U.S. House,2,REP,Rhett Marques,239
+Henry,SHORTERVILLE BAPT CH,U.S. House,2,REP,Rhett Marques,75
+Henry,UNION FREEWILL BAPT,U.S. House,2,REP,Rhett Marques,128
+Henry,ABBEVILLE 1ST BAPT CH,U.S. House,2,NON,Write-ins,2
+Henry,ABSENTEE,U.S. House,2,NON,Write-ins,0
+Henry,BALKUM BAPTIST CH,U.S. House,2,NON,Write-ins,2
+Henry,EDWIN METHODIST CH,U.S. House,2,NON,Write-ins,0
+Henry,GREATER SHILOH BAPT,U.S. House,2,NON,Write-ins,1
+Henry,HALEBURG CITY HALL,U.S. House,2,NON,Write-ins,0
+Henry,HEADLAND METHODIST,U.S. House,2,NON,Write-ins,2
+Henry,JACKSON'S CHAPEL CH,U.S. House,2,NON,Write-ins,0
+Henry,JUDSON BAPT CH,U.S. House,2,NON,Write-ins,2
+Henry,NEWVILLE SENIOR CTR,U.S. House,2,NON,Write-ins,0
+Henry,OLD ZION BAPTIST CH,U.S. House,2,NON,Write-ins,2
+Henry,PROVISIONAL,U.S. House,2,NON,Write-ins,0
+Henry,SARDIS BAPT CH-NORTH,U.S. House,2,NON,Write-ins,0
+Henry,SARDIS BAPT CH-SOUTH,U.S. House,2,NON,Write-ins,0
+Henry,SHORTERVILLE BAPT CH,U.S. House,2,NON,Write-ins,0
+Henry,UNION FREEWILL BAPT,U.S. House,2,NON,Write-ins,0
+Henry,ABBEVILLE 1ST BAPT CH,U.S. House,2,,Over Votes,0
+Henry,ABSENTEE,U.S. House,2,,Over Votes,0
+Henry,BALKUM BAPTIST CH,U.S. House,2,,Over Votes,0
+Henry,EDWIN METHODIST CH,U.S. House,2,,Over Votes,0
+Henry,GREATER SHILOH BAPT,U.S. House,2,,Over Votes,0
+Henry,HALEBURG CITY HALL,U.S. House,2,,Over Votes,0
+Henry,HEADLAND METHODIST,U.S. House,2,,Over Votes,0
+Henry,JACKSON'S CHAPEL CH,U.S. House,2,,Over Votes,0
+Henry,JUDSON BAPT CH,U.S. House,2,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,U.S. House,2,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,U.S. House,2,,Over Votes,0
+Henry,PROVISIONAL,U.S. House,2,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,U.S. House,2,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,U.S. House,2,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,U.S. House,2,,Over Votes,0
+Henry,UNION FREEWILL BAPT,U.S. House,2,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,U.S. House,2,,Under Votes,3
+Henry,ABSENTEE,U.S. House,2,,Under Votes,1
+Henry,BALKUM BAPTIST CH,U.S. House,2,,Under Votes,5
+Henry,EDWIN METHODIST CH,U.S. House,2,,Under Votes,1
+Henry,GREATER SHILOH BAPT,U.S. House,2,,Under Votes,4
+Henry,HALEBURG CITY HALL,U.S. House,2,,Under Votes,2
+Henry,HEADLAND METHODIST,U.S. House,2,,Under Votes,9
+Henry,JACKSON'S CHAPEL CH,U.S. House,2,,Under Votes,2
+Henry,JUDSON BAPT CH,U.S. House,2,,Under Votes,3
+Henry,NEWVILLE SENIOR CTR,U.S. House,2,,Under Votes,6
+Henry,OLD ZION BAPTIST CH,U.S. House,2,,Under Votes,2
+Henry,PROVISIONAL,U.S. House,2,,Under Votes,0
+Henry,SARDIS BAPT CH-NORTH,U.S. House,2,,Under Votes,0
+Henry,SARDIS BAPT CH-SOUTH,U.S. House,2,,Under Votes,1
+Henry,SHORTERVILLE BAPT CH,U.S. House,2,,Under Votes,1
+Henry,UNION FREEWILL BAPT,U.S. House,2,,Under Votes,2
+Henry,ABBEVILLE 1ST BAPT CH,Attorney General,,DEM,Jeff McLaughlin,435
+Henry,ABSENTEE,Attorney General,,DEM,Jeff McLaughlin,65
+Henry,BALKUM BAPTIST CH,Attorney General,,DEM,Jeff McLaughlin,28
+Henry,EDWIN METHODIST CH,Attorney General,,DEM,Jeff McLaughlin,57
+Henry,GREATER SHILOH BAPT,Attorney General,,DEM,Jeff McLaughlin,388
+Henry,HALEBURG CITY HALL,Attorney General,,DEM,Jeff McLaughlin,25
+Henry,HEADLAND METHODIST,Attorney General,,DEM,Jeff McLaughlin,281
+Henry,JACKSON'S CHAPEL CH,Attorney General,,DEM,Jeff McLaughlin,142
+Henry,JUDSON BAPT CH,Attorney General,,DEM,Jeff McLaughlin,134
+Henry,NEWVILLE SENIOR CTR,Attorney General,,DEM,Jeff McLaughlin,226
+Henry,OLD ZION BAPTIST CH,Attorney General,,DEM,Jeff McLaughlin,63
+Henry,PROVISIONAL,Attorney General,,DEM,Jeff McLaughlin,2
+Henry,SARDIS BAPT CH-NORTH,Attorney General,,DEM,Jeff McLaughlin,74
+Henry,SARDIS BAPT CH-SOUTH,Attorney General,,DEM,Jeff McLaughlin,34
+Henry,SHORTERVILLE BAPT CH,Attorney General,,DEM,Jeff McLaughlin,64
+Henry,UNION FREEWILL BAPT,Attorney General,,DEM,Jeff McLaughlin,42
+Henry,ABBEVILLE 1ST BAPT CH,Attorney General,,REP,Katherine Robertson,472
+Henry,ABSENTEE,Attorney General,,REP,Katherine Robertson,94
+Henry,BALKUM BAPTIST CH,Attorney General,,REP,Katherine Robertson,256
+Henry,EDWIN METHODIST CH,Attorney General,,REP,Katherine Robertson,91
+Henry,GREATER SHILOH BAPT,Attorney General,,REP,Katherine Robertson,592
+Henry,HALEBURG CITY HALL,Attorney General,,REP,Katherine Robertson,154
+Henry,HEADLAND METHODIST,Attorney General,,REP,Katherine Robertson,1303
+Henry,JACKSON'S CHAPEL CH,Attorney General,,REP,Katherine Robertson,173
+Henry,JUDSON BAPT CH,Attorney General,,REP,Katherine Robertson,574
+Henry,NEWVILLE SENIOR CTR,Attorney General,,REP,Katherine Robertson,344
+Henry,OLD ZION BAPTIST CH,Attorney General,,REP,Katherine Robertson,127
+Henry,PROVISIONAL,Attorney General,,REP,Katherine Robertson,1
+Henry,SARDIS BAPT CH-NORTH,Attorney General,,REP,Katherine Robertson,93
+Henry,SARDIS BAPT CH-SOUTH,Attorney General,,REP,Katherine Robertson,241
+Henry,SHORTERVILLE BAPT CH,Attorney General,,REP,Katherine Robertson,76
+Henry,UNION FREEWILL BAPT,Attorney General,,REP,Katherine Robertson,129
+Henry,ABBEVILLE 1ST BAPT CH,Attorney General,,NON,Write-ins,0
+Henry,ABSENTEE,Attorney General,,NON,Write-ins,0
+Henry,BALKUM BAPTIST CH,Attorney General,,NON,Write-ins,1
+Henry,EDWIN METHODIST CH,Attorney General,,NON,Write-ins,0
+Henry,GREATER SHILOH BAPT,Attorney General,,NON,Write-ins,0
+Henry,HALEBURG CITY HALL,Attorney General,,NON,Write-ins,1
+Henry,HEADLAND METHODIST,Attorney General,,NON,Write-ins,1
+Henry,JACKSON'S CHAPEL CH,Attorney General,,NON,Write-ins,0
+Henry,JUDSON BAPT CH,Attorney General,,NON,Write-ins,0
+Henry,NEWVILLE SENIOR CTR,Attorney General,,NON,Write-ins,0
+Henry,OLD ZION BAPTIST CH,Attorney General,,NON,Write-ins,1
+Henry,PROVISIONAL,Attorney General,,NON,Write-ins,0
+Henry,SARDIS BAPT CH-NORTH,Attorney General,,NON,Write-ins,0
+Henry,SARDIS BAPT CH-SOUTH,Attorney General,,NON,Write-ins,0
+Henry,SHORTERVILLE BAPT CH,Attorney General,,NON,Write-ins,0
+Henry,UNION FREEWILL BAPT,Attorney General,,NON,Write-ins,0
+Henry,ABBEVILLE 1ST BAPT CH,Attorney General,,,Over Votes,0
+Henry,ABSENTEE,Attorney General,,,Over Votes,0
+Henry,BALKUM BAPTIST CH,Attorney General,,,Over Votes,0
+Henry,EDWIN METHODIST CH,Attorney General,,,Over Votes,0
+Henry,GREATER SHILOH BAPT,Attorney General,,,Over Votes,0
+Henry,HALEBURG CITY HALL,Attorney General,,,Over Votes,0
+Henry,HEADLAND METHODIST,Attorney General,,,Over Votes,0
+Henry,JACKSON'S CHAPEL CH,Attorney General,,,Over Votes,0
+Henry,JUDSON BAPT CH,Attorney General,,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,Attorney General,,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,Attorney General,,,Over Votes,0
+Henry,PROVISIONAL,Attorney General,,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,Attorney General,,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,Attorney General,,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,Attorney General,,,Over Votes,0
+Henry,UNION FREEWILL BAPT,Attorney General,,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,Attorney General,,,Under Votes,5
+Henry,ABSENTEE,Attorney General,,,Under Votes,1
+Henry,BALKUM BAPTIST CH,Attorney General,,,Under Votes,2
+Henry,EDWIN METHODIST CH,Attorney General,,,Under Votes,1
+Henry,GREATER SHILOH BAPT,Attorney General,,,Under Votes,6
+Henry,HALEBURG CITY HALL,Attorney General,,,Under Votes,1
+Henry,HEADLAND METHODIST,Attorney General,,,Under Votes,15
+Henry,JACKSON'S CHAPEL CH,Attorney General,,,Under Votes,2
+Henry,JUDSON BAPT CH,Attorney General,,,Under Votes,7
+Henry,NEWVILLE SENIOR CTR,Attorney General,,,Under Votes,5
+Henry,OLD ZION BAPTIST CH,Attorney General,,,Under Votes,1
+Henry,PROVISIONAL,Attorney General,,,Under Votes,0
+Henry,SARDIS BAPT CH-NORTH,Attorney General,,,Under Votes,2
+Henry,SARDIS BAPT CH-SOUTH,Attorney General,,,Under Votes,3
+Henry,SHORTERVILLE BAPT CH,Attorney General,,,Under Votes,1
+Henry,UNION FREEWILL BAPT,Attorney General,,,Under Votes,4
+Henry,ABBEVILLE 1ST BAPT CH,"Associate Justice Of The Supreme Court, Place 7",,REP,Brad Mendheim,507
+Henry,ABSENTEE,"Associate Justice Of The Supreme Court, Place 7",,REP,Brad Mendheim,107
+Henry,BALKUM BAPTIST CH,"Associate Justice Of The Supreme Court, Place 7",,REP,Brad Mendheim,259
+Henry,EDWIN METHODIST CH,"Associate Justice Of The Supreme Court, Place 7",,REP,Brad Mendheim,95
+Henry,GREATER SHILOH BAPT,"Associate Justice Of The Supreme Court, Place 7",,REP,Brad Mendheim,650
+Henry,HALEBURG CITY HALL,"Associate Justice Of The Supreme Court, Place 7",,REP,Brad Mendheim,159
+Henry,HEADLAND METHODIST,"Associate Justice Of The Supreme Court, Place 7",,REP,Brad Mendheim,1354
+Henry,JACKSON'S CHAPEL CH,"Associate Justice Of The Supreme Court, Place 7",,REP,Brad Mendheim,184
+Henry,JUDSON BAPT CH,"Associate Justice Of The Supreme Court, Place 7",,REP,Brad Mendheim,596
+Henry,NEWVILLE SENIOR CTR,"Associate Justice Of The Supreme Court, Place 7",,REP,Brad Mendheim,358
+Henry,OLD ZION BAPTIST CH,"Associate Justice Of The Supreme Court, Place 7",,REP,Brad Mendheim,133
+Henry,PROVISIONAL,"Associate Justice Of The Supreme Court, Place 7",,REP,Brad Mendheim,1
+Henry,SARDIS BAPT CH-NORTH,"Associate Justice Of The Supreme Court, Place 7",,REP,Brad Mendheim,96
+Henry,SARDIS BAPT CH-SOUTH,"Associate Justice Of The Supreme Court, Place 7",,REP,Brad Mendheim,244
+Henry,SHORTERVILLE BAPT CH,"Associate Justice Of The Supreme Court, Place 7",,REP,Brad Mendheim,82
+Henry,UNION FREEWILL BAPT,"Associate Justice Of The Supreme Court, Place 7",,REP,Brad Mendheim,138
+Henry,ABBEVILLE 1ST BAPT CH,"Associate Justice Of The Supreme Court, Place 7",,NON,Write-ins,15
+Henry,ABSENTEE,"Associate Justice Of The Supreme Court, Place 7",,NON,Write-ins,2
+Henry,BALKUM BAPTIST CH,"Associate Justice Of The Supreme Court, Place 7",,NON,Write-ins,1
+Henry,EDWIN METHODIST CH,"Associate Justice Of The Supreme Court, Place 7",,NON,Write-ins,0
+Henry,GREATER SHILOH BAPT,"Associate Justice Of The Supreme Court, Place 7",,NON,Write-ins,24
+Henry,HALEBURG CITY HALL,"Associate Justice Of The Supreme Court, Place 7",,NON,Write-ins,3
+Henry,HEADLAND METHODIST,"Associate Justice Of The Supreme Court, Place 7",,NON,Write-ins,15
+Henry,JACKSON'S CHAPEL CH,"Associate Justice Of The Supreme Court, Place 7",,NON,Write-ins,3
+Henry,JUDSON BAPT CH,"Associate Justice Of The Supreme Court, Place 7",,NON,Write-ins,3
+Henry,NEWVILLE SENIOR CTR,"Associate Justice Of The Supreme Court, Place 7",,NON,Write-ins,8
+Henry,OLD ZION BAPTIST CH,"Associate Justice Of The Supreme Court, Place 7",,NON,Write-ins,4
+Henry,PROVISIONAL,"Associate Justice Of The Supreme Court, Place 7",,NON,Write-ins,0
+Henry,SARDIS BAPT CH-NORTH,"Associate Justice Of The Supreme Court, Place 7",,NON,Write-ins,2
+Henry,SARDIS BAPT CH-SOUTH,"Associate Justice Of The Supreme Court, Place 7",,NON,Write-ins,2
+Henry,SHORTERVILLE BAPT CH,"Associate Justice Of The Supreme Court, Place 7",,NON,Write-ins,1
+Henry,UNION FREEWILL BAPT,"Associate Justice Of The Supreme Court, Place 7",,NON,Write-ins,1
+Henry,ABBEVILLE 1ST BAPT CH,"Associate Justice Of The Supreme Court, Place 7",,,Over Votes,0
+Henry,ABSENTEE,"Associate Justice Of The Supreme Court, Place 7",,,Over Votes,0
+Henry,BALKUM BAPTIST CH,"Associate Justice Of The Supreme Court, Place 7",,,Over Votes,0
+Henry,EDWIN METHODIST CH,"Associate Justice Of The Supreme Court, Place 7",,,Over Votes,0
+Henry,GREATER SHILOH BAPT,"Associate Justice Of The Supreme Court, Place 7",,,Over Votes,0
+Henry,HALEBURG CITY HALL,"Associate Justice Of The Supreme Court, Place 7",,,Over Votes,0
+Henry,HEADLAND METHODIST,"Associate Justice Of The Supreme Court, Place 7",,,Over Votes,0
+Henry,JACKSON'S CHAPEL CH,"Associate Justice Of The Supreme Court, Place 7",,,Over Votes,0
+Henry,JUDSON BAPT CH,"Associate Justice Of The Supreme Court, Place 7",,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,"Associate Justice Of The Supreme Court, Place 7",,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,"Associate Justice Of The Supreme Court, Place 7",,,Over Votes,0
+Henry,PROVISIONAL,"Associate Justice Of The Supreme Court, Place 7",,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,"Associate Justice Of The Supreme Court, Place 7",,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,"Associate Justice Of The Supreme Court, Place 7",,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,"Associate Justice Of The Supreme Court, Place 7",,,Over Votes,0
+Henry,UNION FREEWILL BAPT,"Associate Justice Of The Supreme Court, Place 7",,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,"Associate Justice Of The Supreme Court, Place 7",,,Under Votes,390
+Henry,ABSENTEE,"Associate Justice Of The Supreme Court, Place 7",,,Under Votes,51
+Henry,BALKUM BAPTIST CH,"Associate Justice Of The Supreme Court, Place 7",,,Under Votes,27
+Henry,EDWIN METHODIST CH,"Associate Justice Of The Supreme Court, Place 7",,,Under Votes,54
+Henry,GREATER SHILOH BAPT,"Associate Justice Of The Supreme Court, Place 7",,,Under Votes,312
+Henry,HALEBURG CITY HALL,"Associate Justice Of The Supreme Court, Place 7",,,Under Votes,19
+Henry,HEADLAND METHODIST,"Associate Justice Of The Supreme Court, Place 7",,,Under Votes,231
+Henry,JACKSON'S CHAPEL CH,"Associate Justice Of The Supreme Court, Place 7",,,Under Votes,130
+Henry,JUDSON BAPT CH,"Associate Justice Of The Supreme Court, Place 7",,,Under Votes,116
+Henry,NEWVILLE SENIOR CTR,"Associate Justice Of The Supreme Court, Place 7",,,Under Votes,209
+Henry,OLD ZION BAPTIST CH,"Associate Justice Of The Supreme Court, Place 7",,,Under Votes,55
+Henry,PROVISIONAL,"Associate Justice Of The Supreme Court, Place 7",,,Under Votes,2
+Henry,SARDIS BAPT CH-NORTH,"Associate Justice Of The Supreme Court, Place 7",,,Under Votes,71
+Henry,SARDIS BAPT CH-SOUTH,"Associate Justice Of The Supreme Court, Place 7",,,Under Votes,32
+Henry,SHORTERVILLE BAPT CH,"Associate Justice Of The Supreme Court, Place 7",,,Under Votes,58
+Henry,UNION FREEWILL BAPT,"Associate Justice Of The Supreme Court, Place 7",,,Under Votes,36
+Henry,ABBEVILLE 1ST BAPT CH,"Associate Justice Of The Supreme Court, Place 8",,DEM,Ashleigh Meyer Dunham,448
+Henry,ABSENTEE,"Associate Justice Of The Supreme Court, Place 8",,DEM,Ashleigh Meyer Dunham,65
+Henry,BALKUM BAPTIST CH,"Associate Justice Of The Supreme Court, Place 8",,DEM,Ashleigh Meyer Dunham,28
+Henry,EDWIN METHODIST CH,"Associate Justice Of The Supreme Court, Place 8",,DEM,Ashleigh Meyer Dunham,52
+Henry,GREATER SHILOH BAPT,"Associate Justice Of The Supreme Court, Place 8",,DEM,Ashleigh Meyer Dunham,391
+Henry,HALEBURG CITY HALL,"Associate Justice Of The Supreme Court, Place 8",,DEM,Ashleigh Meyer Dunham,25
+Henry,HEADLAND METHODIST,"Associate Justice Of The Supreme Court, Place 8",,DEM,Ashleigh Meyer Dunham,276
+Henry,JACKSON'S CHAPEL CH,"Associate Justice Of The Supreme Court, Place 8",,DEM,Ashleigh Meyer Dunham,138
+Henry,JUDSON BAPT CH,"Associate Justice Of The Supreme Court, Place 8",,DEM,Ashleigh Meyer Dunham,133
+Henry,NEWVILLE SENIOR CTR,"Associate Justice Of The Supreme Court, Place 8",,DEM,Ashleigh Meyer Dunham,233
+Henry,OLD ZION BAPTIST CH,"Associate Justice Of The Supreme Court, Place 8",,DEM,Ashleigh Meyer Dunham,63
+Henry,PROVISIONAL,"Associate Justice Of The Supreme Court, Place 8",,DEM,Ashleigh Meyer Dunham,2
+Henry,SARDIS BAPT CH-NORTH,"Associate Justice Of The Supreme Court, Place 8",,DEM,Ashleigh Meyer Dunham,73
+Henry,SARDIS BAPT CH-SOUTH,"Associate Justice Of The Supreme Court, Place 8",,DEM,Ashleigh Meyer Dunham,32
+Henry,SHORTERVILLE BAPT CH,"Associate Justice Of The Supreme Court, Place 8",,DEM,Ashleigh Meyer Dunham,64
+Henry,UNION FREEWILL BAPT,"Associate Justice Of The Supreme Court, Place 8",,DEM,Ashleigh Meyer Dunham,44
+Henry,ABBEVILLE 1ST BAPT CH,"Associate Justice Of The Supreme Court, Place 8",,REP,Greg Shaw,454
+Henry,ABSENTEE,"Associate Justice Of The Supreme Court, Place 8",,REP,Greg Shaw,94
+Henry,BALKUM BAPTIST CH,"Associate Justice Of The Supreme Court, Place 8",,REP,Greg Shaw,254
+Henry,EDWIN METHODIST CH,"Associate Justice Of The Supreme Court, Place 8",,REP,Greg Shaw,94
+Henry,GREATER SHILOH BAPT,"Associate Justice Of The Supreme Court, Place 8",,REP,Greg Shaw,585
+Henry,HALEBURG CITY HALL,"Associate Justice Of The Supreme Court, Place 8",,REP,Greg Shaw,154
+Henry,HEADLAND METHODIST,"Associate Justice Of The Supreme Court, Place 8",,REP,Greg Shaw,1297
+Henry,JACKSON'S CHAPEL CH,"Associate Justice Of The Supreme Court, Place 8",,REP,Greg Shaw,173
+Henry,JUDSON BAPT CH,"Associate Justice Of The Supreme Court, Place 8",,REP,Greg Shaw,571
+Henry,NEWVILLE SENIOR CTR,"Associate Justice Of The Supreme Court, Place 8",,REP,Greg Shaw,333
+Henry,OLD ZION BAPTIST CH,"Associate Justice Of The Supreme Court, Place 8",,REP,Greg Shaw,125
+Henry,PROVISIONAL,"Associate Justice Of The Supreme Court, Place 8",,REP,Greg Shaw,1
+Henry,SARDIS BAPT CH-NORTH,"Associate Justice Of The Supreme Court, Place 8",,REP,Greg Shaw,94
+Henry,SARDIS BAPT CH-SOUTH,"Associate Justice Of The Supreme Court, Place 8",,REP,Greg Shaw,240
+Henry,SHORTERVILLE BAPT CH,"Associate Justice Of The Supreme Court, Place 8",,REP,Greg Shaw,75
+Henry,UNION FREEWILL BAPT,"Associate Justice Of The Supreme Court, Place 8",,REP,Greg Shaw,127
+Henry,ABBEVILLE 1ST BAPT CH,"Associate Justice Of The Supreme Court, Place 8",,NON,Write-ins,0
+Henry,ABSENTEE,"Associate Justice Of The Supreme Court, Place 8",,NON,Write-ins,0
+Henry,BALKUM BAPTIST CH,"Associate Justice Of The Supreme Court, Place 8",,NON,Write-ins,1
+Henry,EDWIN METHODIST CH,"Associate Justice Of The Supreme Court, Place 8",,NON,Write-ins,0
+Henry,GREATER SHILOH BAPT,"Associate Justice Of The Supreme Court, Place 8",,NON,Write-ins,0
+Henry,HALEBURG CITY HALL,"Associate Justice Of The Supreme Court, Place 8",,NON,Write-ins,0
+Henry,HEADLAND METHODIST,"Associate Justice Of The Supreme Court, Place 8",,NON,Write-ins,1
+Henry,JACKSON'S CHAPEL CH,"Associate Justice Of The Supreme Court, Place 8",,NON,Write-ins,0
+Henry,JUDSON BAPT CH,"Associate Justice Of The Supreme Court, Place 8",,NON,Write-ins,0
+Henry,NEWVILLE SENIOR CTR,"Associate Justice Of The Supreme Court, Place 8",,NON,Write-ins,0
+Henry,OLD ZION BAPTIST CH,"Associate Justice Of The Supreme Court, Place 8",,NON,Write-ins,1
+Henry,PROVISIONAL,"Associate Justice Of The Supreme Court, Place 8",,NON,Write-ins,0
+Henry,SARDIS BAPT CH-NORTH,"Associate Justice Of The Supreme Court, Place 8",,NON,Write-ins,0
+Henry,SARDIS BAPT CH-SOUTH,"Associate Justice Of The Supreme Court, Place 8",,NON,Write-ins,0
+Henry,SHORTERVILLE BAPT CH,"Associate Justice Of The Supreme Court, Place 8",,NON,Write-ins,0
+Henry,UNION FREEWILL BAPT,"Associate Justice Of The Supreme Court, Place 8",,NON,Write-ins,0
+Henry,ABBEVILLE 1ST BAPT CH,"Associate Justice Of The Supreme Court, Place 8",,,Over Votes,0
+Henry,ABSENTEE,"Associate Justice Of The Supreme Court, Place 8",,,Over Votes,0
+Henry,BALKUM BAPTIST CH,"Associate Justice Of The Supreme Court, Place 8",,,Over Votes,0
+Henry,EDWIN METHODIST CH,"Associate Justice Of The Supreme Court, Place 8",,,Over Votes,0
+Henry,GREATER SHILOH BAPT,"Associate Justice Of The Supreme Court, Place 8",,,Over Votes,0
+Henry,HALEBURG CITY HALL,"Associate Justice Of The Supreme Court, Place 8",,,Over Votes,1
+Henry,HEADLAND METHODIST,"Associate Justice Of The Supreme Court, Place 8",,,Over Votes,1
+Henry,JACKSON'S CHAPEL CH,"Associate Justice Of The Supreme Court, Place 8",,,Over Votes,0
+Henry,JUDSON BAPT CH,"Associate Justice Of The Supreme Court, Place 8",,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,"Associate Justice Of The Supreme Court, Place 8",,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,"Associate Justice Of The Supreme Court, Place 8",,,Over Votes,0
+Henry,PROVISIONAL,"Associate Justice Of The Supreme Court, Place 8",,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,"Associate Justice Of The Supreme Court, Place 8",,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,"Associate Justice Of The Supreme Court, Place 8",,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,"Associate Justice Of The Supreme Court, Place 8",,,Over Votes,0
+Henry,UNION FREEWILL BAPT,"Associate Justice Of The Supreme Court, Place 8",,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,"Associate Justice Of The Supreme Court, Place 8",,,Under Votes,10
+Henry,ABSENTEE,"Associate Justice Of The Supreme Court, Place 8",,,Under Votes,1
+Henry,BALKUM BAPTIST CH,"Associate Justice Of The Supreme Court, Place 8",,,Under Votes,4
+Henry,EDWIN METHODIST CH,"Associate Justice Of The Supreme Court, Place 8",,,Under Votes,3
+Henry,GREATER SHILOH BAPT,"Associate Justice Of The Supreme Court, Place 8",,,Under Votes,10
+Henry,HALEBURG CITY HALL,"Associate Justice Of The Supreme Court, Place 8",,,Under Votes,1
+Henry,HEADLAND METHODIST,"Associate Justice Of The Supreme Court, Place 8",,,Under Votes,25
+Henry,JACKSON'S CHAPEL CH,"Associate Justice Of The Supreme Court, Place 8",,,Under Votes,6
+Henry,JUDSON BAPT CH,"Associate Justice Of The Supreme Court, Place 8",,,Under Votes,11
+Henry,NEWVILLE SENIOR CTR,"Associate Justice Of The Supreme Court, Place 8",,,Under Votes,9
+Henry,OLD ZION BAPTIST CH,"Associate Justice Of The Supreme Court, Place 8",,,Under Votes,3
+Henry,PROVISIONAL,"Associate Justice Of The Supreme Court, Place 8",,,Under Votes,0
+Henry,SARDIS BAPT CH-NORTH,"Associate Justice Of The Supreme Court, Place 8",,,Under Votes,2
+Henry,SARDIS BAPT CH-SOUTH,"Associate Justice Of The Supreme Court, Place 8",,,Under Votes,6
+Henry,SHORTERVILLE BAPT CH,"Associate Justice Of The Supreme Court, Place 8",,,Under Votes,2
+Henry,UNION FREEWILL BAPT,"Associate Justice Of The Supreme Court, Place 8",,,Under Votes,4
+Henry,ABBEVILLE 1ST BAPT CH,Secretary of State,,DEM,Wayne Rogers,445
+Henry,ABSENTEE,Secretary of State,,DEM,Wayne Rogers,63
+Henry,BALKUM BAPTIST CH,Secretary of State,,DEM,Wayne Rogers,26
+Henry,EDWIN METHODIST CH,Secretary of State,,DEM,Wayne Rogers,55
+Henry,GREATER SHILOH BAPT,Secretary of State,,DEM,Wayne Rogers,389
+Henry,HALEBURG CITY HALL,Secretary of State,,DEM,Wayne Rogers,24
+Henry,HEADLAND METHODIST,Secretary of State,,DEM,Wayne Rogers,292
+Henry,JACKSON'S CHAPEL CH,Secretary of State,,DEM,Wayne Rogers,145
+Henry,JUDSON BAPT CH,Secretary of State,,DEM,Wayne Rogers,133
+Henry,NEWVILLE SENIOR CTR,Secretary of State,,DEM,Wayne Rogers,228
+Henry,OLD ZION BAPTIST CH,Secretary of State,,DEM,Wayne Rogers,64
+Henry,PROVISIONAL,Secretary of State,,DEM,Wayne Rogers,2
+Henry,SARDIS BAPT CH-NORTH,Secretary of State,,DEM,Wayne Rogers,74
+Henry,SARDIS BAPT CH-SOUTH,Secretary of State,,DEM,Wayne Rogers,33
+Henry,SHORTERVILLE BAPT CH,Secretary of State,,DEM,Wayne Rogers,65
+Henry,UNION FREEWILL BAPT,Secretary of State,,DEM,Wayne Rogers,42
+Henry,ABBEVILLE 1ST BAPT CH,Secretary of State,,REP,Caroleene Dobson,450
+Henry,ABSENTEE,Secretary of State,,REP,Caroleene Dobson,95
+Henry,BALKUM BAPTIST CH,Secretary of State,,REP,Caroleene Dobson,257
+Henry,EDWIN METHODIST CH,Secretary of State,,REP,Caroleene Dobson,90
+Henry,GREATER SHILOH BAPT,Secretary of State,,REP,Caroleene Dobson,590
+Henry,HALEBURG CITY HALL,Secretary of State,,REP,Caroleene Dobson,155
+Henry,HEADLAND METHODIST,Secretary of State,,REP,Caroleene Dobson,1280
+Henry,JACKSON'S CHAPEL CH,Secretary of State,,REP,Caroleene Dobson,168
+Henry,JUDSON BAPT CH,Secretary of State,,REP,Caroleene Dobson,572
+Henry,NEWVILLE SENIOR CTR,Secretary of State,,REP,Caroleene Dobson,338
+Henry,OLD ZION BAPTIST CH,Secretary of State,,REP,Caroleene Dobson,123
+Henry,PROVISIONAL,Secretary of State,,REP,Caroleene Dobson,1
+Henry,SARDIS BAPT CH-NORTH,Secretary of State,,REP,Caroleene Dobson,92
+Henry,SARDIS BAPT CH-SOUTH,Secretary of State,,REP,Caroleene Dobson,241
+Henry,SHORTERVILLE BAPT CH,Secretary of State,,REP,Caroleene Dobson,72
+Henry,UNION FREEWILL BAPT,Secretary of State,,REP,Caroleene Dobson,129
+Henry,ABBEVILLE 1ST BAPT CH,Secretary of State,,NON,Write-ins,0
+Henry,ABSENTEE,Secretary of State,,NON,Write-ins,1
+Henry,BALKUM BAPTIST CH,Secretary of State,,NON,Write-ins,0
+Henry,EDWIN METHODIST CH,Secretary of State,,NON,Write-ins,1
+Henry,GREATER SHILOH BAPT,Secretary of State,,NON,Write-ins,0
+Henry,HALEBURG CITY HALL,Secretary of State,,NON,Write-ins,1
+Henry,HEADLAND METHODIST,Secretary of State,,NON,Write-ins,2
+Henry,JACKSON'S CHAPEL CH,Secretary of State,,NON,Write-ins,0
+Henry,JUDSON BAPT CH,Secretary of State,,NON,Write-ins,0
+Henry,NEWVILLE SENIOR CTR,Secretary of State,,NON,Write-ins,0
+Henry,OLD ZION BAPTIST CH,Secretary of State,,NON,Write-ins,0
+Henry,PROVISIONAL,Secretary of State,,NON,Write-ins,0
+Henry,SARDIS BAPT CH-NORTH,Secretary of State,,NON,Write-ins,0
+Henry,SARDIS BAPT CH-SOUTH,Secretary of State,,NON,Write-ins,0
+Henry,SHORTERVILLE BAPT CH,Secretary of State,,NON,Write-ins,0
+Henry,UNION FREEWILL BAPT,Secretary of State,,NON,Write-ins,0
+Henry,ABBEVILLE 1ST BAPT CH,Secretary of State,,,Over Votes,2
+Henry,ABSENTEE,Secretary of State,,,Over Votes,0
+Henry,BALKUM BAPTIST CH,Secretary of State,,,Over Votes,0
+Henry,EDWIN METHODIST CH,Secretary of State,,,Over Votes,0
+Henry,GREATER SHILOH BAPT,Secretary of State,,,Over Votes,0
+Henry,HALEBURG CITY HALL,Secretary of State,,,Over Votes,0
+Henry,HEADLAND METHODIST,Secretary of State,,,Over Votes,0
+Henry,JACKSON'S CHAPEL CH,Secretary of State,,,Over Votes,0
+Henry,JUDSON BAPT CH,Secretary of State,,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,Secretary of State,,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,Secretary of State,,,Over Votes,0
+Henry,PROVISIONAL,Secretary of State,,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,Secretary of State,,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,Secretary of State,,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,Secretary of State,,,Over Votes,0
+Henry,UNION FREEWILL BAPT,Secretary of State,,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,Secretary of State,,,Under Votes,15
+Henry,ABSENTEE,Secretary of State,,,Under Votes,1
+Henry,BALKUM BAPTIST CH,Secretary of State,,,Under Votes,4
+Henry,EDWIN METHODIST CH,Secretary of State,,,Under Votes,3
+Henry,GREATER SHILOH BAPT,Secretary of State,,,Under Votes,7
+Henry,HALEBURG CITY HALL,Secretary of State,,,Under Votes,1
+Henry,HEADLAND METHODIST,Secretary of State,,,Under Votes,26
+Henry,JACKSON'S CHAPEL CH,Secretary of State,,,Under Votes,4
+Henry,JUDSON BAPT CH,Secretary of State,,,Under Votes,10
+Henry,NEWVILLE SENIOR CTR,Secretary of State,,,Under Votes,9
+Henry,OLD ZION BAPTIST CH,Secretary of State,,,Under Votes,5
+Henry,PROVISIONAL,Secretary of State,,,Under Votes,0
+Henry,SARDIS BAPT CH-NORTH,Secretary of State,,,Under Votes,3
+Henry,SARDIS BAPT CH-SOUTH,Secretary of State,,,Under Votes,4
+Henry,SHORTERVILLE BAPT CH,Secretary of State,,,Under Votes,4
+Henry,UNION FREEWILL BAPT,Secretary of State,,,Under Votes,4
+Henry,ABBEVILLE 1ST BAPT CH,State Treasurer,,DEM,Rosilyn Houston,442
+Henry,ABSENTEE,State Treasurer,,DEM,Rosilyn Houston,64
+Henry,BALKUM BAPTIST CH,State Treasurer,,DEM,Rosilyn Houston,27
+Henry,EDWIN METHODIST CH,State Treasurer,,DEM,Rosilyn Houston,56
+Henry,GREATER SHILOH BAPT,State Treasurer,,DEM,Rosilyn Houston,385
+Henry,HALEBURG CITY HALL,State Treasurer,,DEM,Rosilyn Houston,25
+Henry,HEADLAND METHODIST,State Treasurer,,DEM,Rosilyn Houston,270
+Henry,JACKSON'S CHAPEL CH,State Treasurer,,DEM,Rosilyn Houston,144
+Henry,JUDSON BAPT CH,State Treasurer,,DEM,Rosilyn Houston,136
+Henry,NEWVILLE SENIOR CTR,State Treasurer,,DEM,Rosilyn Houston,225
+Henry,OLD ZION BAPTIST CH,State Treasurer,,DEM,Rosilyn Houston,61
+Henry,PROVISIONAL,State Treasurer,,DEM,Rosilyn Houston,2
+Henry,SARDIS BAPT CH-NORTH,State Treasurer,,DEM,Rosilyn Houston,76
+Henry,SARDIS BAPT CH-SOUTH,State Treasurer,,DEM,Rosilyn Houston,32
+Henry,SHORTERVILLE BAPT CH,State Treasurer,,DEM,Rosilyn Houston,66
+Henry,UNION FREEWILL BAPT,State Treasurer,,DEM,Rosilyn Houston,46
+Henry,ABBEVILLE 1ST BAPT CH,State Treasurer,,REP,Young Boozer,461
+Henry,ABSENTEE,State Treasurer,,REP,Young Boozer,93
+Henry,BALKUM BAPTIST CH,State Treasurer,,REP,Young Boozer,257
+Henry,EDWIN METHODIST CH,State Treasurer,,REP,Young Boozer,89
+Henry,GREATER SHILOH BAPT,State Treasurer,,REP,Young Boozer,593
+Henry,HALEBURG CITY HALL,State Treasurer,,REP,Young Boozer,154
+Henry,HEADLAND METHODIST,State Treasurer,,REP,Young Boozer,1307
+Henry,JACKSON'S CHAPEL CH,State Treasurer,,REP,Young Boozer,172
+Henry,JUDSON BAPT CH,State Treasurer,,REP,Young Boozer,570
+Henry,NEWVILLE SENIOR CTR,State Treasurer,,REP,Young Boozer,346
+Henry,OLD ZION BAPTIST CH,State Treasurer,,REP,Young Boozer,128
+Henry,PROVISIONAL,State Treasurer,,REP,Young Boozer,1
+Henry,SARDIS BAPT CH-NORTH,State Treasurer,,REP,Young Boozer,90
+Henry,SARDIS BAPT CH-SOUTH,State Treasurer,,REP,Young Boozer,243
+Henry,SHORTERVILLE BAPT CH,State Treasurer,,REP,Young Boozer,74
+Henry,UNION FREEWILL BAPT,State Treasurer,,REP,Young Boozer,128
+Henry,ABBEVILLE 1ST BAPT CH,State Treasurer,,NON,Write-ins,0
+Henry,ABSENTEE,State Treasurer,,NON,Write-ins,1
+Henry,BALKUM BAPTIST CH,State Treasurer,,NON,Write-ins,0
+Henry,EDWIN METHODIST CH,State Treasurer,,NON,Write-ins,1
+Henry,GREATER SHILOH BAPT,State Treasurer,,NON,Write-ins,0
+Henry,HALEBURG CITY HALL,State Treasurer,,NON,Write-ins,0
+Henry,HEADLAND METHODIST,State Treasurer,,NON,Write-ins,4
+Henry,JACKSON'S CHAPEL CH,State Treasurer,,NON,Write-ins,0
+Henry,JUDSON BAPT CH,State Treasurer,,NON,Write-ins,0
+Henry,NEWVILLE SENIOR CTR,State Treasurer,,NON,Write-ins,0
+Henry,OLD ZION BAPTIST CH,State Treasurer,,NON,Write-ins,0
+Henry,PROVISIONAL,State Treasurer,,NON,Write-ins,0
+Henry,SARDIS BAPT CH-NORTH,State Treasurer,,NON,Write-ins,0
+Henry,SARDIS BAPT CH-SOUTH,State Treasurer,,NON,Write-ins,0
+Henry,SHORTERVILLE BAPT CH,State Treasurer,,NON,Write-ins,0
+Henry,UNION FREEWILL BAPT,State Treasurer,,NON,Write-ins,0
+Henry,ABBEVILLE 1ST BAPT CH,State Treasurer,,,Over Votes,1
+Henry,ABSENTEE,State Treasurer,,,Over Votes,0
+Henry,BALKUM BAPTIST CH,State Treasurer,,,Over Votes,0
+Henry,EDWIN METHODIST CH,State Treasurer,,,Over Votes,0
+Henry,GREATER SHILOH BAPT,State Treasurer,,,Over Votes,0
+Henry,HALEBURG CITY HALL,State Treasurer,,,Over Votes,0
+Henry,HEADLAND METHODIST,State Treasurer,,,Over Votes,0
+Henry,JACKSON'S CHAPEL CH,State Treasurer,,,Over Votes,0
+Henry,JUDSON BAPT CH,State Treasurer,,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,State Treasurer,,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,State Treasurer,,,Over Votes,0
+Henry,PROVISIONAL,State Treasurer,,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,State Treasurer,,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,State Treasurer,,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,State Treasurer,,,Over Votes,0
+Henry,UNION FREEWILL BAPT,State Treasurer,,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,State Treasurer,,,Under Votes,8
+Henry,ABSENTEE,State Treasurer,,,Under Votes,2
+Henry,BALKUM BAPTIST CH,State Treasurer,,,Under Votes,3
+Henry,EDWIN METHODIST CH,State Treasurer,,,Under Votes,3
+Henry,GREATER SHILOH BAPT,State Treasurer,,,Under Votes,8
+Henry,HALEBURG CITY HALL,State Treasurer,,,Under Votes,2
+Henry,HEADLAND METHODIST,State Treasurer,,,Under Votes,19
+Henry,JACKSON'S CHAPEL CH,State Treasurer,,,Under Votes,1
+Henry,JUDSON BAPT CH,State Treasurer,,,Under Votes,9
+Henry,NEWVILLE SENIOR CTR,State Treasurer,,,Under Votes,4
+Henry,OLD ZION BAPTIST CH,State Treasurer,,,Under Votes,3
+Henry,PROVISIONAL,State Treasurer,,,Under Votes,0
+Henry,SARDIS BAPT CH-NORTH,State Treasurer,,,Under Votes,3
+Henry,SARDIS BAPT CH-SOUTH,State Treasurer,,,Under Votes,3
+Henry,SHORTERVILLE BAPT CH,State Treasurer,,,Under Votes,1
+Henry,UNION FREEWILL BAPT,State Treasurer,,,Under Votes,1
+Henry,ABBEVILLE 1ST BAPT CH,State Auditor,,DEM,Violet Edwards,438
+Henry,ABSENTEE,State Auditor,,DEM,Violet Edwards,64
+Henry,BALKUM BAPTIST CH,State Auditor,,DEM,Violet Edwards,26
+Henry,EDWIN METHODIST CH,State Auditor,,DEM,Violet Edwards,55
+Henry,GREATER SHILOH BAPT,State Auditor,,DEM,Violet Edwards,382
+Henry,HALEBURG CITY HALL,State Auditor,,DEM,Violet Edwards,24
+Henry,HEADLAND METHODIST,State Auditor,,DEM,Violet Edwards,272
+Henry,JACKSON'S CHAPEL CH,State Auditor,,DEM,Violet Edwards,138
+Henry,JUDSON BAPT CH,State Auditor,,DEM,Violet Edwards,130
+Henry,NEWVILLE SENIOR CTR,State Auditor,,DEM,Violet Edwards,225
+Henry,OLD ZION BAPTIST CH,State Auditor,,DEM,Violet Edwards,62
+Henry,PROVISIONAL,State Auditor,,DEM,Violet Edwards,2
+Henry,SARDIS BAPT CH-NORTH,State Auditor,,DEM,Violet Edwards,78
+Henry,SARDIS BAPT CH-SOUTH,State Auditor,,DEM,Violet Edwards,32
+Henry,SHORTERVILLE BAPT CH,State Auditor,,DEM,Violet Edwards,64
+Henry,UNION FREEWILL BAPT,State Auditor,,DEM,Violet Edwards,44
+Henry,ABBEVILLE 1ST BAPT CH,State Auditor,,REP,Andrew Sorrell,462
+Henry,ABSENTEE,State Auditor,,REP,Andrew Sorrell,94
+Henry,BALKUM BAPTIST CH,State Auditor,,REP,Andrew Sorrell,259
+Henry,EDWIN METHODIST CH,State Auditor,,REP,Andrew Sorrell,92
+Henry,GREATER SHILOH BAPT,State Auditor,,REP,Andrew Sorrell,593
+Henry,HALEBURG CITY HALL,State Auditor,,REP,Andrew Sorrell,155
+Henry,HEADLAND METHODIST,State Auditor,,REP,Andrew Sorrell,1301
+Henry,JACKSON'S CHAPEL CH,State Auditor,,REP,Andrew Sorrell,176
+Henry,JUDSON BAPT CH,State Auditor,,REP,Andrew Sorrell,573
+Henry,NEWVILLE SENIOR CTR,State Auditor,,REP,Andrew Sorrell,342
+Henry,OLD ZION BAPTIST CH,State Auditor,,REP,Andrew Sorrell,126
+Henry,PROVISIONAL,State Auditor,,REP,Andrew Sorrell,1
+Henry,SARDIS BAPT CH-NORTH,State Auditor,,REP,Andrew Sorrell,89
+Henry,SARDIS BAPT CH-SOUTH,State Auditor,,REP,Andrew Sorrell,242
+Henry,SHORTERVILLE BAPT CH,State Auditor,,REP,Andrew Sorrell,76
+Henry,UNION FREEWILL BAPT,State Auditor,,REP,Andrew Sorrell,128
+Henry,ABBEVILLE 1ST BAPT CH,State Auditor,,NON,Write-ins,0
+Henry,ABSENTEE,State Auditor,,NON,Write-ins,0
+Henry,BALKUM BAPTIST CH,State Auditor,,NON,Write-ins,0
+Henry,EDWIN METHODIST CH,State Auditor,,NON,Write-ins,1
+Henry,GREATER SHILOH BAPT,State Auditor,,NON,Write-ins,0
+Henry,HALEBURG CITY HALL,State Auditor,,NON,Write-ins,1
+Henry,HEADLAND METHODIST,State Auditor,,NON,Write-ins,2
+Henry,JACKSON'S CHAPEL CH,State Auditor,,NON,Write-ins,0
+Henry,JUDSON BAPT CH,State Auditor,,NON,Write-ins,0
+Henry,NEWVILLE SENIOR CTR,State Auditor,,NON,Write-ins,0
+Henry,OLD ZION BAPTIST CH,State Auditor,,NON,Write-ins,1
+Henry,PROVISIONAL,State Auditor,,NON,Write-ins,0
+Henry,SARDIS BAPT CH-NORTH,State Auditor,,NON,Write-ins,0
+Henry,SARDIS BAPT CH-SOUTH,State Auditor,,NON,Write-ins,0
+Henry,SHORTERVILLE BAPT CH,State Auditor,,NON,Write-ins,0
+Henry,UNION FREEWILL BAPT,State Auditor,,NON,Write-ins,0
+Henry,ABBEVILLE 1ST BAPT CH,State Auditor,,,Over Votes,1
+Henry,ABSENTEE,State Auditor,,,Over Votes,0
+Henry,BALKUM BAPTIST CH,State Auditor,,,Over Votes,0
+Henry,EDWIN METHODIST CH,State Auditor,,,Over Votes,0
+Henry,GREATER SHILOH BAPT,State Auditor,,,Over Votes,0
+Henry,HALEBURG CITY HALL,State Auditor,,,Over Votes,0
+Henry,HEADLAND METHODIST,State Auditor,,,Over Votes,0
+Henry,JACKSON'S CHAPEL CH,State Auditor,,,Over Votes,0
+Henry,JUDSON BAPT CH,State Auditor,,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,State Auditor,,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,State Auditor,,,Over Votes,0
+Henry,PROVISIONAL,State Auditor,,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,State Auditor,,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,State Auditor,,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,State Auditor,,,Over Votes,0
+Henry,UNION FREEWILL BAPT,State Auditor,,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,State Auditor,,,Under Votes,11
+Henry,ABSENTEE,State Auditor,,,Under Votes,2
+Henry,BALKUM BAPTIST CH,State Auditor,,,Under Votes,2
+Henry,EDWIN METHODIST CH,State Auditor,,,Under Votes,1
+Henry,GREATER SHILOH BAPT,State Auditor,,,Under Votes,11
+Henry,HALEBURG CITY HALL,State Auditor,,,Under Votes,1
+Henry,HEADLAND METHODIST,State Auditor,,,Under Votes,25
+Henry,JACKSON'S CHAPEL CH,State Auditor,,,Under Votes,3
+Henry,JUDSON BAPT CH,State Auditor,,,Under Votes,12
+Henry,NEWVILLE SENIOR CTR,State Auditor,,,Under Votes,8
+Henry,OLD ZION BAPTIST CH,State Auditor,,,Under Votes,3
+Henry,PROVISIONAL,State Auditor,,,Under Votes,0
+Henry,SARDIS BAPT CH-NORTH,State Auditor,,,Under Votes,2
+Henry,SARDIS BAPT CH-SOUTH,State Auditor,,,Under Votes,4
+Henry,SHORTERVILLE BAPT CH,State Auditor,,,Under Votes,1
+Henry,UNION FREEWILL BAPT,State Auditor,,,Under Votes,3
+Henry,ABBEVILLE 1ST BAPT CH,Commissioner of Agriculture and Industries,,DEM,Ron Sparks,464
+Henry,ABSENTEE,Commissioner of Agriculture and Industries,,DEM,Ron Sparks,64
+Henry,BALKUM BAPTIST CH,Commissioner of Agriculture and Industries,,DEM,Ron Sparks,31
+Henry,EDWIN METHODIST CH,Commissioner of Agriculture and Industries,,DEM,Ron Sparks,58
+Henry,GREATER SHILOH BAPT,Commissioner of Agriculture and Industries,,DEM,Ron Sparks,404
+Henry,HALEBURG CITY HALL,Commissioner of Agriculture and Industries,,DEM,Ron Sparks,30
+Henry,HEADLAND METHODIST,Commissioner of Agriculture and Industries,,DEM,Ron Sparks,333
+Henry,JACKSON'S CHAPEL CH,Commissioner of Agriculture and Industries,,DEM,Ron Sparks,145
+Henry,JUDSON BAPT CH,Commissioner of Agriculture and Industries,,DEM,Ron Sparks,148
+Henry,NEWVILLE SENIOR CTR,Commissioner of Agriculture and Industries,,DEM,Ron Sparks,240
+Henry,OLD ZION BAPTIST CH,Commissioner of Agriculture and Industries,,DEM,Ron Sparks,66
+Henry,PROVISIONAL,Commissioner of Agriculture and Industries,,DEM,Ron Sparks,2
+Henry,SARDIS BAPT CH-NORTH,Commissioner of Agriculture and Industries,,DEM,Ron Sparks,76
+Henry,SARDIS BAPT CH-SOUTH,Commissioner of Agriculture and Industries,,DEM,Ron Sparks,38
+Henry,SHORTERVILLE BAPT CH,Commissioner of Agriculture and Industries,,DEM,Ron Sparks,68
+Henry,UNION FREEWILL BAPT,Commissioner of Agriculture and Industries,,DEM,Ron Sparks,47
+Henry,ABBEVILLE 1ST BAPT CH,Commissioner of Agriculture and Industries,,REP,Corey Hill,440
+Henry,ABSENTEE,Commissioner of Agriculture and Industries,,REP,Corey Hill,93
+Henry,BALKUM BAPTIST CH,Commissioner of Agriculture and Industries,,REP,Corey Hill,253
+Henry,EDWIN METHODIST CH,Commissioner of Agriculture and Industries,,REP,Corey Hill,89
+Henry,GREATER SHILOH BAPT,Commissioner of Agriculture and Industries,,REP,Corey Hill,574
+Henry,HALEBURG CITY HALL,Commissioner of Agriculture and Industries,,REP,Corey Hill,150
+Henry,HEADLAND METHODIST,Commissioner of Agriculture and Industries,,REP,Corey Hill,1251
+Henry,JACKSON'S CHAPEL CH,Commissioner of Agriculture and Industries,,REP,Corey Hill,169
+Henry,JUDSON BAPT CH,Commissioner of Agriculture and Industries,,REP,Corey Hill,559
+Henry,NEWVILLE SENIOR CTR,Commissioner of Agriculture and Industries,,REP,Corey Hill,328
+Henry,OLD ZION BAPTIST CH,Commissioner of Agriculture and Industries,,REP,Corey Hill,121
+Henry,PROVISIONAL,Commissioner of Agriculture and Industries,,REP,Corey Hill,1
+Henry,SARDIS BAPT CH-NORTH,Commissioner of Agriculture and Industries,,REP,Corey Hill,91
+Henry,SARDIS BAPT CH-SOUTH,Commissioner of Agriculture and Industries,,REP,Corey Hill,238
+Henry,SHORTERVILLE BAPT CH,Commissioner of Agriculture and Industries,,REP,Corey Hill,71
+Henry,UNION FREEWILL BAPT,Commissioner of Agriculture and Industries,,REP,Corey Hill,128
+Henry,ABBEVILLE 1ST BAPT CH,Commissioner of Agriculture and Industries,,NON,Write-ins,0
+Henry,ABSENTEE,Commissioner of Agriculture and Industries,,NON,Write-ins,1
+Henry,BALKUM BAPTIST CH,Commissioner of Agriculture and Industries,,NON,Write-ins,0
+Henry,EDWIN METHODIST CH,Commissioner of Agriculture and Industries,,NON,Write-ins,1
+Henry,GREATER SHILOH BAPT,Commissioner of Agriculture and Industries,,NON,Write-ins,0
+Henry,HALEBURG CITY HALL,Commissioner of Agriculture and Industries,,NON,Write-ins,0
+Henry,HEADLAND METHODIST,Commissioner of Agriculture and Industries,,NON,Write-ins,2
+Henry,JACKSON'S CHAPEL CH,Commissioner of Agriculture and Industries,,NON,Write-ins,0
+Henry,JUDSON BAPT CH,Commissioner of Agriculture and Industries,,NON,Write-ins,0
+Henry,NEWVILLE SENIOR CTR,Commissioner of Agriculture and Industries,,NON,Write-ins,0
+Henry,OLD ZION BAPTIST CH,Commissioner of Agriculture and Industries,,NON,Write-ins,1
+Henry,PROVISIONAL,Commissioner of Agriculture and Industries,,NON,Write-ins,0
+Henry,SARDIS BAPT CH-NORTH,Commissioner of Agriculture and Industries,,NON,Write-ins,0
+Henry,SARDIS BAPT CH-SOUTH,Commissioner of Agriculture and Industries,,NON,Write-ins,0
+Henry,SHORTERVILLE BAPT CH,Commissioner of Agriculture and Industries,,NON,Write-ins,0
+Henry,UNION FREEWILL BAPT,Commissioner of Agriculture and Industries,,NON,Write-ins,0
+Henry,ABBEVILLE 1ST BAPT CH,Commissioner of Agriculture and Industries,,,Over Votes,0
+Henry,ABSENTEE,Commissioner of Agriculture and Industries,,,Over Votes,0
+Henry,BALKUM BAPTIST CH,Commissioner of Agriculture and Industries,,,Over Votes,0
+Henry,EDWIN METHODIST CH,Commissioner of Agriculture and Industries,,,Over Votes,0
+Henry,GREATER SHILOH BAPT,Commissioner of Agriculture and Industries,,,Over Votes,0
+Henry,HALEBURG CITY HALL,Commissioner of Agriculture and Industries,,,Over Votes,0
+Henry,HEADLAND METHODIST,Commissioner of Agriculture and Industries,,,Over Votes,0
+Henry,JACKSON'S CHAPEL CH,Commissioner of Agriculture and Industries,,,Over Votes,0
+Henry,JUDSON BAPT CH,Commissioner of Agriculture and Industries,,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,Commissioner of Agriculture and Industries,,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,Commissioner of Agriculture and Industries,,,Over Votes,0
+Henry,PROVISIONAL,Commissioner of Agriculture and Industries,,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,Commissioner of Agriculture and Industries,,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,Commissioner of Agriculture and Industries,,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,Commissioner of Agriculture and Industries,,,Over Votes,0
+Henry,UNION FREEWILL BAPT,Commissioner of Agriculture and Industries,,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,Commissioner of Agriculture and Industries,,,Under Votes,8
+Henry,ABSENTEE,Commissioner of Agriculture and Industries,,,Under Votes,2
+Henry,BALKUM BAPTIST CH,Commissioner of Agriculture and Industries,,,Under Votes,3
+Henry,EDWIN METHODIST CH,Commissioner of Agriculture and Industries,,,Under Votes,1
+Henry,GREATER SHILOH BAPT,Commissioner of Agriculture and Industries,,,Under Votes,8
+Henry,HALEBURG CITY HALL,Commissioner of Agriculture and Industries,,,Under Votes,1
+Henry,HEADLAND METHODIST,Commissioner of Agriculture and Industries,,,Under Votes,14
+Henry,JACKSON'S CHAPEL CH,Commissioner of Agriculture and Industries,,,Under Votes,3
+Henry,JUDSON BAPT CH,Commissioner of Agriculture and Industries,,,Under Votes,8
+Henry,NEWVILLE SENIOR CTR,Commissioner of Agriculture and Industries,,,Under Votes,7
+Henry,OLD ZION BAPTIST CH,Commissioner of Agriculture and Industries,,,Under Votes,4
+Henry,PROVISIONAL,Commissioner of Agriculture and Industries,,,Under Votes,0
+Henry,SARDIS BAPT CH-NORTH,Commissioner of Agriculture and Industries,,,Under Votes,2
+Henry,SARDIS BAPT CH-SOUTH,Commissioner of Agriculture and Industries,,,Under Votes,2
+Henry,SHORTERVILLE BAPT CH,Commissioner of Agriculture and Industries,,,Under Votes,2
+Henry,UNION FREEWILL BAPT,Commissioner of Agriculture and Industries,,,Under Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,"Court Of Civil Appeals Judge, Place 4",,REP,Benjamin M. Bowden,501
+Henry,ABSENTEE,"Court Of Civil Appeals Judge, Place 4",,REP,Benjamin M. Bowden,106
+Henry,BALKUM BAPTIST CH,"Court Of Civil Appeals Judge, Place 4",,REP,Benjamin M. Bowden,256
+Henry,EDWIN METHODIST CH,"Court Of Civil Appeals Judge, Place 4",,REP,Benjamin M. Bowden,96
+Henry,GREATER SHILOH BAPT,"Court Of Civil Appeals Judge, Place 4",,REP,Benjamin M. Bowden,646
+Henry,HALEBURG CITY HALL,"Court Of Civil Appeals Judge, Place 4",,REP,Benjamin M. Bowden,157
+Henry,HEADLAND METHODIST,"Court Of Civil Appeals Judge, Place 4",,REP,Benjamin M. Bowden,1347
+Henry,JACKSON'S CHAPEL CH,"Court Of Civil Appeals Judge, Place 4",,REP,Benjamin M. Bowden,182
+Henry,JUDSON BAPT CH,"Court Of Civil Appeals Judge, Place 4",,REP,Benjamin M. Bowden,590
+Henry,NEWVILLE SENIOR CTR,"Court Of Civil Appeals Judge, Place 4",,REP,Benjamin M. Bowden,356
+Henry,OLD ZION BAPTIST CH,"Court Of Civil Appeals Judge, Place 4",,REP,Benjamin M. Bowden,130
+Henry,PROVISIONAL,"Court Of Civil Appeals Judge, Place 4",,REP,Benjamin M. Bowden,1
+Henry,SARDIS BAPT CH-NORTH,"Court Of Civil Appeals Judge, Place 4",,REP,Benjamin M. Bowden,94
+Henry,SARDIS BAPT CH-SOUTH,"Court Of Civil Appeals Judge, Place 4",,REP,Benjamin M. Bowden,244
+Henry,SHORTERVILLE BAPT CH,"Court Of Civil Appeals Judge, Place 4",,REP,Benjamin M. Bowden,82
+Henry,UNION FREEWILL BAPT,"Court Of Civil Appeals Judge, Place 4",,REP,Benjamin M. Bowden,139
+Henry,ABBEVILLE 1ST BAPT CH,"Court Of Civil Appeals Judge, Place 4",,NON,Write-ins,16
+Henry,ABSENTEE,"Court Of Civil Appeals Judge, Place 4",,NON,Write-ins,2
+Henry,BALKUM BAPTIST CH,"Court Of Civil Appeals Judge, Place 4",,NON,Write-ins,1
+Henry,EDWIN METHODIST CH,"Court Of Civil Appeals Judge, Place 4",,NON,Write-ins,0
+Henry,GREATER SHILOH BAPT,"Court Of Civil Appeals Judge, Place 4",,NON,Write-ins,21
+Henry,HALEBURG CITY HALL,"Court Of Civil Appeals Judge, Place 4",,NON,Write-ins,4
+Henry,HEADLAND METHODIST,"Court Of Civil Appeals Judge, Place 4",,NON,Write-ins,12
+Henry,JACKSON'S CHAPEL CH,"Court Of Civil Appeals Judge, Place 4",,NON,Write-ins,4
+Henry,JUDSON BAPT CH,"Court Of Civil Appeals Judge, Place 4",,NON,Write-ins,3
+Henry,NEWVILLE SENIOR CTR,"Court Of Civil Appeals Judge, Place 4",,NON,Write-ins,4
+Henry,OLD ZION BAPTIST CH,"Court Of Civil Appeals Judge, Place 4",,NON,Write-ins,4
+Henry,PROVISIONAL,"Court Of Civil Appeals Judge, Place 4",,NON,Write-ins,0
+Henry,SARDIS BAPT CH-NORTH,"Court Of Civil Appeals Judge, Place 4",,NON,Write-ins,1
+Henry,SARDIS BAPT CH-SOUTH,"Court Of Civil Appeals Judge, Place 4",,NON,Write-ins,2
+Henry,SHORTERVILLE BAPT CH,"Court Of Civil Appeals Judge, Place 4",,NON,Write-ins,1
+Henry,UNION FREEWILL BAPT,"Court Of Civil Appeals Judge, Place 4",,NON,Write-ins,1
+Henry,ABBEVILLE 1ST BAPT CH,"Court Of Civil Appeals Judge, Place 4",,,Over Votes,0
+Henry,ABSENTEE,"Court Of Civil Appeals Judge, Place 4",,,Over Votes,0
+Henry,BALKUM BAPTIST CH,"Court Of Civil Appeals Judge, Place 4",,,Over Votes,0
+Henry,EDWIN METHODIST CH,"Court Of Civil Appeals Judge, Place 4",,,Over Votes,0
+Henry,GREATER SHILOH BAPT,"Court Of Civil Appeals Judge, Place 4",,,Over Votes,0
+Henry,HALEBURG CITY HALL,"Court Of Civil Appeals Judge, Place 4",,,Over Votes,0
+Henry,HEADLAND METHODIST,"Court Of Civil Appeals Judge, Place 4",,,Over Votes,0
+Henry,JACKSON'S CHAPEL CH,"Court Of Civil Appeals Judge, Place 4",,,Over Votes,0
+Henry,JUDSON BAPT CH,"Court Of Civil Appeals Judge, Place 4",,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,"Court Of Civil Appeals Judge, Place 4",,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,"Court Of Civil Appeals Judge, Place 4",,,Over Votes,0
+Henry,PROVISIONAL,"Court Of Civil Appeals Judge, Place 4",,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,"Court Of Civil Appeals Judge, Place 4",,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,"Court Of Civil Appeals Judge, Place 4",,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,"Court Of Civil Appeals Judge, Place 4",,,Over Votes,0
+Henry,UNION FREEWILL BAPT,"Court Of Civil Appeals Judge, Place 4",,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,"Court Of Civil Appeals Judge, Place 4",,,Under Votes,395
+Henry,ABSENTEE,"Court Of Civil Appeals Judge, Place 4",,,Under Votes,52
+Henry,BALKUM BAPTIST CH,"Court Of Civil Appeals Judge, Place 4",,,Under Votes,30
+Henry,EDWIN METHODIST CH,"Court Of Civil Appeals Judge, Place 4",,,Under Votes,53
+Henry,GREATER SHILOH BAPT,"Court Of Civil Appeals Judge, Place 4",,,Under Votes,319
+Henry,HALEBURG CITY HALL,"Court Of Civil Appeals Judge, Place 4",,,Under Votes,20
+Henry,HEADLAND METHODIST,"Court Of Civil Appeals Judge, Place 4",,,Under Votes,241
+Henry,JACKSON'S CHAPEL CH,"Court Of Civil Appeals Judge, Place 4",,,Under Votes,131
+Henry,JUDSON BAPT CH,"Court Of Civil Appeals Judge, Place 4",,,Under Votes,122
+Henry,NEWVILLE SENIOR CTR,"Court Of Civil Appeals Judge, Place 4",,,Under Votes,215
+Henry,OLD ZION BAPTIST CH,"Court Of Civil Appeals Judge, Place 4",,,Under Votes,58
+Henry,PROVISIONAL,"Court Of Civil Appeals Judge, Place 4",,,Under Votes,2
+Henry,SARDIS BAPT CH-NORTH,"Court Of Civil Appeals Judge, Place 4",,,Under Votes,74
+Henry,SARDIS BAPT CH-SOUTH,"Court Of Civil Appeals Judge, Place 4",,,Under Votes,32
+Henry,SHORTERVILLE BAPT CH,"Court Of Civil Appeals Judge, Place 4",,,Under Votes,58
+Henry,UNION FREEWILL BAPT,"Court Of Civil Appeals Judge, Place 4",,,Under Votes,35
+Henry,ABBEVILLE 1ST BAPT CH,"Court Of Civil Appeals Judge, Place 5",,REP,Matt Fridy,488
+Henry,ABSENTEE,"Court Of Civil Appeals Judge, Place 5",,REP,Matt Fridy,106
+Henry,BALKUM BAPTIST CH,"Court Of Civil Appeals Judge, Place 5",,REP,Matt Fridy,259
+Henry,EDWIN METHODIST CH,"Court Of Civil Appeals Judge, Place 5",,REP,Matt Fridy,94
+Henry,GREATER SHILOH BAPT,"Court Of Civil Appeals Judge, Place 5",,REP,Matt Fridy,639
+Henry,HALEBURG CITY HALL,"Court Of Civil Appeals Judge, Place 5",,REP,Matt Fridy,153
+Henry,HEADLAND METHODIST,"Court Of Civil Appeals Judge, Place 5",,REP,Matt Fridy,1334
+Henry,JACKSON'S CHAPEL CH,"Court Of Civil Appeals Judge, Place 5",,REP,Matt Fridy,182
+Henry,JUDSON BAPT CH,"Court Of Civil Appeals Judge, Place 5",,REP,Matt Fridy,587
+Henry,NEWVILLE SENIOR CTR,"Court Of Civil Appeals Judge, Place 5",,REP,Matt Fridy,349
+Henry,OLD ZION BAPTIST CH,"Court Of Civil Appeals Judge, Place 5",,REP,Matt Fridy,136
+Henry,PROVISIONAL,"Court Of Civil Appeals Judge, Place 5",,REP,Matt Fridy,1
+Henry,SARDIS BAPT CH-NORTH,"Court Of Civil Appeals Judge, Place 5",,REP,Matt Fridy,98
+Henry,SARDIS BAPT CH-SOUTH,"Court Of Civil Appeals Judge, Place 5",,REP,Matt Fridy,242
+Henry,SHORTERVILLE BAPT CH,"Court Of Civil Appeals Judge, Place 5",,REP,Matt Fridy,80
+Henry,UNION FREEWILL BAPT,"Court Of Civil Appeals Judge, Place 5",,REP,Matt Fridy,139
+Henry,ABBEVILLE 1ST BAPT CH,"Court Of Civil Appeals Judge, Place 5",,NON,Write-ins,16
+Henry,ABSENTEE,"Court Of Civil Appeals Judge, Place 5",,NON,Write-ins,2
+Henry,BALKUM BAPTIST CH,"Court Of Civil Appeals Judge, Place 5",,NON,Write-ins,1
+Henry,EDWIN METHODIST CH,"Court Of Civil Appeals Judge, Place 5",,NON,Write-ins,1
+Henry,GREATER SHILOH BAPT,"Court Of Civil Appeals Judge, Place 5",,NON,Write-ins,21
+Henry,HALEBURG CITY HALL,"Court Of Civil Appeals Judge, Place 5",,NON,Write-ins,4
+Henry,HEADLAND METHODIST,"Court Of Civil Appeals Judge, Place 5",,NON,Write-ins,13
+Henry,JACKSON'S CHAPEL CH,"Court Of Civil Appeals Judge, Place 5",,NON,Write-ins,4
+Henry,JUDSON BAPT CH,"Court Of Civil Appeals Judge, Place 5",,NON,Write-ins,4
+Henry,NEWVILLE SENIOR CTR,"Court Of Civil Appeals Judge, Place 5",,NON,Write-ins,5
+Henry,OLD ZION BAPTIST CH,"Court Of Civil Appeals Judge, Place 5",,NON,Write-ins,2
+Henry,PROVISIONAL,"Court Of Civil Appeals Judge, Place 5",,NON,Write-ins,0
+Henry,SARDIS BAPT CH-NORTH,"Court Of Civil Appeals Judge, Place 5",,NON,Write-ins,1
+Henry,SARDIS BAPT CH-SOUTH,"Court Of Civil Appeals Judge, Place 5",,NON,Write-ins,2
+Henry,SHORTERVILLE BAPT CH,"Court Of Civil Appeals Judge, Place 5",,NON,Write-ins,1
+Henry,UNION FREEWILL BAPT,"Court Of Civil Appeals Judge, Place 5",,NON,Write-ins,2
+Henry,ABBEVILLE 1ST BAPT CH,"Court Of Civil Appeals Judge, Place 5",,,Over Votes,0
+Henry,ABSENTEE,"Court Of Civil Appeals Judge, Place 5",,,Over Votes,0
+Henry,BALKUM BAPTIST CH,"Court Of Civil Appeals Judge, Place 5",,,Over Votes,0
+Henry,EDWIN METHODIST CH,"Court Of Civil Appeals Judge, Place 5",,,Over Votes,0
+Henry,GREATER SHILOH BAPT,"Court Of Civil Appeals Judge, Place 5",,,Over Votes,0
+Henry,HALEBURG CITY HALL,"Court Of Civil Appeals Judge, Place 5",,,Over Votes,0
+Henry,HEADLAND METHODIST,"Court Of Civil Appeals Judge, Place 5",,,Over Votes,0
+Henry,JACKSON'S CHAPEL CH,"Court Of Civil Appeals Judge, Place 5",,,Over Votes,0
+Henry,JUDSON BAPT CH,"Court Of Civil Appeals Judge, Place 5",,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,"Court Of Civil Appeals Judge, Place 5",,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,"Court Of Civil Appeals Judge, Place 5",,,Over Votes,0
+Henry,PROVISIONAL,"Court Of Civil Appeals Judge, Place 5",,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,"Court Of Civil Appeals Judge, Place 5",,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,"Court Of Civil Appeals Judge, Place 5",,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,"Court Of Civil Appeals Judge, Place 5",,,Over Votes,0
+Henry,UNION FREEWILL BAPT,"Court Of Civil Appeals Judge, Place 5",,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,"Court Of Civil Appeals Judge, Place 5",,,Under Votes,408
+Henry,ABSENTEE,"Court Of Civil Appeals Judge, Place 5",,,Under Votes,52
+Henry,BALKUM BAPTIST CH,"Court Of Civil Appeals Judge, Place 5",,,Under Votes,27
+Henry,EDWIN METHODIST CH,"Court Of Civil Appeals Judge, Place 5",,,Under Votes,54
+Henry,GREATER SHILOH BAPT,"Court Of Civil Appeals Judge, Place 5",,,Under Votes,326
+Henry,HALEBURG CITY HALL,"Court Of Civil Appeals Judge, Place 5",,,Under Votes,24
+Henry,HEADLAND METHODIST,"Court Of Civil Appeals Judge, Place 5",,,Under Votes,253
+Henry,JACKSON'S CHAPEL CH,"Court Of Civil Appeals Judge, Place 5",,,Under Votes,131
+Henry,JUDSON BAPT CH,"Court Of Civil Appeals Judge, Place 5",,,Under Votes,124
+Henry,NEWVILLE SENIOR CTR,"Court Of Civil Appeals Judge, Place 5",,,Under Votes,221
+Henry,OLD ZION BAPTIST CH,"Court Of Civil Appeals Judge, Place 5",,,Under Votes,54
+Henry,PROVISIONAL,"Court Of Civil Appeals Judge, Place 5",,,Under Votes,2
+Henry,SARDIS BAPT CH-NORTH,"Court Of Civil Appeals Judge, Place 5",,,Under Votes,70
+Henry,SARDIS BAPT CH-SOUTH,"Court Of Civil Appeals Judge, Place 5",,,Under Votes,34
+Henry,SHORTERVILLE BAPT CH,"Court Of Civil Appeals Judge, Place 5",,,Under Votes,60
+Henry,UNION FREEWILL BAPT,"Court Of Civil Appeals Judge, Place 5",,,Under Votes,34
+Henry,ABBEVILLE 1ST BAPT CH,"Court Of Criminal Appeals Judge, Place 4",,REP,Mary Windom,486
+Henry,ABSENTEE,"Court Of Criminal Appeals Judge, Place 4",,REP,Mary Windom,107
+Henry,BALKUM BAPTIST CH,"Court Of Criminal Appeals Judge, Place 4",,REP,Mary Windom,259
+Henry,EDWIN METHODIST CH,"Court Of Criminal Appeals Judge, Place 4",,REP,Mary Windom,94
+Henry,GREATER SHILOH BAPT,"Court Of Criminal Appeals Judge, Place 4",,REP,Mary Windom,640
+Henry,HALEBURG CITY HALL,"Court Of Criminal Appeals Judge, Place 4",,REP,Mary Windom,153
+Henry,HEADLAND METHODIST,"Court Of Criminal Appeals Judge, Place 4",,REP,Mary Windom,1330
+Henry,JACKSON'S CHAPEL CH,"Court Of Criminal Appeals Judge, Place 4",,REP,Mary Windom,182
+Henry,JUDSON BAPT CH,"Court Of Criminal Appeals Judge, Place 4",,REP,Mary Windom,590
+Henry,NEWVILLE SENIOR CTR,"Court Of Criminal Appeals Judge, Place 4",,REP,Mary Windom,351
+Henry,OLD ZION BAPTIST CH,"Court Of Criminal Appeals Judge, Place 4",,REP,Mary Windom,135
+Henry,PROVISIONAL,"Court Of Criminal Appeals Judge, Place 4",,REP,Mary Windom,1
+Henry,SARDIS BAPT CH-NORTH,"Court Of Criminal Appeals Judge, Place 4",,REP,Mary Windom,94
+Henry,SARDIS BAPT CH-SOUTH,"Court Of Criminal Appeals Judge, Place 4",,REP,Mary Windom,242
+Henry,SHORTERVILLE BAPT CH,"Court Of Criminal Appeals Judge, Place 4",,REP,Mary Windom,78
+Henry,UNION FREEWILL BAPT,"Court Of Criminal Appeals Judge, Place 4",,REP,Mary Windom,138
+Henry,ABBEVILLE 1ST BAPT CH,"Court Of Criminal Appeals Judge, Place 4",,NON,Write-ins,15
+Henry,ABSENTEE,"Court Of Criminal Appeals Judge, Place 4",,NON,Write-ins,2
+Henry,BALKUM BAPTIST CH,"Court Of Criminal Appeals Judge, Place 4",,NON,Write-ins,1
+Henry,EDWIN METHODIST CH,"Court Of Criminal Appeals Judge, Place 4",,NON,Write-ins,1
+Henry,GREATER SHILOH BAPT,"Court Of Criminal Appeals Judge, Place 4",,NON,Write-ins,22
+Henry,HALEBURG CITY HALL,"Court Of Criminal Appeals Judge, Place 4",,NON,Write-ins,4
+Henry,HEADLAND METHODIST,"Court Of Criminal Appeals Judge, Place 4",,NON,Write-ins,13
+Henry,JACKSON'S CHAPEL CH,"Court Of Criminal Appeals Judge, Place 4",,NON,Write-ins,4
+Henry,JUDSON BAPT CH,"Court Of Criminal Appeals Judge, Place 4",,NON,Write-ins,3
+Henry,NEWVILLE SENIOR CTR,"Court Of Criminal Appeals Judge, Place 4",,NON,Write-ins,4
+Henry,OLD ZION BAPTIST CH,"Court Of Criminal Appeals Judge, Place 4",,NON,Write-ins,3
+Henry,PROVISIONAL,"Court Of Criminal Appeals Judge, Place 4",,NON,Write-ins,0
+Henry,SARDIS BAPT CH-NORTH,"Court Of Criminal Appeals Judge, Place 4",,NON,Write-ins,2
+Henry,SARDIS BAPT CH-SOUTH,"Court Of Criminal Appeals Judge, Place 4",,NON,Write-ins,1
+Henry,SHORTERVILLE BAPT CH,"Court Of Criminal Appeals Judge, Place 4",,NON,Write-ins,1
+Henry,UNION FREEWILL BAPT,"Court Of Criminal Appeals Judge, Place 4",,NON,Write-ins,3
+Henry,ABBEVILLE 1ST BAPT CH,"Court Of Criminal Appeals Judge, Place 4",,,Over Votes,0
+Henry,ABSENTEE,"Court Of Criminal Appeals Judge, Place 4",,,Over Votes,0
+Henry,BALKUM BAPTIST CH,"Court Of Criminal Appeals Judge, Place 4",,,Over Votes,0
+Henry,EDWIN METHODIST CH,"Court Of Criminal Appeals Judge, Place 4",,,Over Votes,0
+Henry,GREATER SHILOH BAPT,"Court Of Criminal Appeals Judge, Place 4",,,Over Votes,0
+Henry,HALEBURG CITY HALL,"Court Of Criminal Appeals Judge, Place 4",,,Over Votes,0
+Henry,HEADLAND METHODIST,"Court Of Criminal Appeals Judge, Place 4",,,Over Votes,1
+Henry,JACKSON'S CHAPEL CH,"Court Of Criminal Appeals Judge, Place 4",,,Over Votes,0
+Henry,JUDSON BAPT CH,"Court Of Criminal Appeals Judge, Place 4",,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,"Court Of Criminal Appeals Judge, Place 4",,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,"Court Of Criminal Appeals Judge, Place 4",,,Over Votes,0
+Henry,PROVISIONAL,"Court Of Criminal Appeals Judge, Place 4",,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,"Court Of Criminal Appeals Judge, Place 4",,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,"Court Of Criminal Appeals Judge, Place 4",,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,"Court Of Criminal Appeals Judge, Place 4",,,Over Votes,0
+Henry,UNION FREEWILL BAPT,"Court Of Criminal Appeals Judge, Place 4",,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,"Court Of Criminal Appeals Judge, Place 4",,,Under Votes,411
+Henry,ABSENTEE,"Court Of Criminal Appeals Judge, Place 4",,,Under Votes,51
+Henry,BALKUM BAPTIST CH,"Court Of Criminal Appeals Judge, Place 4",,,Under Votes,27
+Henry,EDWIN METHODIST CH,"Court Of Criminal Appeals Judge, Place 4",,,Under Votes,54
+Henry,GREATER SHILOH BAPT,"Court Of Criminal Appeals Judge, Place 4",,,Under Votes,324
+Henry,HALEBURG CITY HALL,"Court Of Criminal Appeals Judge, Place 4",,,Under Votes,24
+Henry,HEADLAND METHODIST,"Court Of Criminal Appeals Judge, Place 4",,,Under Votes,256
+Henry,JACKSON'S CHAPEL CH,"Court Of Criminal Appeals Judge, Place 4",,,Under Votes,131
+Henry,JUDSON BAPT CH,"Court Of Criminal Appeals Judge, Place 4",,,Under Votes,122
+Henry,NEWVILLE SENIOR CTR,"Court Of Criminal Appeals Judge, Place 4",,,Under Votes,220
+Henry,OLD ZION BAPTIST CH,"Court Of Criminal Appeals Judge, Place 4",,,Under Votes,54
+Henry,PROVISIONAL,"Court Of Criminal Appeals Judge, Place 4",,,Under Votes,2
+Henry,SARDIS BAPT CH-NORTH,"Court Of Criminal Appeals Judge, Place 4",,,Under Votes,73
+Henry,SARDIS BAPT CH-SOUTH,"Court Of Criminal Appeals Judge, Place 4",,,Under Votes,35
+Henry,SHORTERVILLE BAPT CH,"Court Of Criminal Appeals Judge, Place 4",,,Under Votes,62
+Henry,UNION FREEWILL BAPT,"Court Of Criminal Appeals Judge, Place 4",,,Under Votes,34
+Henry,ABBEVILLE 1ST BAPT CH,"Court Of Criminal Appeals Judge, Place 5",,REP,Riggs Walker,489
+Henry,ABSENTEE,"Court Of Criminal Appeals Judge, Place 5",,REP,Riggs Walker,106
+Henry,BALKUM BAPTIST CH,"Court Of Criminal Appeals Judge, Place 5",,REP,Riggs Walker,258
+Henry,EDWIN METHODIST CH,"Court Of Criminal Appeals Judge, Place 5",,REP,Riggs Walker,94
+Henry,GREATER SHILOH BAPT,"Court Of Criminal Appeals Judge, Place 5",,REP,Riggs Walker,640
+Henry,HALEBURG CITY HALL,"Court Of Criminal Appeals Judge, Place 5",,REP,Riggs Walker,152
+Henry,HEADLAND METHODIST,"Court Of Criminal Appeals Judge, Place 5",,REP,Riggs Walker,1332
+Henry,JACKSON'S CHAPEL CH,"Court Of Criminal Appeals Judge, Place 5",,REP,Riggs Walker,180
+Henry,JUDSON BAPT CH,"Court Of Criminal Appeals Judge, Place 5",,REP,Riggs Walker,589
+Henry,NEWVILLE SENIOR CTR,"Court Of Criminal Appeals Judge, Place 5",,REP,Riggs Walker,351
+Henry,OLD ZION BAPTIST CH,"Court Of Criminal Appeals Judge, Place 5",,REP,Riggs Walker,134
+Henry,PROVISIONAL,"Court Of Criminal Appeals Judge, Place 5",,REP,Riggs Walker,1
+Henry,SARDIS BAPT CH-NORTH,"Court Of Criminal Appeals Judge, Place 5",,REP,Riggs Walker,96
+Henry,SARDIS BAPT CH-SOUTH,"Court Of Criminal Appeals Judge, Place 5",,REP,Riggs Walker,241
+Henry,SHORTERVILLE BAPT CH,"Court Of Criminal Appeals Judge, Place 5",,REP,Riggs Walker,79
+Henry,UNION FREEWILL BAPT,"Court Of Criminal Appeals Judge, Place 5",,REP,Riggs Walker,137
+Henry,ABBEVILLE 1ST BAPT CH,"Court Of Criminal Appeals Judge, Place 5",,NON,Write-ins,12
+Henry,ABSENTEE,"Court Of Criminal Appeals Judge, Place 5",,NON,Write-ins,2
+Henry,BALKUM BAPTIST CH,"Court Of Criminal Appeals Judge, Place 5",,NON,Write-ins,1
+Henry,EDWIN METHODIST CH,"Court Of Criminal Appeals Judge, Place 5",,NON,Write-ins,1
+Henry,GREATER SHILOH BAPT,"Court Of Criminal Appeals Judge, Place 5",,NON,Write-ins,22
+Henry,HALEBURG CITY HALL,"Court Of Criminal Appeals Judge, Place 5",,NON,Write-ins,3
+Henry,HEADLAND METHODIST,"Court Of Criminal Appeals Judge, Place 5",,NON,Write-ins,11
+Henry,JACKSON'S CHAPEL CH,"Court Of Criminal Appeals Judge, Place 5",,NON,Write-ins,3
+Henry,JUDSON BAPT CH,"Court Of Criminal Appeals Judge, Place 5",,NON,Write-ins,3
+Henry,NEWVILLE SENIOR CTR,"Court Of Criminal Appeals Judge, Place 5",,NON,Write-ins,4
+Henry,OLD ZION BAPTIST CH,"Court Of Criminal Appeals Judge, Place 5",,NON,Write-ins,3
+Henry,PROVISIONAL,"Court Of Criminal Appeals Judge, Place 5",,NON,Write-ins,0
+Henry,SARDIS BAPT CH-NORTH,"Court Of Criminal Appeals Judge, Place 5",,NON,Write-ins,1
+Henry,SARDIS BAPT CH-SOUTH,"Court Of Criminal Appeals Judge, Place 5",,NON,Write-ins,1
+Henry,SHORTERVILLE BAPT CH,"Court Of Criminal Appeals Judge, Place 5",,NON,Write-ins,0
+Henry,UNION FREEWILL BAPT,"Court Of Criminal Appeals Judge, Place 5",,NON,Write-ins,2
+Henry,ABBEVILLE 1ST BAPT CH,"Court Of Criminal Appeals Judge, Place 5",,,Over Votes,0
+Henry,ABSENTEE,"Court Of Criminal Appeals Judge, Place 5",,,Over Votes,0
+Henry,BALKUM BAPTIST CH,"Court Of Criminal Appeals Judge, Place 5",,,Over Votes,0
+Henry,EDWIN METHODIST CH,"Court Of Criminal Appeals Judge, Place 5",,,Over Votes,0
+Henry,GREATER SHILOH BAPT,"Court Of Criminal Appeals Judge, Place 5",,,Over Votes,0
+Henry,HALEBURG CITY HALL,"Court Of Criminal Appeals Judge, Place 5",,,Over Votes,0
+Henry,HEADLAND METHODIST,"Court Of Criminal Appeals Judge, Place 5",,,Over Votes,0
+Henry,JACKSON'S CHAPEL CH,"Court Of Criminal Appeals Judge, Place 5",,,Over Votes,0
+Henry,JUDSON BAPT CH,"Court Of Criminal Appeals Judge, Place 5",,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,"Court Of Criminal Appeals Judge, Place 5",,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,"Court Of Criminal Appeals Judge, Place 5",,,Over Votes,0
+Henry,PROVISIONAL,"Court Of Criminal Appeals Judge, Place 5",,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,"Court Of Criminal Appeals Judge, Place 5",,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,"Court Of Criminal Appeals Judge, Place 5",,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,"Court Of Criminal Appeals Judge, Place 5",,,Over Votes,0
+Henry,UNION FREEWILL BAPT,"Court Of Criminal Appeals Judge, Place 5",,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,"Court Of Criminal Appeals Judge, Place 5",,,Under Votes,411
+Henry,ABSENTEE,"Court Of Criminal Appeals Judge, Place 5",,,Under Votes,52
+Henry,BALKUM BAPTIST CH,"Court Of Criminal Appeals Judge, Place 5",,,Under Votes,28
+Henry,EDWIN METHODIST CH,"Court Of Criminal Appeals Judge, Place 5",,,Under Votes,54
+Henry,GREATER SHILOH BAPT,"Court Of Criminal Appeals Judge, Place 5",,,Under Votes,324
+Henry,HALEBURG CITY HALL,"Court Of Criminal Appeals Judge, Place 5",,,Under Votes,26
+Henry,HEADLAND METHODIST,"Court Of Criminal Appeals Judge, Place 5",,,Under Votes,257
+Henry,JACKSON'S CHAPEL CH,"Court Of Criminal Appeals Judge, Place 5",,,Under Votes,134
+Henry,JUDSON BAPT CH,"Court Of Criminal Appeals Judge, Place 5",,,Under Votes,123
+Henry,NEWVILLE SENIOR CTR,"Court Of Criminal Appeals Judge, Place 5",,,Under Votes,220
+Henry,OLD ZION BAPTIST CH,"Court Of Criminal Appeals Judge, Place 5",,,Under Votes,55
+Henry,PROVISIONAL,"Court Of Criminal Appeals Judge, Place 5",,,Under Votes,2
+Henry,SARDIS BAPT CH-NORTH,"Court Of Criminal Appeals Judge, Place 5",,,Under Votes,72
+Henry,SARDIS BAPT CH-SOUTH,"Court Of Criminal Appeals Judge, Place 5",,,Under Votes,36
+Henry,SHORTERVILLE BAPT CH,"Court Of Criminal Appeals Judge, Place 5",,,Under Votes,62
+Henry,UNION FREEWILL BAPT,"Court Of Criminal Appeals Judge, Place 5",,,Under Votes,36
+Henry,ABBEVILLE 1ST BAPT CH,"Public Service Commission, Place 1",,DEM,James O. Gordon,443
+Henry,ABSENTEE,"Public Service Commission, Place 1",,DEM,James O. Gordon,66
+Henry,BALKUM BAPTIST CH,"Public Service Commission, Place 1",,DEM,James O. Gordon,27
+Henry,EDWIN METHODIST CH,"Public Service Commission, Place 1",,DEM,James O. Gordon,56
+Henry,GREATER SHILOH BAPT,"Public Service Commission, Place 1",,DEM,James O. Gordon,379
+Henry,HALEBURG CITY HALL,"Public Service Commission, Place 1",,DEM,James O. Gordon,22
+Henry,HEADLAND METHODIST,"Public Service Commission, Place 1",,DEM,James O. Gordon,275
+Henry,JACKSON'S CHAPEL CH,"Public Service Commission, Place 1",,DEM,James O. Gordon,142
+Henry,JUDSON BAPT CH,"Public Service Commission, Place 1",,DEM,James O. Gordon,131
+Henry,NEWVILLE SENIOR CTR,"Public Service Commission, Place 1",,DEM,James O. Gordon,224
+Henry,OLD ZION BAPTIST CH,"Public Service Commission, Place 1",,DEM,James O. Gordon,63
+Henry,PROVISIONAL,"Public Service Commission, Place 1",,DEM,James O. Gordon,2
+Henry,SARDIS BAPT CH-NORTH,"Public Service Commission, Place 1",,DEM,James O. Gordon,74
+Henry,SARDIS BAPT CH-SOUTH,"Public Service Commission, Place 1",,DEM,James O. Gordon,34
+Henry,SHORTERVILLE BAPT CH,"Public Service Commission, Place 1",,DEM,James O. Gordon,65
+Henry,UNION FREEWILL BAPT,"Public Service Commission, Place 1",,DEM,James O. Gordon,43
+Henry,ABBEVILLE 1ST BAPT CH,"Public Service Commission, Place 1",,REP,Matt Gentry,456
+Henry,ABSENTEE,"Public Service Commission, Place 1",,REP,Matt Gentry,93
+Henry,BALKUM BAPTIST CH,"Public Service Commission, Place 1",,REP,Matt Gentry,257
+Henry,EDWIN METHODIST CH,"Public Service Commission, Place 1",,REP,Matt Gentry,89
+Henry,GREATER SHILOH BAPT,"Public Service Commission, Place 1",,REP,Matt Gentry,594
+Henry,HALEBURG CITY HALL,"Public Service Commission, Place 1",,REP,Matt Gentry,157
+Henry,HEADLAND METHODIST,"Public Service Commission, Place 1",,REP,Matt Gentry,1292
+Henry,JACKSON'S CHAPEL CH,"Public Service Commission, Place 1",,REP,Matt Gentry,169
+Henry,JUDSON BAPT CH,"Public Service Commission, Place 1",,REP,Matt Gentry,571
+Henry,NEWVILLE SENIOR CTR,"Public Service Commission, Place 1",,REP,Matt Gentry,341
+Henry,OLD ZION BAPTIST CH,"Public Service Commission, Place 1",,REP,Matt Gentry,125
+Henry,PROVISIONAL,"Public Service Commission, Place 1",,REP,Matt Gentry,1
+Henry,SARDIS BAPT CH-NORTH,"Public Service Commission, Place 1",,REP,Matt Gentry,92
+Henry,SARDIS BAPT CH-SOUTH,"Public Service Commission, Place 1",,REP,Matt Gentry,238
+Henry,SHORTERVILLE BAPT CH,"Public Service Commission, Place 1",,REP,Matt Gentry,74
+Henry,UNION FREEWILL BAPT,"Public Service Commission, Place 1",,REP,Matt Gentry,129
+Henry,ABBEVILLE 1ST BAPT CH,"Public Service Commission, Place 1",,NON,Write-ins,0
+Henry,ABSENTEE,"Public Service Commission, Place 1",,NON,Write-ins,0
+Henry,BALKUM BAPTIST CH,"Public Service Commission, Place 1",,NON,Write-ins,0
+Henry,EDWIN METHODIST CH,"Public Service Commission, Place 1",,NON,Write-ins,1
+Henry,GREATER SHILOH BAPT,"Public Service Commission, Place 1",,NON,Write-ins,0
+Henry,HALEBURG CITY HALL,"Public Service Commission, Place 1",,NON,Write-ins,1
+Henry,HEADLAND METHODIST,"Public Service Commission, Place 1",,NON,Write-ins,2
+Henry,JACKSON'S CHAPEL CH,"Public Service Commission, Place 1",,NON,Write-ins,0
+Henry,JUDSON BAPT CH,"Public Service Commission, Place 1",,NON,Write-ins,0
+Henry,NEWVILLE SENIOR CTR,"Public Service Commission, Place 1",,NON,Write-ins,0
+Henry,OLD ZION BAPTIST CH,"Public Service Commission, Place 1",,NON,Write-ins,1
+Henry,PROVISIONAL,"Public Service Commission, Place 1",,NON,Write-ins,0
+Henry,SARDIS BAPT CH-NORTH,"Public Service Commission, Place 1",,NON,Write-ins,0
+Henry,SARDIS BAPT CH-SOUTH,"Public Service Commission, Place 1",,NON,Write-ins,0
+Henry,SHORTERVILLE BAPT CH,"Public Service Commission, Place 1",,NON,Write-ins,0
+Henry,UNION FREEWILL BAPT,"Public Service Commission, Place 1",,NON,Write-ins,0
+Henry,ABBEVILLE 1ST BAPT CH,"Public Service Commission, Place 1",,,Over Votes,1
+Henry,ABSENTEE,"Public Service Commission, Place 1",,,Over Votes,0
+Henry,BALKUM BAPTIST CH,"Public Service Commission, Place 1",,,Over Votes,0
+Henry,EDWIN METHODIST CH,"Public Service Commission, Place 1",,,Over Votes,0
+Henry,GREATER SHILOH BAPT,"Public Service Commission, Place 1",,,Over Votes,0
+Henry,HALEBURG CITY HALL,"Public Service Commission, Place 1",,,Over Votes,0
+Henry,HEADLAND METHODIST,"Public Service Commission, Place 1",,,Over Votes,0
+Henry,JACKSON'S CHAPEL CH,"Public Service Commission, Place 1",,,Over Votes,0
+Henry,JUDSON BAPT CH,"Public Service Commission, Place 1",,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,"Public Service Commission, Place 1",,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,"Public Service Commission, Place 1",,,Over Votes,0
+Henry,PROVISIONAL,"Public Service Commission, Place 1",,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,"Public Service Commission, Place 1",,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,"Public Service Commission, Place 1",,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,"Public Service Commission, Place 1",,,Over Votes,0
+Henry,UNION FREEWILL BAPT,"Public Service Commission, Place 1",,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,"Public Service Commission, Place 1",,,Under Votes,12
+Henry,ABSENTEE,"Public Service Commission, Place 1",,,Under Votes,1
+Henry,BALKUM BAPTIST CH,"Public Service Commission, Place 1",,,Under Votes,3
+Henry,EDWIN METHODIST CH,"Public Service Commission, Place 1",,,Under Votes,3
+Henry,GREATER SHILOH BAPT,"Public Service Commission, Place 1",,,Under Votes,13
+Henry,HALEBURG CITY HALL,"Public Service Commission, Place 1",,,Under Votes,1
+Henry,HEADLAND METHODIST,"Public Service Commission, Place 1",,,Under Votes,31
+Henry,JACKSON'S CHAPEL CH,"Public Service Commission, Place 1",,,Under Votes,6
+Henry,JUDSON BAPT CH,"Public Service Commission, Place 1",,,Under Votes,13
+Henry,NEWVILLE SENIOR CTR,"Public Service Commission, Place 1",,,Under Votes,10
+Henry,OLD ZION BAPTIST CH,"Public Service Commission, Place 1",,,Under Votes,3
+Henry,PROVISIONAL,"Public Service Commission, Place 1",,,Under Votes,0
+Henry,SARDIS BAPT CH-NORTH,"Public Service Commission, Place 1",,,Under Votes,3
+Henry,SARDIS BAPT CH-SOUTH,"Public Service Commission, Place 1",,,Under Votes,6
+Henry,SHORTERVILLE BAPT CH,"Public Service Commission, Place 1",,,Under Votes,2
+Henry,UNION FREEWILL BAPT,"Public Service Commission, Place 1",,,Under Votes,3
+Henry,ABBEVILLE 1ST BAPT CH,"Public Service Commission, Place 2",,DEM,Sheila D. McNeil,442
+Henry,ABSENTEE,"Public Service Commission, Place 2",,DEM,Sheila D. McNeil,65
+Henry,BALKUM BAPTIST CH,"Public Service Commission, Place 2",,DEM,Sheila D. McNeil,29
+Henry,EDWIN METHODIST CH,"Public Service Commission, Place 2",,DEM,Sheila D. McNeil,55
+Henry,GREATER SHILOH BAPT,"Public Service Commission, Place 2",,DEM,Sheila D. McNeil,390
+Henry,HALEBURG CITY HALL,"Public Service Commission, Place 2",,DEM,Sheila D. McNeil,23
+Henry,HEADLAND METHODIST,"Public Service Commission, Place 2",,DEM,Sheila D. McNeil,281
+Henry,JACKSON'S CHAPEL CH,"Public Service Commission, Place 2",,DEM,Sheila D. McNeil,138
+Henry,JUDSON BAPT CH,"Public Service Commission, Place 2",,DEM,Sheila D. McNeil,133
+Henry,NEWVILLE SENIOR CTR,"Public Service Commission, Place 2",,DEM,Sheila D. McNeil,221
+Henry,OLD ZION BAPTIST CH,"Public Service Commission, Place 2",,DEM,Sheila D. McNeil,66
+Henry,PROVISIONAL,"Public Service Commission, Place 2",,DEM,Sheila D. McNeil,2
+Henry,SARDIS BAPT CH-NORTH,"Public Service Commission, Place 2",,DEM,Sheila D. McNeil,77
+Henry,SARDIS BAPT CH-SOUTH,"Public Service Commission, Place 2",,DEM,Sheila D. McNeil,35
+Henry,SHORTERVILLE BAPT CH,"Public Service Commission, Place 2",,DEM,Sheila D. McNeil,66
+Henry,UNION FREEWILL BAPT,"Public Service Commission, Place 2",,DEM,Sheila D. McNeil,44
+Henry,ABBEVILLE 1ST BAPT CH,"Public Service Commission, Place 2",,REP,Jim Zig Zeigler,459
+Henry,ABSENTEE,"Public Service Commission, Place 2",,REP,Jim Zig Zeigler,94
+Henry,BALKUM BAPTIST CH,"Public Service Commission, Place 2",,REP,Jim Zig Zeigler,256
+Henry,EDWIN METHODIST CH,"Public Service Commission, Place 2",,REP,Jim Zig Zeigler,92
+Henry,GREATER SHILOH BAPT,"Public Service Commission, Place 2",,REP,Jim Zig Zeigler,585
+Henry,HALEBURG CITY HALL,"Public Service Commission, Place 2",,REP,Jim Zig Zeigler,156
+Henry,HEADLAND METHODIST,"Public Service Commission, Place 2",,REP,Jim Zig Zeigler,1294
+Henry,JACKSON'S CHAPEL CH,"Public Service Commission, Place 2",,REP,Jim Zig Zeigler,176
+Henry,JUDSON BAPT CH,"Public Service Commission, Place 2",,REP,Jim Zig Zeigler,571
+Henry,NEWVILLE SENIOR CTR,"Public Service Commission, Place 2",,REP,Jim Zig Zeigler,348
+Henry,OLD ZION BAPTIST CH,"Public Service Commission, Place 2",,REP,Jim Zig Zeigler,123
+Henry,PROVISIONAL,"Public Service Commission, Place 2",,REP,Jim Zig Zeigler,1
+Henry,SARDIS BAPT CH-NORTH,"Public Service Commission, Place 2",,REP,Jim Zig Zeigler,90
+Henry,SARDIS BAPT CH-SOUTH,"Public Service Commission, Place 2",,REP,Jim Zig Zeigler,241
+Henry,SHORTERVILLE BAPT CH,"Public Service Commission, Place 2",,REP,Jim Zig Zeigler,74
+Henry,UNION FREEWILL BAPT,"Public Service Commission, Place 2",,REP,Jim Zig Zeigler,130
+Henry,ABBEVILLE 1ST BAPT CH,"Public Service Commission, Place 2",,NON,Write-ins,0
+Henry,ABSENTEE,"Public Service Commission, Place 2",,NON,Write-ins,0
+Henry,BALKUM BAPTIST CH,"Public Service Commission, Place 2",,NON,Write-ins,0
+Henry,EDWIN METHODIST CH,"Public Service Commission, Place 2",,NON,Write-ins,1
+Henry,GREATER SHILOH BAPT,"Public Service Commission, Place 2",,NON,Write-ins,1
+Henry,HALEBURG CITY HALL,"Public Service Commission, Place 2",,NON,Write-ins,1
+Henry,HEADLAND METHODIST,"Public Service Commission, Place 2",,NON,Write-ins,2
+Henry,JACKSON'S CHAPEL CH,"Public Service Commission, Place 2",,NON,Write-ins,0
+Henry,JUDSON BAPT CH,"Public Service Commission, Place 2",,NON,Write-ins,0
+Henry,NEWVILLE SENIOR CTR,"Public Service Commission, Place 2",,NON,Write-ins,0
+Henry,OLD ZION BAPTIST CH,"Public Service Commission, Place 2",,NON,Write-ins,0
+Henry,PROVISIONAL,"Public Service Commission, Place 2",,NON,Write-ins,0
+Henry,SARDIS BAPT CH-NORTH,"Public Service Commission, Place 2",,NON,Write-ins,0
+Henry,SARDIS BAPT CH-SOUTH,"Public Service Commission, Place 2",,NON,Write-ins,0
+Henry,SHORTERVILLE BAPT CH,"Public Service Commission, Place 2",,NON,Write-ins,0
+Henry,UNION FREEWILL BAPT,"Public Service Commission, Place 2",,NON,Write-ins,0
+Henry,ABBEVILLE 1ST BAPT CH,"Public Service Commission, Place 2",,,Over Votes,1
+Henry,ABSENTEE,"Public Service Commission, Place 2",,,Over Votes,0
+Henry,BALKUM BAPTIST CH,"Public Service Commission, Place 2",,,Over Votes,0
+Henry,EDWIN METHODIST CH,"Public Service Commission, Place 2",,,Over Votes,0
+Henry,GREATER SHILOH BAPT,"Public Service Commission, Place 2",,,Over Votes,1
+Henry,HALEBURG CITY HALL,"Public Service Commission, Place 2",,,Over Votes,0
+Henry,HEADLAND METHODIST,"Public Service Commission, Place 2",,,Over Votes,0
+Henry,JACKSON'S CHAPEL CH,"Public Service Commission, Place 2",,,Over Votes,0
+Henry,JUDSON BAPT CH,"Public Service Commission, Place 2",,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,"Public Service Commission, Place 2",,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,"Public Service Commission, Place 2",,,Over Votes,0
+Henry,PROVISIONAL,"Public Service Commission, Place 2",,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,"Public Service Commission, Place 2",,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,"Public Service Commission, Place 2",,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,"Public Service Commission, Place 2",,,Over Votes,0
+Henry,UNION FREEWILL BAPT,"Public Service Commission, Place 2",,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,"Public Service Commission, Place 2",,,Under Votes,10
+Henry,ABSENTEE,"Public Service Commission, Place 2",,,Under Votes,1
+Henry,BALKUM BAPTIST CH,"Public Service Commission, Place 2",,,Under Votes,2
+Henry,EDWIN METHODIST CH,"Public Service Commission, Place 2",,,Under Votes,1
+Henry,GREATER SHILOH BAPT,"Public Service Commission, Place 2",,,Under Votes,9
+Henry,HALEBURG CITY HALL,"Public Service Commission, Place 2",,,Under Votes,1
+Henry,HEADLAND METHODIST,"Public Service Commission, Place 2",,,Under Votes,23
+Henry,JACKSON'S CHAPEL CH,"Public Service Commission, Place 2",,,Under Votes,3
+Henry,JUDSON BAPT CH,"Public Service Commission, Place 2",,,Under Votes,11
+Henry,NEWVILLE SENIOR CTR,"Public Service Commission, Place 2",,,Under Votes,6
+Henry,OLD ZION BAPTIST CH,"Public Service Commission, Place 2",,,Under Votes,3
+Henry,PROVISIONAL,"Public Service Commission, Place 2",,,Under Votes,0
+Henry,SARDIS BAPT CH-NORTH,"Public Service Commission, Place 2",,,Under Votes,2
+Henry,SARDIS BAPT CH-SOUTH,"Public Service Commission, Place 2",,,Under Votes,2
+Henry,SHORTERVILLE BAPT CH,"Public Service Commission, Place 2",,,Under Votes,1
+Henry,UNION FREEWILL BAPT,"Public Service Commission, Place 2",,,Under Votes,1
+Henry,ABBEVILLE 1ST BAPT CH,State Board Of Education Member,2,DEM,Jamie McCurry,439
+Henry,ABSENTEE,State Board Of Education Member,2,DEM,Jamie McCurry,65
+Henry,BALKUM BAPTIST CH,State Board Of Education Member,2,DEM,Jamie McCurry,24
+Henry,EDWIN METHODIST CH,State Board Of Education Member,2,DEM,Jamie McCurry,57
+Henry,GREATER SHILOH BAPT,State Board Of Education Member,2,DEM,Jamie McCurry,387
+Henry,HALEBURG CITY HALL,State Board Of Education Member,2,DEM,Jamie McCurry,22
+Henry,HEADLAND METHODIST,State Board Of Education Member,2,DEM,Jamie McCurry,282
+Henry,JACKSON'S CHAPEL CH,State Board Of Education Member,2,DEM,Jamie McCurry,137
+Henry,JUDSON BAPT CH,State Board Of Education Member,2,DEM,Jamie McCurry,132
+Henry,NEWVILLE SENIOR CTR,State Board Of Education Member,2,DEM,Jamie McCurry,225
+Henry,OLD ZION BAPTIST CH,State Board Of Education Member,2,DEM,Jamie McCurry,64
+Henry,PROVISIONAL,State Board Of Education Member,2,DEM,Jamie McCurry,2
+Henry,SARDIS BAPT CH-NORTH,State Board Of Education Member,2,DEM,Jamie McCurry,75
+Henry,SARDIS BAPT CH-SOUTH,State Board Of Education Member,2,DEM,Jamie McCurry,33
+Henry,SHORTERVILLE BAPT CH,State Board Of Education Member,2,DEM,Jamie McCurry,64
+Henry,UNION FREEWILL BAPT,State Board Of Education Member,2,DEM,Jamie McCurry,42
+Henry,ABBEVILLE 1ST BAPT CH,State Board Of Education Member,2,REP,Tracie West,461
+Henry,ABSENTEE,State Board Of Education Member,2,REP,Tracie West,92
+Henry,BALKUM BAPTIST CH,State Board Of Education Member,2,REP,Tracie West,258
+Henry,EDWIN METHODIST CH,State Board Of Education Member,2,REP,Tracie West,88
+Henry,GREATER SHILOH BAPT,State Board Of Education Member,2,REP,Tracie West,590
+Henry,HALEBURG CITY HALL,State Board Of Education Member,2,REP,Tracie West,156
+Henry,HEADLAND METHODIST,State Board Of Education Member,2,REP,Tracie West,1291
+Henry,JACKSON'S CHAPEL CH,State Board Of Education Member,2,REP,Tracie West,177
+Henry,JUDSON BAPT CH,State Board Of Education Member,2,REP,Tracie West,573
+Henry,NEWVILLE SENIOR CTR,State Board Of Education Member,2,REP,Tracie West,342
+Henry,OLD ZION BAPTIST CH,State Board Of Education Member,2,REP,Tracie West,125
+Henry,PROVISIONAL,State Board Of Education Member,2,REP,Tracie West,1
+Henry,SARDIS BAPT CH-NORTH,State Board Of Education Member,2,REP,Tracie West,92
+Henry,SARDIS BAPT CH-SOUTH,State Board Of Education Member,2,REP,Tracie West,239
+Henry,SHORTERVILLE BAPT CH,State Board Of Education Member,2,REP,Tracie West,75
+Henry,UNION FREEWILL BAPT,State Board Of Education Member,2,REP,Tracie West,131
+Henry,ABBEVILLE 1ST BAPT CH,State Board Of Education Member,2,NON,Write-ins,1
+Henry,ABSENTEE,State Board Of Education Member,2,NON,Write-ins,1
+Henry,BALKUM BAPTIST CH,State Board Of Education Member,2,NON,Write-ins,1
+Henry,EDWIN METHODIST CH,State Board Of Education Member,2,NON,Write-ins,2
+Henry,GREATER SHILOH BAPT,State Board Of Education Member,2,NON,Write-ins,0
+Henry,HALEBURG CITY HALL,State Board Of Education Member,2,NON,Write-ins,1
+Henry,HEADLAND METHODIST,State Board Of Education Member,2,NON,Write-ins,2
+Henry,JACKSON'S CHAPEL CH,State Board Of Education Member,2,NON,Write-ins,0
+Henry,JUDSON BAPT CH,State Board Of Education Member,2,NON,Write-ins,0
+Henry,NEWVILLE SENIOR CTR,State Board Of Education Member,2,NON,Write-ins,0
+Henry,OLD ZION BAPTIST CH,State Board Of Education Member,2,NON,Write-ins,1
+Henry,PROVISIONAL,State Board Of Education Member,2,NON,Write-ins,0
+Henry,SARDIS BAPT CH-NORTH,State Board Of Education Member,2,NON,Write-ins,0
+Henry,SARDIS BAPT CH-SOUTH,State Board Of Education Member,2,NON,Write-ins,0
+Henry,SHORTERVILLE BAPT CH,State Board Of Education Member,2,NON,Write-ins,0
+Henry,UNION FREEWILL BAPT,State Board Of Education Member,2,NON,Write-ins,0
+Henry,ABBEVILLE 1ST BAPT CH,State Board Of Education Member,2,,Over Votes,1
+Henry,ABSENTEE,State Board Of Education Member,2,,Over Votes,0
+Henry,BALKUM BAPTIST CH,State Board Of Education Member,2,,Over Votes,0
+Henry,EDWIN METHODIST CH,State Board Of Education Member,2,,Over Votes,0
+Henry,GREATER SHILOH BAPT,State Board Of Education Member,2,,Over Votes,0
+Henry,HALEBURG CITY HALL,State Board Of Education Member,2,,Over Votes,0
+Henry,HEADLAND METHODIST,State Board Of Education Member,2,,Over Votes,0
+Henry,JACKSON'S CHAPEL CH,State Board Of Education Member,2,,Over Votes,0
+Henry,JUDSON BAPT CH,State Board Of Education Member,2,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,State Board Of Education Member,2,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,State Board Of Education Member,2,,Over Votes,0
+Henry,PROVISIONAL,State Board Of Education Member,2,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,State Board Of Education Member,2,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,State Board Of Education Member,2,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,State Board Of Education Member,2,,Over Votes,0
+Henry,UNION FREEWILL BAPT,State Board Of Education Member,2,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,State Board Of Education Member,2,,Under Votes,10
+Henry,ABSENTEE,State Board Of Education Member,2,,Under Votes,2
+Henry,BALKUM BAPTIST CH,State Board Of Education Member,2,,Under Votes,4
+Henry,EDWIN METHODIST CH,State Board Of Education Member,2,,Under Votes,2
+Henry,GREATER SHILOH BAPT,State Board Of Education Member,2,,Under Votes,9
+Henry,HALEBURG CITY HALL,State Board Of Education Member,2,,Under Votes,2
+Henry,HEADLAND METHODIST,State Board Of Education Member,2,,Under Votes,25
+Henry,JACKSON'S CHAPEL CH,State Board Of Education Member,2,,Under Votes,3
+Henry,JUDSON BAPT CH,State Board Of Education Member,2,,Under Votes,10
+Henry,NEWVILLE SENIOR CTR,State Board Of Education Member,2,,Under Votes,8
+Henry,OLD ZION BAPTIST CH,State Board Of Education Member,2,,Under Votes,2
+Henry,PROVISIONAL,State Board Of Education Member,2,,Under Votes,0
+Henry,SARDIS BAPT CH-NORTH,State Board Of Education Member,2,,Under Votes,2
+Henry,SARDIS BAPT CH-SOUTH,State Board Of Education Member,2,,Under Votes,6
+Henry,SHORTERVILLE BAPT CH,State Board Of Education Member,2,,Under Votes,2
+Henry,UNION FREEWILL BAPT,State Board Of Education Member,2,,Under Votes,2
+Henry,ABBEVILLE 1ST BAPT CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,REP,Todd Derrick,499
+Henry,ABSENTEE,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,REP,Todd Derrick,106
+Henry,BALKUM BAPTIST CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,REP,Todd Derrick,261
+Henry,EDWIN METHODIST CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,REP,Todd Derrick,93
+Henry,GREATER SHILOH BAPT,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,REP,Todd Derrick,641
+Henry,HALEBURG CITY HALL,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,REP,Todd Derrick,153
+Henry,HEADLAND METHODIST,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,REP,Todd Derrick,1334
+Henry,JACKSON'S CHAPEL CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,REP,Todd Derrick,182
+Henry,JUDSON BAPT CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,REP,Todd Derrick,591
+Henry,NEWVILLE SENIOR CTR,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,REP,Todd Derrick,349
+Henry,OLD ZION BAPTIST CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,REP,Todd Derrick,136
+Henry,PROVISIONAL,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,REP,Todd Derrick,1
+Henry,SARDIS BAPT CH-NORTH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,REP,Todd Derrick,93
+Henry,SARDIS BAPT CH-SOUTH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,REP,Todd Derrick,241
+Henry,SHORTERVILLE BAPT CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,REP,Todd Derrick,77
+Henry,UNION FREEWILL BAPT,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,REP,Todd Derrick,135
+Henry,ABBEVILLE 1ST BAPT CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,NON,Write-ins,9
+Henry,ABSENTEE,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,NON,Write-ins,2
+Henry,BALKUM BAPTIST CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,NON,Write-ins,1
+Henry,EDWIN METHODIST CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,NON,Write-ins,2
+Henry,GREATER SHILOH BAPT,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,NON,Write-ins,26
+Henry,HALEBURG CITY HALL,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,NON,Write-ins,4
+Henry,HEADLAND METHODIST,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,NON,Write-ins,17
+Henry,JACKSON'S CHAPEL CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,NON,Write-ins,4
+Henry,JUDSON BAPT CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,NON,Write-ins,4
+Henry,NEWVILLE SENIOR CTR,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,NON,Write-ins,7
+Henry,OLD ZION BAPTIST CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,NON,Write-ins,2
+Henry,PROVISIONAL,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,NON,Write-ins,0
+Henry,SARDIS BAPT CH-NORTH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,NON,Write-ins,2
+Henry,SARDIS BAPT CH-SOUTH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,NON,Write-ins,2
+Henry,SHORTERVILLE BAPT CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,NON,Write-ins,3
+Henry,UNION FREEWILL BAPT,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,NON,Write-ins,2
+Henry,ABBEVILLE 1ST BAPT CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Over Votes,0
+Henry,ABSENTEE,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Over Votes,0
+Henry,BALKUM BAPTIST CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Over Votes,0
+Henry,EDWIN METHODIST CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Over Votes,0
+Henry,GREATER SHILOH BAPT,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Over Votes,0
+Henry,HALEBURG CITY HALL,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Over Votes,0
+Henry,HEADLAND METHODIST,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Over Votes,0
+Henry,JACKSON'S CHAPEL CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Over Votes,0
+Henry,JUDSON BAPT CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Over Votes,0
+Henry,PROVISIONAL,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Over Votes,0
+Henry,UNION FREEWILL BAPT,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Under Votes,404
+Henry,ABSENTEE,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Under Votes,52
+Henry,BALKUM BAPTIST CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Under Votes,25
+Henry,EDWIN METHODIST CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Under Votes,54
+Henry,GREATER SHILOH BAPT,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Under Votes,319
+Henry,HALEBURG CITY HALL,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Under Votes,24
+Henry,HEADLAND METHODIST,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Under Votes,249
+Henry,JACKSON'S CHAPEL CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Under Votes,131
+Henry,JUDSON BAPT CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Under Votes,120
+Henry,NEWVILLE SENIOR CTR,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Under Votes,219
+Henry,OLD ZION BAPTIST CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Under Votes,54
+Henry,PROVISIONAL,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Under Votes,2
+Henry,SARDIS BAPT CH-NORTH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Under Votes,74
+Henry,SARDIS BAPT CH-SOUTH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Under Votes,35
+Henry,SHORTERVILLE BAPT CH,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Under Votes,61
+Henry,UNION FREEWILL BAPT,"Circuit Court Judge, 20Th Judicial Circuit, Place 5",,,Under Votes,38
+Henry,ABBEVILLE 1ST BAPT CH,State Senate,28,DEM,Billy Beasley,525
+Henry,ABSENTEE,State Senate,28,DEM,Billy Beasley,80
+Henry,BALKUM BAPTIST CH,State Senate,28,DEM,Billy Beasley,42
+Henry,EDWIN METHODIST CH,State Senate,28,DEM,Billy Beasley,62
+Henry,GREATER SHILOH BAPT,State Senate,28,DEM,Billy Beasley,421
+Henry,HALEBURG CITY HALL,State Senate,28,DEM,Billy Beasley,36
+Henry,HEADLAND METHODIST,State Senate,28,DEM,Billy Beasley,373
+Henry,JACKSON'S CHAPEL CH,State Senate,28,DEM,Billy Beasley,168
+Henry,JUDSON BAPT CH,State Senate,28,DEM,Billy Beasley,157
+Henry,NEWVILLE SENIOR CTR,State Senate,28,DEM,Billy Beasley,251
+Henry,OLD ZION BAPTIST CH,State Senate,28,DEM,Billy Beasley,73
+Henry,PROVISIONAL,State Senate,28,DEM,Billy Beasley,2
+Henry,SARDIS BAPT CH-NORTH,State Senate,28,DEM,Billy Beasley,78
+Henry,SARDIS BAPT CH-SOUTH,State Senate,28,DEM,Billy Beasley,44
+Henry,SHORTERVILLE BAPT CH,State Senate,28,DEM,Billy Beasley,77
+Henry,UNION FREEWILL BAPT,State Senate,28,DEM,Billy Beasley,56
+Henry,ABBEVILLE 1ST BAPT CH,State Senate,28,REP,Brent Comer,383
+Henry,ABSENTEE,State Senate,28,REP,Brent Comer,80
+Henry,BALKUM BAPTIST CH,State Senate,28,REP,Brent Comer,242
+Henry,EDWIN METHODIST CH,State Senate,28,REP,Brent Comer,85
+Henry,GREATER SHILOH BAPT,State Senate,28,REP,Brent Comer,558
+Henry,HALEBURG CITY HALL,State Senate,28,REP,Brent Comer,144
+Henry,HEADLAND METHODIST,State Senate,28,REP,Brent Comer,1217
+Henry,JACKSON'S CHAPEL CH,State Senate,28,REP,Brent Comer,149
+Henry,JUDSON BAPT CH,State Senate,28,REP,Brent Comer,554
+Henry,NEWVILLE SENIOR CTR,State Senate,28,REP,Brent Comer,320
+Henry,OLD ZION BAPTIST CH,State Senate,28,REP,Brent Comer,117
+Henry,PROVISIONAL,State Senate,28,REP,Brent Comer,1
+Henry,SARDIS BAPT CH-NORTH,State Senate,28,REP,Brent Comer,89
+Henry,SARDIS BAPT CH-SOUTH,State Senate,28,REP,Brent Comer,230
+Henry,SHORTERVILLE BAPT CH,State Senate,28,REP,Brent Comer,63
+Henry,UNION FREEWILL BAPT,State Senate,28,REP,Brent Comer,117
+Henry,ABBEVILLE 1ST BAPT CH,State Senate,28,NON,Write-ins,0
+Henry,ABSENTEE,State Senate,28,NON,Write-ins,0
+Henry,BALKUM BAPTIST CH,State Senate,28,NON,Write-ins,1
+Henry,EDWIN METHODIST CH,State Senate,28,NON,Write-ins,0
+Henry,GREATER SHILOH BAPT,State Senate,28,NON,Write-ins,0
+Henry,HALEBURG CITY HALL,State Senate,28,NON,Write-ins,0
+Henry,HEADLAND METHODIST,State Senate,28,NON,Write-ins,0
+Henry,JACKSON'S CHAPEL CH,State Senate,28,NON,Write-ins,0
+Henry,JUDSON BAPT CH,State Senate,28,NON,Write-ins,0
+Henry,NEWVILLE SENIOR CTR,State Senate,28,NON,Write-ins,0
+Henry,OLD ZION BAPTIST CH,State Senate,28,NON,Write-ins,1
+Henry,PROVISIONAL,State Senate,28,NON,Write-ins,0
+Henry,SARDIS BAPT CH-NORTH,State Senate,28,NON,Write-ins,1
+Henry,SARDIS BAPT CH-SOUTH,State Senate,28,NON,Write-ins,0
+Henry,SHORTERVILLE BAPT CH,State Senate,28,NON,Write-ins,0
+Henry,UNION FREEWILL BAPT,State Senate,28,NON,Write-ins,0
+Henry,ABBEVILLE 1ST BAPT CH,State Senate,28,,Over Votes,0
+Henry,ABSENTEE,State Senate,28,,Over Votes,0
+Henry,BALKUM BAPTIST CH,State Senate,28,,Over Votes,0
+Henry,EDWIN METHODIST CH,State Senate,28,,Over Votes,0
+Henry,GREATER SHILOH BAPT,State Senate,28,,Over Votes,0
+Henry,HALEBURG CITY HALL,State Senate,28,,Over Votes,0
+Henry,HEADLAND METHODIST,State Senate,28,,Over Votes,0
+Henry,JACKSON'S CHAPEL CH,State Senate,28,,Over Votes,0
+Henry,JUDSON BAPT CH,State Senate,28,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,State Senate,28,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,State Senate,28,,Over Votes,0
+Henry,PROVISIONAL,State Senate,28,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,State Senate,28,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,State Senate,28,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,State Senate,28,,Over Votes,0
+Henry,UNION FREEWILL BAPT,State Senate,28,,Over Votes,1
+Henry,ABBEVILLE 1ST BAPT CH,State Senate,28,,Under Votes,4
+Henry,ABSENTEE,State Senate,28,,Under Votes,0
+Henry,BALKUM BAPTIST CH,State Senate,28,,Under Votes,2
+Henry,EDWIN METHODIST CH,State Senate,28,,Under Votes,2
+Henry,GREATER SHILOH BAPT,State Senate,28,,Under Votes,7
+Henry,HALEBURG CITY HALL,State Senate,28,,Under Votes,1
+Henry,HEADLAND METHODIST,State Senate,28,,Under Votes,10
+Henry,JACKSON'S CHAPEL CH,State Senate,28,,Under Votes,0
+Henry,JUDSON BAPT CH,State Senate,28,,Under Votes,4
+Henry,NEWVILLE SENIOR CTR,State Senate,28,,Under Votes,4
+Henry,OLD ZION BAPTIST CH,State Senate,28,,Under Votes,1
+Henry,PROVISIONAL,State Senate,28,,Under Votes,0
+Henry,SARDIS BAPT CH-NORTH,State Senate,28,,Under Votes,1
+Henry,SARDIS BAPT CH-SOUTH,State Senate,28,,Under Votes,4
+Henry,SHORTERVILLE BAPT CH,State Senate,28,,Under Votes,1
+Henry,UNION FREEWILL BAPT,State Senate,28,,Under Votes,1
+Henry,ABBEVILLE 1ST BAPT CH,State House,85,DEM,Aristotle Onassis Kirkland,413
+Henry,ABSENTEE,State House,85,DEM,Aristotle Onassis Kirkland,60
+Henry,BALKUM BAPTIST CH,State House,85,DEM,Aristotle Onassis Kirkland,22
+Henry,EDWIN METHODIST CH,State House,85,DEM,Aristotle Onassis Kirkland,55
+Henry,GREATER SHILOH BAPT,State House,85,DEM,Aristotle Onassis Kirkland,379
+Henry,HALEBURG CITY HALL,State House,85,DEM,Aristotle Onassis Kirkland,24
+Henry,HEADLAND METHODIST,State House,85,DEM,Aristotle Onassis Kirkland,265
+Henry,JACKSON'S CHAPEL CH,State House,85,DEM,Aristotle Onassis Kirkland,136
+Henry,JUDSON BAPT CH,State House,85,DEM,Aristotle Onassis Kirkland,132
+Henry,NEWVILLE SENIOR CTR,State House,85,DEM,Aristotle Onassis Kirkland,223
+Henry,OLD ZION BAPTIST CH,State House,85,DEM,Aristotle Onassis Kirkland,58
+Henry,PROVISIONAL,State House,85,DEM,Aristotle Onassis Kirkland,2
+Henry,SARDIS BAPT CH-NORTH,State House,85,DEM,Aristotle Onassis Kirkland,71
+Henry,SARDIS BAPT CH-SOUTH,State House,85,DEM,Aristotle Onassis Kirkland,33
+Henry,SHORTERVILLE BAPT CH,State House,85,DEM,Aristotle Onassis Kirkland,60
+Henry,UNION FREEWILL BAPT,State House,85,DEM,Aristotle Onassis Kirkland,43
+Henry,ABBEVILLE 1ST BAPT CH,State House,85,REP,Rick Rehm,492
+Henry,ABSENTEE,State House,85,REP,Rick Rehm,99
+Henry,BALKUM BAPTIST CH,State House,85,REP,Rick Rehm,259
+Henry,EDWIN METHODIST CH,State House,85,REP,Rick Rehm,93
+Henry,GREATER SHILOH BAPT,State House,85,REP,Rick Rehm,601
+Henry,HALEBURG CITY HALL,State House,85,REP,Rick Rehm,155
+Henry,HEADLAND METHODIST,State House,85,REP,Rick Rehm,1326
+Henry,JACKSON'S CHAPEL CH,State House,85,REP,Rick Rehm,179
+Henry,JUDSON BAPT CH,State House,85,REP,Rick Rehm,579
+Henry,NEWVILLE SENIOR CTR,State House,85,REP,Rick Rehm,347
+Henry,OLD ZION BAPTIST CH,State House,85,REP,Rick Rehm,132
+Henry,PROVISIONAL,State House,85,REP,Rick Rehm,1
+Henry,SARDIS BAPT CH-NORTH,State House,85,REP,Rick Rehm,96
+Henry,SARDIS BAPT CH-SOUTH,State House,85,REP,Rick Rehm,244
+Henry,SHORTERVILLE BAPT CH,State House,85,REP,Rick Rehm,80
+Henry,UNION FREEWILL BAPT,State House,85,REP,Rick Rehm,130
+Henry,ABBEVILLE 1ST BAPT CH,State House,85,NON,Write-ins,0
+Henry,ABSENTEE,State House,85,NON,Write-ins,1
+Henry,BALKUM BAPTIST CH,State House,85,NON,Write-ins,1
+Henry,EDWIN METHODIST CH,State House,85,NON,Write-ins,0
+Henry,GREATER SHILOH BAPT,State House,85,NON,Write-ins,1
+Henry,HALEBURG CITY HALL,State House,85,NON,Write-ins,1
+Henry,HEADLAND METHODIST,State House,85,NON,Write-ins,0
+Henry,JACKSON'S CHAPEL CH,State House,85,NON,Write-ins,0
+Henry,JUDSON BAPT CH,State House,85,NON,Write-ins,0
+Henry,NEWVILLE SENIOR CTR,State House,85,NON,Write-ins,0
+Henry,OLD ZION BAPTIST CH,State House,85,NON,Write-ins,1
+Henry,PROVISIONAL,State House,85,NON,Write-ins,0
+Henry,SARDIS BAPT CH-NORTH,State House,85,NON,Write-ins,0
+Henry,SARDIS BAPT CH-SOUTH,State House,85,NON,Write-ins,0
+Henry,SHORTERVILLE BAPT CH,State House,85,NON,Write-ins,0
+Henry,UNION FREEWILL BAPT,State House,85,NON,Write-ins,0
+Henry,ABBEVILLE 1ST BAPT CH,State House,85,,Over Votes,1
+Henry,ABSENTEE,State House,85,,Over Votes,0
+Henry,BALKUM BAPTIST CH,State House,85,,Over Votes,0
+Henry,EDWIN METHODIST CH,State House,85,,Over Votes,0
+Henry,GREATER SHILOH BAPT,State House,85,,Over Votes,1
+Henry,HALEBURG CITY HALL,State House,85,,Over Votes,0
+Henry,HEADLAND METHODIST,State House,85,,Over Votes,1
+Henry,JACKSON'S CHAPEL CH,State House,85,,Over Votes,0
+Henry,JUDSON BAPT CH,State House,85,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,State House,85,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,State House,85,,Over Votes,0
+Henry,PROVISIONAL,State House,85,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,State House,85,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,State House,85,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,State House,85,,Over Votes,0
+Henry,UNION FREEWILL BAPT,State House,85,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,State House,85,,Under Votes,6
+Henry,ABSENTEE,State House,85,,Under Votes,0
+Henry,BALKUM BAPTIST CH,State House,85,,Under Votes,5
+Henry,EDWIN METHODIST CH,State House,85,,Under Votes,1
+Henry,GREATER SHILOH BAPT,State House,85,,Under Votes,4
+Henry,HALEBURG CITY HALL,State House,85,,Under Votes,1
+Henry,HEADLAND METHODIST,State House,85,,Under Votes,8
+Henry,JACKSON'S CHAPEL CH,State House,85,,Under Votes,2
+Henry,JUDSON BAPT CH,State House,85,,Under Votes,4
+Henry,NEWVILLE SENIOR CTR,State House,85,,Under Votes,5
+Henry,OLD ZION BAPTIST CH,State House,85,,Under Votes,1
+Henry,PROVISIONAL,State House,85,,Under Votes,0
+Henry,SARDIS BAPT CH-NORTH,State House,85,,Under Votes,2
+Henry,SARDIS BAPT CH-SOUTH,State House,85,,Under Votes,1
+Henry,SHORTERVILLE BAPT CH,State House,85,,Under Votes,1
+Henry,UNION FREEWILL BAPT,State House,85,,Under Votes,2
+Henry,ABBEVILLE 1ST BAPT CH,"Member, Henry County Commission, District No. 2",,REP,Ashley Clements,78
+Henry,ABSENTEE,"Member, Henry County Commission, District No. 2",,REP,Ashley Clements,32
+Henry,BALKUM BAPTIST CH,"Member, Henry County Commission, District No. 2",,REP,Ashley Clements,262
+Henry,GREATER SHILOH BAPT,"Member, Henry County Commission, District No. 2",,REP,Ashley Clements,444
+Henry,HALEBURG CITY HALL,"Member, Henry County Commission, District No. 2",,REP,Ashley Clements,119
+Henry,JACKSON'S CHAPEL CH,"Member, Henry County Commission, District No. 2",,REP,Ashley Clements,17
+Henry,NEWVILLE SENIOR CTR,"Member, Henry County Commission, District No. 2",,REP,Ashley Clements,96
+Henry,PROVISIONAL,"Member, Henry County Commission, District No. 2",,REP,Ashley Clements,1
+Henry,SARDIS BAPT CH-SOUTH,"Member, Henry County Commission, District No. 2",,REP,Ashley Clements,248
+Henry,UNION FREEWILL BAPT,"Member, Henry County Commission, District No. 2",,REP,Ashley Clements,61
+Henry,ABBEVILLE 1ST BAPT CH,"Member, Henry County Commission, District No. 2",,NON,Write-ins,1
+Henry,ABSENTEE,"Member, Henry County Commission, District No. 2",,NON,Write-ins,1
+Henry,BALKUM BAPTIST CH,"Member, Henry County Commission, District No. 2",,NON,Write-ins,1
+Henry,GREATER SHILOH BAPT,"Member, Henry County Commission, District No. 2",,NON,Write-ins,8
+Henry,HALEBURG CITY HALL,"Member, Henry County Commission, District No. 2",,NON,Write-ins,3
+Henry,JACKSON'S CHAPEL CH,"Member, Henry County Commission, District No. 2",,NON,Write-ins,0
+Henry,NEWVILLE SENIOR CTR,"Member, Henry County Commission, District No. 2",,NON,Write-ins,1
+Henry,PROVISIONAL,"Member, Henry County Commission, District No. 2",,NON,Write-ins,0
+Henry,SARDIS BAPT CH-SOUTH,"Member, Henry County Commission, District No. 2",,NON,Write-ins,2
+Henry,UNION FREEWILL BAPT,"Member, Henry County Commission, District No. 2",,NON,Write-ins,0
+Henry,ABBEVILLE 1ST BAPT CH,"Member, Henry County Commission, District No. 2",,,Over Votes,0
+Henry,ABSENTEE,"Member, Henry County Commission, District No. 2",,,Over Votes,0
+Henry,BALKUM BAPTIST CH,"Member, Henry County Commission, District No. 2",,,Over Votes,0
+Henry,GREATER SHILOH BAPT,"Member, Henry County Commission, District No. 2",,,Over Votes,0
+Henry,HALEBURG CITY HALL,"Member, Henry County Commission, District No. 2",,,Over Votes,0
+Henry,JACKSON'S CHAPEL CH,"Member, Henry County Commission, District No. 2",,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,"Member, Henry County Commission, District No. 2",,,Over Votes,0
+Henry,PROVISIONAL,"Member, Henry County Commission, District No. 2",,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,"Member, Henry County Commission, District No. 2",,,Over Votes,0
+Henry,UNION FREEWILL BAPT,"Member, Henry County Commission, District No. 2",,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,"Member, Henry County Commission, District No. 2",,,Under Votes,18
+Henry,ABSENTEE,"Member, Henry County Commission, District No. 2",,,Under Votes,9
+Henry,BALKUM BAPTIST CH,"Member, Henry County Commission, District No. 2",,,Under Votes,24
+Henry,GREATER SHILOH BAPT,"Member, Henry County Commission, District No. 2",,,Under Votes,48
+Henry,HALEBURG CITY HALL,"Member, Henry County Commission, District No. 2",,,Under Votes,16
+Henry,JACKSON'S CHAPEL CH,"Member, Henry County Commission, District No. 2",,,Under Votes,4
+Henry,NEWVILLE SENIOR CTR,"Member, Henry County Commission, District No. 2",,,Under Votes,17
+Henry,PROVISIONAL,"Member, Henry County Commission, District No. 2",,,Under Votes,0
+Henry,SARDIS BAPT CH-SOUTH,"Member, Henry County Commission, District No. 2",,,Under Votes,28
+Henry,UNION FREEWILL BAPT,"Member, Henry County Commission, District No. 2",,,Under Votes,5
+Henry,ABBEVILLE 1ST BAPT CH,"Member, Henry County Commission, District No. 3",,REP,Randy Ketchum,126
+Henry,ABSENTEE,"Member, Henry County Commission, District No. 3",,REP,Randy Ketchum,25
+Henry,BALKUM BAPTIST CH,"Member, Henry County Commission, District No. 3",,REP,Randy Ketchum,0
+Henry,EDWIN METHODIST CH,"Member, Henry County Commission, District No. 3",,REP,Randy Ketchum,0
+Henry,HALEBURG CITY HALL,"Member, Henry County Commission, District No. 3",,REP,Randy Ketchum,37
+Henry,JUDSON BAPT CH,"Member, Henry County Commission, District No. 3",,REP,Randy Ketchum,595
+Henry,OLD ZION BAPTIST CH,"Member, Henry County Commission, District No. 3",,REP,Randy Ketchum,93
+Henry,PROVISIONAL,"Member, Henry County Commission, District No. 3",,REP,Randy Ketchum,0
+Henry,SHORTERVILLE BAPT CH,"Member, Henry County Commission, District No. 3",,REP,Randy Ketchum,40
+Henry,UNION FREEWILL BAPT,"Member, Henry County Commission, District No. 3",,REP,Randy Ketchum,64
+Henry,ABBEVILLE 1ST BAPT CH,"Member, Henry County Commission, District No. 3",,NON,Write-ins,3
+Henry,ABSENTEE,"Member, Henry County Commission, District No. 3",,NON,Write-ins,0
+Henry,BALKUM BAPTIST CH,"Member, Henry County Commission, District No. 3",,NON,Write-ins,0
+Henry,EDWIN METHODIST CH,"Member, Henry County Commission, District No. 3",,NON,Write-ins,0
+Henry,HALEBURG CITY HALL,"Member, Henry County Commission, District No. 3",,NON,Write-ins,0
+Henry,JUDSON BAPT CH,"Member, Henry County Commission, District No. 3",,NON,Write-ins,3
+Henry,OLD ZION BAPTIST CH,"Member, Henry County Commission, District No. 3",,NON,Write-ins,3
+Henry,PROVISIONAL,"Member, Henry County Commission, District No. 3",,NON,Write-ins,0
+Henry,SHORTERVILLE BAPT CH,"Member, Henry County Commission, District No. 3",,NON,Write-ins,0
+Henry,UNION FREEWILL BAPT,"Member, Henry County Commission, District No. 3",,NON,Write-ins,0
+Henry,ABBEVILLE 1ST BAPT CH,"Member, Henry County Commission, District No. 3",,,Over Votes,0
+Henry,ABSENTEE,"Member, Henry County Commission, District No. 3",,,Over Votes,0
+Henry,BALKUM BAPTIST CH,"Member, Henry County Commission, District No. 3",,,Over Votes,0
+Henry,EDWIN METHODIST CH,"Member, Henry County Commission, District No. 3",,,Over Votes,0
+Henry,HALEBURG CITY HALL,"Member, Henry County Commission, District No. 3",,,Over Votes,0
+Henry,JUDSON BAPT CH,"Member, Henry County Commission, District No. 3",,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,"Member, Henry County Commission, District No. 3",,,Over Votes,0
+Henry,PROVISIONAL,"Member, Henry County Commission, District No. 3",,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,"Member, Henry County Commission, District No. 3",,,Over Votes,0
+Henry,UNION FREEWILL BAPT,"Member, Henry County Commission, District No. 3",,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,"Member, Henry County Commission, District No. 3",,,Under Votes,56
+Henry,ABSENTEE,"Member, Henry County Commission, District No. 3",,,Under Votes,9
+Henry,BALKUM BAPTIST CH,"Member, Henry County Commission, District No. 3",,,Under Votes,0
+Henry,EDWIN METHODIST CH,"Member, Henry County Commission, District No. 3",,,Under Votes,0
+Henry,HALEBURG CITY HALL,"Member, Henry County Commission, District No. 3",,,Under Votes,6
+Henry,JUDSON BAPT CH,"Member, Henry County Commission, District No. 3",,,Under Votes,104
+Henry,OLD ZION BAPTIST CH,"Member, Henry County Commission, District No. 3",,,Under Votes,24
+Henry,PROVISIONAL,"Member, Henry County Commission, District No. 3",,,Under Votes,0
+Henry,SHORTERVILLE BAPT CH,"Member, Henry County Commission, District No. 3",,,Under Votes,24
+Henry,UNION FREEWILL BAPT,"Member, Henry County Commission, District No. 3",,,Under Votes,14
+Henry,ABBEVILLE 1ST BAPT CH,"Member, Henry County Commission, District No. 4",,DEM,"Henry ""Dick"" Grimsley",369
+Henry,ABSENTEE,"Member, Henry County Commission, District No. 4",,DEM,"Henry ""Dick"" Grimsley",18
+Henry,EDWIN METHODIST CH,"Member, Henry County Commission, District No. 4",,DEM,"Henry ""Dick"" Grimsley",60
+Henry,JACKSON'S CHAPEL CH,"Member, Henry County Commission, District No. 4",,DEM,"Henry ""Dick"" Grimsley",8
+Henry,JUDSON BAPT CH,"Member, Henry County Commission, District No. 4",,DEM,"Henry ""Dick"" Grimsley",12
+Henry,OLD ZION BAPTIST CH,"Member, Henry County Commission, District No. 4",,DEM,"Henry ""Dick"" Grimsley",34
+Henry,PROVISIONAL,"Member, Henry County Commission, District No. 4",,DEM,"Henry ""Dick"" Grimsley",1
+Henry,SARDIS BAPT CH-NORTH,"Member, Henry County Commission, District No. 4",,DEM,"Henry ""Dick"" Grimsley",67
+Henry,SHORTERVILLE BAPT CH,"Member, Henry County Commission, District No. 4",,DEM,"Henry ""Dick"" Grimsley",43
+Henry,UNION FREEWILL BAPT,"Member, Henry County Commission, District No. 4",,DEM,"Henry ""Dick"" Grimsley",23
+Henry,ABBEVILLE 1ST BAPT CH,"Member, Henry County Commission, District No. 4",,REP,Ronnie Brown,236
+Henry,ABSENTEE,"Member, Henry County Commission, District No. 4",,REP,Ronnie Brown,5
+Henry,EDWIN METHODIST CH,"Member, Henry County Commission, District No. 4",,REP,Ronnie Brown,88
+Henry,JACKSON'S CHAPEL CH,"Member, Henry County Commission, District No. 4",,REP,Ronnie Brown,11
+Henry,JUDSON BAPT CH,"Member, Henry County Commission, District No. 4",,REP,Ronnie Brown,1
+Henry,OLD ZION BAPTIST CH,"Member, Henry County Commission, District No. 4",,REP,Ronnie Brown,37
+Henry,PROVISIONAL,"Member, Henry County Commission, District No. 4",,REP,Ronnie Brown,0
+Henry,SARDIS BAPT CH-NORTH,"Member, Henry County Commission, District No. 4",,REP,Ronnie Brown,100
+Henry,SHORTERVILLE BAPT CH,"Member, Henry County Commission, District No. 4",,REP,Ronnie Brown,33
+Henry,UNION FREEWILL BAPT,"Member, Henry County Commission, District No. 4",,REP,Ronnie Brown,7
+Henry,ABBEVILLE 1ST BAPT CH,"Member, Henry County Commission, District No. 4",,NON,Write-ins,0
+Henry,ABSENTEE,"Member, Henry County Commission, District No. 4",,NON,Write-ins,0
+Henry,EDWIN METHODIST CH,"Member, Henry County Commission, District No. 4",,NON,Write-ins,1
+Henry,JACKSON'S CHAPEL CH,"Member, Henry County Commission, District No. 4",,NON,Write-ins,0
+Henry,JUDSON BAPT CH,"Member, Henry County Commission, District No. 4",,NON,Write-ins,0
+Henry,OLD ZION BAPTIST CH,"Member, Henry County Commission, District No. 4",,NON,Write-ins,1
+Henry,PROVISIONAL,"Member, Henry County Commission, District No. 4",,NON,Write-ins,0
+Henry,SARDIS BAPT CH-NORTH,"Member, Henry County Commission, District No. 4",,NON,Write-ins,0
+Henry,SHORTERVILLE BAPT CH,"Member, Henry County Commission, District No. 4",,NON,Write-ins,0
+Henry,UNION FREEWILL BAPT,"Member, Henry County Commission, District No. 4",,NON,Write-ins,0
+Henry,ABBEVILLE 1ST BAPT CH,"Member, Henry County Commission, District No. 4",,,Over Votes,0
+Henry,ABSENTEE,"Member, Henry County Commission, District No. 4",,,Over Votes,0
+Henry,EDWIN METHODIST CH,"Member, Henry County Commission, District No. 4",,,Over Votes,0
+Henry,JACKSON'S CHAPEL CH,"Member, Henry County Commission, District No. 4",,,Over Votes,0
+Henry,JUDSON BAPT CH,"Member, Henry County Commission, District No. 4",,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,"Member, Henry County Commission, District No. 4",,,Over Votes,0
+Henry,PROVISIONAL,"Member, Henry County Commission, District No. 4",,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,"Member, Henry County Commission, District No. 4",,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,"Member, Henry County Commission, District No. 4",,,Over Votes,0
+Henry,UNION FREEWILL BAPT,"Member, Henry County Commission, District No. 4",,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,"Member, Henry County Commission, District No. 4",,,Under Votes,4
+Henry,ABSENTEE,"Member, Henry County Commission, District No. 4",,,Under Votes,0
+Henry,EDWIN METHODIST CH,"Member, Henry County Commission, District No. 4",,,Under Votes,0
+Henry,JACKSON'S CHAPEL CH,"Member, Henry County Commission, District No. 4",,,Under Votes,0
+Henry,JUDSON BAPT CH,"Member, Henry County Commission, District No. 4",,,Under Votes,0
+Henry,OLD ZION BAPTIST CH,"Member, Henry County Commission, District No. 4",,,Under Votes,0
+Henry,PROVISIONAL,"Member, Henry County Commission, District No. 4",,,Under Votes,0
+Henry,SARDIS BAPT CH-NORTH,"Member, Henry County Commission, District No. 4",,,Under Votes,2
+Henry,SHORTERVILLE BAPT CH,"Member, Henry County Commission, District No. 4",,,Under Votes,1
+Henry,UNION FREEWILL BAPT,"Member, Henry County Commission, District No. 4",,,Under Votes,1
+Henry,ABBEVILLE 1ST BAPT CH,Henry County Sheriff,,REP,"Eric ""Eb"" Blackenship",513
+Henry,ABSENTEE,Henry County Sheriff,,REP,"Eric ""Eb"" Blackenship",108
+Henry,BALKUM BAPTIST CH,Henry County Sheriff,,REP,"Eric ""Eb"" Blackenship",261
+Henry,EDWIN METHODIST CH,Henry County Sheriff,,REP,"Eric ""Eb"" Blackenship",98
+Henry,GREATER SHILOH BAPT,Henry County Sheriff,,REP,"Eric ""Eb"" Blackenship",660
+Henry,HALEBURG CITY HALL,Henry County Sheriff,,REP,"Eric ""Eb"" Blackenship",156
+Henry,HEADLAND METHODIST,Henry County Sheriff,,REP,"Eric ""Eb"" Blackenship",1352
+Henry,JACKSON'S CHAPEL CH,Henry County Sheriff,,REP,"Eric ""Eb"" Blackenship",186
+Henry,JUDSON BAPT CH,Henry County Sheriff,,REP,"Eric ""Eb"" Blackenship",599
+Henry,NEWVILLE SENIOR CTR,Henry County Sheriff,,REP,"Eric ""Eb"" Blackenship",365
+Henry,OLD ZION BAPTIST CH,Henry County Sheriff,,REP,"Eric ""Eb"" Blackenship",138
+Henry,PROVISIONAL,Henry County Sheriff,,REP,"Eric ""Eb"" Blackenship",1
+Henry,SARDIS BAPT CH-NORTH,Henry County Sheriff,,REP,"Eric ""Eb"" Blackenship",99
+Henry,SARDIS BAPT CH-SOUTH,Henry County Sheriff,,REP,"Eric ""Eb"" Blackenship",247
+Henry,SHORTERVILLE BAPT CH,Henry County Sheriff,,REP,"Eric ""Eb"" Blackenship",82
+Henry,UNION FREEWILL BAPT,Henry County Sheriff,,REP,"Eric ""Eb"" Blackenship",139
+Henry,ABBEVILLE 1ST BAPT CH,Henry County Sheriff,,NON,Write-ins,15
+Henry,ABSENTEE,Henry County Sheriff,,NON,Write-ins,3
+Henry,BALKUM BAPTIST CH,Henry County Sheriff,,NON,Write-ins,1
+Henry,EDWIN METHODIST CH,Henry County Sheriff,,NON,Write-ins,1
+Henry,GREATER SHILOH BAPT,Henry County Sheriff,,NON,Write-ins,26
+Henry,HALEBURG CITY HALL,Henry County Sheriff,,NON,Write-ins,4
+Henry,HEADLAND METHODIST,Henry County Sheriff,,NON,Write-ins,14
+Henry,JACKSON'S CHAPEL CH,Henry County Sheriff,,NON,Write-ins,5
+Henry,JUDSON BAPT CH,Henry County Sheriff,,NON,Write-ins,9
+Henry,NEWVILLE SENIOR CTR,Henry County Sheriff,,NON,Write-ins,8
+Henry,OLD ZION BAPTIST CH,Henry County Sheriff,,NON,Write-ins,5
+Henry,PROVISIONAL,Henry County Sheriff,,NON,Write-ins,0
+Henry,SARDIS BAPT CH-NORTH,Henry County Sheriff,,NON,Write-ins,4
+Henry,SARDIS BAPT CH-SOUTH,Henry County Sheriff,,NON,Write-ins,2
+Henry,SHORTERVILLE BAPT CH,Henry County Sheriff,,NON,Write-ins,1
+Henry,UNION FREEWILL BAPT,Henry County Sheriff,,NON,Write-ins,1
+Henry,ABBEVILLE 1ST BAPT CH,Henry County Sheriff,,,Over Votes,1
+Henry,ABSENTEE,Henry County Sheriff,,,Over Votes,0
+Henry,BALKUM BAPTIST CH,Henry County Sheriff,,,Over Votes,0
+Henry,EDWIN METHODIST CH,Henry County Sheriff,,,Over Votes,0
+Henry,GREATER SHILOH BAPT,Henry County Sheriff,,,Over Votes,1
+Henry,HALEBURG CITY HALL,Henry County Sheriff,,,Over Votes,0
+Henry,HEADLAND METHODIST,Henry County Sheriff,,,Over Votes,1
+Henry,JACKSON'S CHAPEL CH,Henry County Sheriff,,,Over Votes,1
+Henry,JUDSON BAPT CH,Henry County Sheriff,,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,Henry County Sheriff,,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,Henry County Sheriff,,,Over Votes,0
+Henry,PROVISIONAL,Henry County Sheriff,,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,Henry County Sheriff,,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,Henry County Sheriff,,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,Henry County Sheriff,,,Over Votes,0
+Henry,UNION FREEWILL BAPT,Henry County Sheriff,,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,Henry County Sheriff,,,Under Votes,383
+Henry,ABSENTEE,Henry County Sheriff,,,Under Votes,49
+Henry,BALKUM BAPTIST CH,Henry County Sheriff,,,Under Votes,25
+Henry,EDWIN METHODIST CH,Henry County Sheriff,,,Under Votes,50
+Henry,GREATER SHILOH BAPT,Henry County Sheriff,,,Under Votes,299
+Henry,HALEBURG CITY HALL,Henry County Sheriff,,,Under Votes,21
+Henry,HEADLAND METHODIST,Henry County Sheriff,,,Under Votes,233
+Henry,JACKSON'S CHAPEL CH,Henry County Sheriff,,,Under Votes,125
+Henry,JUDSON BAPT CH,Henry County Sheriff,,,Under Votes,107
+Henry,NEWVILLE SENIOR CTR,Henry County Sheriff,,,Under Votes,202
+Henry,OLD ZION BAPTIST CH,Henry County Sheriff,,,Under Votes,49
+Henry,PROVISIONAL,Henry County Sheriff,,,Under Votes,2
+Henry,SARDIS BAPT CH-NORTH,Henry County Sheriff,,,Under Votes,66
+Henry,SARDIS BAPT CH-SOUTH,Henry County Sheriff,,,Under Votes,29
+Henry,SHORTERVILLE BAPT CH,Henry County Sheriff,,,Under Votes,58
+Henry,UNION FREEWILL BAPT,Henry County Sheriff,,,Under Votes,35
+Henry,ABBEVILLE 1ST BAPT CH,Henry County Revenue Commissioner,,REP,Pamela B. Dyson,516
+Henry,ABSENTEE,Henry County Revenue Commissioner,,REP,Pamela B. Dyson,109
+Henry,BALKUM BAPTIST CH,Henry County Revenue Commissioner,,REP,Pamela B. Dyson,261
+Henry,EDWIN METHODIST CH,Henry County Revenue Commissioner,,REP,Pamela B. Dyson,97
+Henry,GREATER SHILOH BAPT,Henry County Revenue Commissioner,,REP,Pamela B. Dyson,649
+Henry,HALEBURG CITY HALL,Henry County Revenue Commissioner,,REP,Pamela B. Dyson,155
+Henry,HEADLAND METHODIST,Henry County Revenue Commissioner,,REP,Pamela B. Dyson,1352
+Henry,JACKSON'S CHAPEL CH,Henry County Revenue Commissioner,,REP,Pamela B. Dyson,184
+Henry,JUDSON BAPT CH,Henry County Revenue Commissioner,,REP,Pamela B. Dyson,602
+Henry,NEWVILLE SENIOR CTR,Henry County Revenue Commissioner,,REP,Pamela B. Dyson,363
+Henry,OLD ZION BAPTIST CH,Henry County Revenue Commissioner,,REP,Pamela B. Dyson,138
+Henry,PROVISIONAL,Henry County Revenue Commissioner,,REP,Pamela B. Dyson,1
+Henry,SARDIS BAPT CH-NORTH,Henry County Revenue Commissioner,,REP,Pamela B. Dyson,99
+Henry,SARDIS BAPT CH-SOUTH,Henry County Revenue Commissioner,,REP,Pamela B. Dyson,247
+Henry,SHORTERVILLE BAPT CH,Henry County Revenue Commissioner,,REP,Pamela B. Dyson,81
+Henry,UNION FREEWILL BAPT,Henry County Revenue Commissioner,,REP,Pamela B. Dyson,139
+Henry,ABBEVILLE 1ST BAPT CH,Henry County Revenue Commissioner,,NON,Write-ins,11
+Henry,ABSENTEE,Henry County Revenue Commissioner,,NON,Write-ins,2
+Henry,BALKUM BAPTIST CH,Henry County Revenue Commissioner,,NON,Write-ins,1
+Henry,EDWIN METHODIST CH,Henry County Revenue Commissioner,,NON,Write-ins,1
+Henry,GREATER SHILOH BAPT,Henry County Revenue Commissioner,,NON,Write-ins,23
+Henry,HALEBURG CITY HALL,Henry County Revenue Commissioner,,NON,Write-ins,4
+Henry,HEADLAND METHODIST,Henry County Revenue Commissioner,,NON,Write-ins,13
+Henry,JACKSON'S CHAPEL CH,Henry County Revenue Commissioner,,NON,Write-ins,5
+Henry,JUDSON BAPT CH,Henry County Revenue Commissioner,,NON,Write-ins,4
+Henry,NEWVILLE SENIOR CTR,Henry County Revenue Commissioner,,NON,Write-ins,5
+Henry,OLD ZION BAPTIST CH,Henry County Revenue Commissioner,,NON,Write-ins,4
+Henry,PROVISIONAL,Henry County Revenue Commissioner,,NON,Write-ins,0
+Henry,SARDIS BAPT CH-NORTH,Henry County Revenue Commissioner,,NON,Write-ins,1
+Henry,SARDIS BAPT CH-SOUTH,Henry County Revenue Commissioner,,NON,Write-ins,2
+Henry,SHORTERVILLE BAPT CH,Henry County Revenue Commissioner,,NON,Write-ins,2
+Henry,UNION FREEWILL BAPT,Henry County Revenue Commissioner,,NON,Write-ins,1
+Henry,ABBEVILLE 1ST BAPT CH,Henry County Revenue Commissioner,,,Over Votes,0
+Henry,ABSENTEE,Henry County Revenue Commissioner,,,Over Votes,0
+Henry,BALKUM BAPTIST CH,Henry County Revenue Commissioner,,,Over Votes,0
+Henry,EDWIN METHODIST CH,Henry County Revenue Commissioner,,,Over Votes,0
+Henry,GREATER SHILOH BAPT,Henry County Revenue Commissioner,,,Over Votes,0
+Henry,HALEBURG CITY HALL,Henry County Revenue Commissioner,,,Over Votes,0
+Henry,HEADLAND METHODIST,Henry County Revenue Commissioner,,,Over Votes,0
+Henry,JACKSON'S CHAPEL CH,Henry County Revenue Commissioner,,,Over Votes,0
+Henry,JUDSON BAPT CH,Henry County Revenue Commissioner,,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,Henry County Revenue Commissioner,,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,Henry County Revenue Commissioner,,,Over Votes,0
+Henry,PROVISIONAL,Henry County Revenue Commissioner,,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,Henry County Revenue Commissioner,,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,Henry County Revenue Commissioner,,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,Henry County Revenue Commissioner,,,Over Votes,0
+Henry,UNION FREEWILL BAPT,Henry County Revenue Commissioner,,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,Henry County Revenue Commissioner,,,Under Votes,385
+Henry,ABSENTEE,Henry County Revenue Commissioner,,,Under Votes,49
+Henry,BALKUM BAPTIST CH,Henry County Revenue Commissioner,,,Under Votes,25
+Henry,EDWIN METHODIST CH,Henry County Revenue Commissioner,,,Under Votes,51
+Henry,GREATER SHILOH BAPT,Henry County Revenue Commissioner,,,Under Votes,314
+Henry,HALEBURG CITY HALL,Henry County Revenue Commissioner,,,Under Votes,22
+Henry,HEADLAND METHODIST,Henry County Revenue Commissioner,,,Under Votes,235
+Henry,JACKSON'S CHAPEL CH,Henry County Revenue Commissioner,,,Under Votes,128
+Henry,JUDSON BAPT CH,Henry County Revenue Commissioner,,,Under Votes,109
+Henry,NEWVILLE SENIOR CTR,Henry County Revenue Commissioner,,,Under Votes,207
+Henry,OLD ZION BAPTIST CH,Henry County Revenue Commissioner,,,Under Votes,50
+Henry,PROVISIONAL,Henry County Revenue Commissioner,,,Under Votes,2
+Henry,SARDIS BAPT CH-NORTH,Henry County Revenue Commissioner,,,Under Votes,69
+Henry,SARDIS BAPT CH-SOUTH,Henry County Revenue Commissioner,,,Under Votes,29
+Henry,SHORTERVILLE BAPT CH,Henry County Revenue Commissioner,,,Under Votes,58
+Henry,UNION FREEWILL BAPT,Henry County Revenue Commissioner,,,Under Votes,35
+Henry,ABBEVILLE 1ST BAPT CH,Henry County Coroner,,REP,Derek L. Wright,526
+Henry,ABSENTEE,Henry County Coroner,,REP,Derek L. Wright,109
+Henry,BALKUM BAPTIST CH,Henry County Coroner,,REP,Derek L. Wright,261
+Henry,EDWIN METHODIST CH,Henry County Coroner,,REP,Derek L. Wright,98
+Henry,GREATER SHILOH BAPT,Henry County Coroner,,REP,Derek L. Wright,675
+Henry,HALEBURG CITY HALL,Henry County Coroner,,REP,Derek L. Wright,156
+Henry,HEADLAND METHODIST,Henry County Coroner,,REP,Derek L. Wright,1360
+Henry,JACKSON'S CHAPEL CH,Henry County Coroner,,REP,Derek L. Wright,189
+Henry,JUDSON BAPT CH,Henry County Coroner,,REP,Derek L. Wright,599
+Henry,NEWVILLE SENIOR CTR,Henry County Coroner,,REP,Derek L. Wright,376
+Henry,OLD ZION BAPTIST CH,Henry County Coroner,,REP,Derek L. Wright,139
+Henry,PROVISIONAL,Henry County Coroner,,REP,Derek L. Wright,1
+Henry,SARDIS BAPT CH-NORTH,Henry County Coroner,,REP,Derek L. Wright,102
+Henry,SARDIS BAPT CH-SOUTH,Henry County Coroner,,REP,Derek L. Wright,246
+Henry,SHORTERVILLE BAPT CH,Henry County Coroner,,REP,Derek L. Wright,82
+Henry,UNION FREEWILL BAPT,Henry County Coroner,,REP,Derek L. Wright,141
+Henry,ABBEVILLE 1ST BAPT CH,Henry County Coroner,,NON,Write-ins,10
+Henry,ABSENTEE,Henry County Coroner,,NON,Write-ins,2
+Henry,BALKUM BAPTIST CH,Henry County Coroner,,NON,Write-ins,1
+Henry,EDWIN METHODIST CH,Henry County Coroner,,NON,Write-ins,1
+Henry,GREATER SHILOH BAPT,Henry County Coroner,,NON,Write-ins,21
+Henry,HALEBURG CITY HALL,Henry County Coroner,,NON,Write-ins,3
+Henry,HEADLAND METHODIST,Henry County Coroner,,NON,Write-ins,12
+Henry,JACKSON'S CHAPEL CH,Henry County Coroner,,NON,Write-ins,3
+Henry,JUDSON BAPT CH,Henry County Coroner,,NON,Write-ins,5
+Henry,NEWVILLE SENIOR CTR,Henry County Coroner,,NON,Write-ins,5
+Henry,OLD ZION BAPTIST CH,Henry County Coroner,,NON,Write-ins,3
+Henry,PROVISIONAL,Henry County Coroner,,NON,Write-ins,0
+Henry,SARDIS BAPT CH-NORTH,Henry County Coroner,,NON,Write-ins,2
+Henry,SARDIS BAPT CH-SOUTH,Henry County Coroner,,NON,Write-ins,2
+Henry,SHORTERVILLE BAPT CH,Henry County Coroner,,NON,Write-ins,2
+Henry,UNION FREEWILL BAPT,Henry County Coroner,,NON,Write-ins,1
+Henry,ABBEVILLE 1ST BAPT CH,Henry County Coroner,,,Over Votes,0
+Henry,ABSENTEE,Henry County Coroner,,,Over Votes,0
+Henry,BALKUM BAPTIST CH,Henry County Coroner,,,Over Votes,0
+Henry,EDWIN METHODIST CH,Henry County Coroner,,,Over Votes,0
+Henry,GREATER SHILOH BAPT,Henry County Coroner,,,Over Votes,0
+Henry,HALEBURG CITY HALL,Henry County Coroner,,,Over Votes,0
+Henry,HEADLAND METHODIST,Henry County Coroner,,,Over Votes,0
+Henry,JACKSON'S CHAPEL CH,Henry County Coroner,,,Over Votes,0
+Henry,JUDSON BAPT CH,Henry County Coroner,,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,Henry County Coroner,,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,Henry County Coroner,,,Over Votes,0
+Henry,PROVISIONAL,Henry County Coroner,,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,Henry County Coroner,,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,Henry County Coroner,,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,Henry County Coroner,,,Over Votes,0
+Henry,UNION FREEWILL BAPT,Henry County Coroner,,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,Henry County Coroner,,,Under Votes,376
+Henry,ABSENTEE,Henry County Coroner,,,Under Votes,49
+Henry,BALKUM BAPTIST CH,Henry County Coroner,,,Under Votes,25
+Henry,EDWIN METHODIST CH,Henry County Coroner,,,Under Votes,50
+Henry,GREATER SHILOH BAPT,Henry County Coroner,,,Under Votes,290
+Henry,HALEBURG CITY HALL,Henry County Coroner,,,Under Votes,22
+Henry,HEADLAND METHODIST,Henry County Coroner,,,Under Votes,228
+Henry,JACKSON'S CHAPEL CH,Henry County Coroner,,,Under Votes,125
+Henry,JUDSON BAPT CH,Henry County Coroner,,,Under Votes,111
+Henry,NEWVILLE SENIOR CTR,Henry County Coroner,,,Under Votes,194
+Henry,OLD ZION BAPTIST CH,Henry County Coroner,,,Under Votes,50
+Henry,PROVISIONAL,Henry County Coroner,,,Under Votes,2
+Henry,SARDIS BAPT CH-NORTH,Henry County Coroner,,,Under Votes,65
+Henry,SARDIS BAPT CH-SOUTH,Henry County Coroner,,,Under Votes,30
+Henry,SHORTERVILLE BAPT CH,Henry County Coroner,,,Under Votes,57
+Henry,UNION FREEWILL BAPT,Henry County Coroner,,,Under Votes,33
+Henry,ABBEVILLE 1ST BAPT CH,"Member, Henry County Board Of Education, District No. 2",,REP,Tyrone Watson,78
+Henry,ABSENTEE,"Member, Henry County Board Of Education, District No. 2",,REP,Tyrone Watson,32
+Henry,BALKUM BAPTIST CH,"Member, Henry County Board Of Education, District No. 2",,REP,Tyrone Watson,254
+Henry,GREATER SHILOH BAPT,"Member, Henry County Board Of Education, District No. 2",,REP,Tyrone Watson,436
+Henry,HALEBURG CITY HALL,"Member, Henry County Board Of Education, District No. 2",,REP,Tyrone Watson,117
+Henry,JACKSON'S CHAPEL CH,"Member, Henry County Board Of Education, District No. 2",,REP,Tyrone Watson,17
+Henry,NEWVILLE SENIOR CTR,"Member, Henry County Board Of Education, District No. 2",,REP,Tyrone Watson,93
+Henry,PROVISIONAL,"Member, Henry County Board Of Education, District No. 2",,REP,Tyrone Watson,1
+Henry,SARDIS BAPT CH-SOUTH,"Member, Henry County Board Of Education, District No. 2",,REP,Tyrone Watson,243
+Henry,UNION FREEWILL BAPT,"Member, Henry County Board Of Education, District No. 2",,REP,Tyrone Watson,61
+Henry,ABBEVILLE 1ST BAPT CH,"Member, Henry County Board Of Education, District No. 2",,NON,Write-ins,1
+Henry,ABSENTEE,"Member, Henry County Board Of Education, District No. 2",,NON,Write-ins,1
+Henry,BALKUM BAPTIST CH,"Member, Henry County Board Of Education, District No. 2",,NON,Write-ins,3
+Henry,GREATER SHILOH BAPT,"Member, Henry County Board Of Education, District No. 2",,NON,Write-ins,14
+Henry,HALEBURG CITY HALL,"Member, Henry County Board Of Education, District No. 2",,NON,Write-ins,4
+Henry,JACKSON'S CHAPEL CH,"Member, Henry County Board Of Education, District No. 2",,NON,Write-ins,0
+Henry,NEWVILLE SENIOR CTR,"Member, Henry County Board Of Education, District No. 2",,NON,Write-ins,3
+Henry,PROVISIONAL,"Member, Henry County Board Of Education, District No. 2",,NON,Write-ins,0
+Henry,SARDIS BAPT CH-SOUTH,"Member, Henry County Board Of Education, District No. 2",,NON,Write-ins,2
+Henry,UNION FREEWILL BAPT,"Member, Henry County Board Of Education, District No. 2",,NON,Write-ins,0
+Henry,ABBEVILLE 1ST BAPT CH,"Member, Henry County Board Of Education, District No. 2",,,Over Votes,0
+Henry,ABSENTEE,"Member, Henry County Board Of Education, District No. 2",,,Over Votes,0
+Henry,BALKUM BAPTIST CH,"Member, Henry County Board Of Education, District No. 2",,,Over Votes,0
+Henry,GREATER SHILOH BAPT,"Member, Henry County Board Of Education, District No. 2",,,Over Votes,0
+Henry,HALEBURG CITY HALL,"Member, Henry County Board Of Education, District No. 2",,,Over Votes,0
+Henry,JACKSON'S CHAPEL CH,"Member, Henry County Board Of Education, District No. 2",,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,"Member, Henry County Board Of Education, District No. 2",,,Over Votes,0
+Henry,PROVISIONAL,"Member, Henry County Board Of Education, District No. 2",,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,"Member, Henry County Board Of Education, District No. 2",,,Over Votes,0
+Henry,UNION FREEWILL BAPT,"Member, Henry County Board Of Education, District No. 2",,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,"Member, Henry County Board Of Education, District No. 2",,,Under Votes,18
+Henry,ABSENTEE,"Member, Henry County Board Of Education, District No. 2",,,Under Votes,9
+Henry,BALKUM BAPTIST CH,"Member, Henry County Board Of Education, District No. 2",,,Under Votes,30
+Henry,GREATER SHILOH BAPT,"Member, Henry County Board Of Education, District No. 2",,,Under Votes,50
+Henry,HALEBURG CITY HALL,"Member, Henry County Board Of Education, District No. 2",,,Under Votes,17
+Henry,JACKSON'S CHAPEL CH,"Member, Henry County Board Of Education, District No. 2",,,Under Votes,4
+Henry,NEWVILLE SENIOR CTR,"Member, Henry County Board Of Education, District No. 2",,,Under Votes,18
+Henry,PROVISIONAL,"Member, Henry County Board Of Education, District No. 2",,,Under Votes,0
+Henry,SARDIS BAPT CH-SOUTH,"Member, Henry County Board Of Education, District No. 2",,,Under Votes,33
+Henry,UNION FREEWILL BAPT,"Member, Henry County Board Of Education, District No. 2",,,Under Votes,5
+Henry,ABBEVILLE 1ST BAPT CH,Proposed Statewide Amendment 1,,NON,Yes,533
+Henry,ABSENTEE,Proposed Statewide Amendment 1,,NON,Yes,103
+Henry,BALKUM BAPTIST CH,Proposed Statewide Amendment 1,,NON,Yes,199
+Henry,EDWIN METHODIST CH,Proposed Statewide Amendment 1,,NON,Yes,96
+Henry,GREATER SHILOH BAPT,Proposed Statewide Amendment 1,,NON,Yes,550
+Henry,HALEBURG CITY HALL,Proposed Statewide Amendment 1,,NON,Yes,96
+Henry,HEADLAND METHODIST,Proposed Statewide Amendment 1,,NON,Yes,1062
+Henry,JACKSON'S CHAPEL CH,Proposed Statewide Amendment 1,,NON,Yes,181
+Henry,JUDSON BAPT CH,Proposed Statewide Amendment 1,,NON,Yes,456
+Henry,NEWVILLE SENIOR CTR,Proposed Statewide Amendment 1,,NON,Yes,359
+Henry,OLD ZION BAPTIST CH,Proposed Statewide Amendment 1,,NON,Yes,103
+Henry,PROVISIONAL,Proposed Statewide Amendment 1,,NON,Yes,2
+Henry,SARDIS BAPT CH-NORTH,Proposed Statewide Amendment 1,,NON,Yes,89
+Henry,SARDIS BAPT CH-SOUTH,Proposed Statewide Amendment 1,,NON,Yes,163
+Henry,SHORTERVILLE BAPT CH,Proposed Statewide Amendment 1,,NON,Yes,98
+Henry,UNION FREEWILL BAPT,Proposed Statewide Amendment 1,,NON,Yes,97
+Henry,ABBEVILLE 1ST BAPT CH,Proposed Statewide Amendment 1,,NON,No,263
+Henry,ABSENTEE,Proposed Statewide Amendment 1,,NON,No,36
+Henry,BALKUM BAPTIST CH,Proposed Statewide Amendment 1,,NON,No,51
+Henry,EDWIN METHODIST CH,Proposed Statewide Amendment 1,,NON,No,43
+Henry,GREATER SHILOH BAPT,Proposed Statewide Amendment 1,,NON,No,277
+Henry,HALEBURG CITY HALL,Proposed Statewide Amendment 1,,NON,No,54
+Henry,HEADLAND METHODIST,Proposed Statewide Amendment 1,,NON,No,391
+Henry,JACKSON'S CHAPEL CH,Proposed Statewide Amendment 1,,NON,No,97
+Henry,JUDSON BAPT CH,Proposed Statewide Amendment 1,,NON,No,173
+Henry,NEWVILLE SENIOR CTR,Proposed Statewide Amendment 1,,NON,No,144
+Henry,OLD ZION BAPTIST CH,Proposed Statewide Amendment 1,,NON,No,64
+Henry,PROVISIONAL,Proposed Statewide Amendment 1,,NON,No,1
+Henry,SARDIS BAPT CH-NORTH,Proposed Statewide Amendment 1,,NON,No,48
+Henry,SARDIS BAPT CH-SOUTH,Proposed Statewide Amendment 1,,NON,No,70
+Henry,SHORTERVILLE BAPT CH,Proposed Statewide Amendment 1,,NON,No,36
+Henry,UNION FREEWILL BAPT,Proposed Statewide Amendment 1,,NON,No,46
+Henry,ABBEVILLE 1ST BAPT CH,Proposed Statewide Amendment 1,,,Over Votes,0
+Henry,ABSENTEE,Proposed Statewide Amendment 1,,,Over Votes,0
+Henry,BALKUM BAPTIST CH,Proposed Statewide Amendment 1,,,Over Votes,0
+Henry,EDWIN METHODIST CH,Proposed Statewide Amendment 1,,,Over Votes,0
+Henry,GREATER SHILOH BAPT,Proposed Statewide Amendment 1,,,Over Votes,0
+Henry,HALEBURG CITY HALL,Proposed Statewide Amendment 1,,,Over Votes,0
+Henry,HEADLAND METHODIST,Proposed Statewide Amendment 1,,,Over Votes,1
+Henry,JACKSON'S CHAPEL CH,Proposed Statewide Amendment 1,,,Over Votes,0
+Henry,JUDSON BAPT CH,Proposed Statewide Amendment 1,,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,Proposed Statewide Amendment 1,,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,Proposed Statewide Amendment 1,,,Over Votes,0
+Henry,PROVISIONAL,Proposed Statewide Amendment 1,,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,Proposed Statewide Amendment 1,,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,Proposed Statewide Amendment 1,,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,Proposed Statewide Amendment 1,,,Over Votes,0
+Henry,UNION FREEWILL BAPT,Proposed Statewide Amendment 1,,,Over Votes,1
+Henry,ABBEVILLE 1ST BAPT CH,Proposed Statewide Amendment 1,,,Under Votes,116
+Henry,ABSENTEE,Proposed Statewide Amendment 1,,,Under Votes,21
+Henry,BALKUM BAPTIST CH,Proposed Statewide Amendment 1,,,Under Votes,37
+Henry,EDWIN METHODIST CH,Proposed Statewide Amendment 1,,,Under Votes,10
+Henry,GREATER SHILOH BAPT,Proposed Statewide Amendment 1,,,Under Votes,159
+Henry,HALEBURG CITY HALL,Proposed Statewide Amendment 1,,,Under Votes,31
+Henry,HEADLAND METHODIST,Proposed Statewide Amendment 1,,,Under Votes,146
+Henry,JACKSON'S CHAPEL CH,Proposed Statewide Amendment 1,,,Under Votes,39
+Henry,JUDSON BAPT CH,Proposed Statewide Amendment 1,,,Under Votes,86
+Henry,NEWVILLE SENIOR CTR,Proposed Statewide Amendment 1,,,Under Votes,72
+Henry,OLD ZION BAPTIST CH,Proposed Statewide Amendment 1,,,Under Votes,25
+Henry,PROVISIONAL,Proposed Statewide Amendment 1,,,Under Votes,0
+Henry,SARDIS BAPT CH-NORTH,Proposed Statewide Amendment 1,,,Under Votes,32
+Henry,SARDIS BAPT CH-SOUTH,Proposed Statewide Amendment 1,,,Under Votes,45
+Henry,SHORTERVILLE BAPT CH,Proposed Statewide Amendment 1,,,Under Votes,7
+Henry,UNION FREEWILL BAPT,Proposed Statewide Amendment 1,,,Under Votes,31
+Henry,ABBEVILLE 1ST BAPT CH,Proposed Statewide Amendment 2,,NON,Yes,362
+Henry,ABSENTEE,Proposed Statewide Amendment 2,,NON,Yes,81
+Henry,BALKUM BAPTIST CH,Proposed Statewide Amendment 2,,NON,Yes,127
+Henry,EDWIN METHODIST CH,Proposed Statewide Amendment 2,,NON,Yes,53
+Henry,GREATER SHILOH BAPT,Proposed Statewide Amendment 2,,NON,Yes,355
+Henry,HALEBURG CITY HALL,Proposed Statewide Amendment 2,,NON,Yes,83
+Henry,HEADLAND METHODIST,Proposed Statewide Amendment 2,,NON,Yes,758
+Henry,JACKSON'S CHAPEL CH,Proposed Statewide Amendment 2,,NON,Yes,122
+Henry,JUDSON BAPT CH,Proposed Statewide Amendment 2,,NON,Yes,354
+Henry,NEWVILLE SENIOR CTR,Proposed Statewide Amendment 2,,NON,Yes,223
+Henry,OLD ZION BAPTIST CH,Proposed Statewide Amendment 2,,NON,Yes,86
+Henry,PROVISIONAL,Proposed Statewide Amendment 2,,NON,Yes,1
+Henry,SARDIS BAPT CH-NORTH,Proposed Statewide Amendment 2,,NON,Yes,73
+Henry,SARDIS BAPT CH-SOUTH,Proposed Statewide Amendment 2,,NON,Yes,130
+Henry,SHORTERVILLE BAPT CH,Proposed Statewide Amendment 2,,NON,Yes,44
+Henry,UNION FREEWILL BAPT,Proposed Statewide Amendment 2,,NON,Yes,73
+Henry,ABBEVILLE 1ST BAPT CH,Proposed Statewide Amendment 2,,NON,No,426
+Henry,ABSENTEE,Proposed Statewide Amendment 2,,NON,No,59
+Henry,BALKUM BAPTIST CH,Proposed Statewide Amendment 2,,NON,No,117
+Henry,EDWIN METHODIST CH,Proposed Statewide Amendment 2,,NON,No,85
+Henry,GREATER SHILOH BAPT,Proposed Statewide Amendment 2,,NON,No,469
+Henry,HALEBURG CITY HALL,Proposed Statewide Amendment 2,,NON,No,63
+Henry,HEADLAND METHODIST,Proposed Statewide Amendment 2,,NON,No,692
+Henry,JACKSON'S CHAPEL CH,Proposed Statewide Amendment 2,,NON,No,154
+Henry,JUDSON BAPT CH,Proposed Statewide Amendment 2,,NON,No,259
+Henry,NEWVILLE SENIOR CTR,Proposed Statewide Amendment 2,,NON,No,275
+Henry,OLD ZION BAPTIST CH,Proposed Statewide Amendment 2,,NON,No,82
+Henry,PROVISIONAL,Proposed Statewide Amendment 2,,NON,No,2
+Henry,SARDIS BAPT CH-NORTH,Proposed Statewide Amendment 2,,NON,No,65
+Henry,SARDIS BAPT CH-SOUTH,Proposed Statewide Amendment 2,,NON,No,100
+Henry,SHORTERVILLE BAPT CH,Proposed Statewide Amendment 2,,NON,No,87
+Henry,UNION FREEWILL BAPT,Proposed Statewide Amendment 2,,NON,No,76
+Henry,ABBEVILLE 1ST BAPT CH,Proposed Statewide Amendment 2,,,Over Votes,0
+Henry,ABSENTEE,Proposed Statewide Amendment 2,,,Over Votes,0
+Henry,BALKUM BAPTIST CH,Proposed Statewide Amendment 2,,,Over Votes,0
+Henry,EDWIN METHODIST CH,Proposed Statewide Amendment 2,,,Over Votes,0
+Henry,GREATER SHILOH BAPT,Proposed Statewide Amendment 2,,,Over Votes,0
+Henry,HALEBURG CITY HALL,Proposed Statewide Amendment 2,,,Over Votes,0
+Henry,HEADLAND METHODIST,Proposed Statewide Amendment 2,,,Over Votes,1
+Henry,JACKSON'S CHAPEL CH,Proposed Statewide Amendment 2,,,Over Votes,0
+Henry,JUDSON BAPT CH,Proposed Statewide Amendment 2,,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,Proposed Statewide Amendment 2,,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,Proposed Statewide Amendment 2,,,Over Votes,0
+Henry,PROVISIONAL,Proposed Statewide Amendment 2,,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,Proposed Statewide Amendment 2,,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,Proposed Statewide Amendment 2,,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,Proposed Statewide Amendment 2,,,Over Votes,0
+Henry,UNION FREEWILL BAPT,Proposed Statewide Amendment 2,,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,Proposed Statewide Amendment 2,,,Under Votes,124
+Henry,ABSENTEE,Proposed Statewide Amendment 2,,,Under Votes,20
+Henry,BALKUM BAPTIST CH,Proposed Statewide Amendment 2,,,Under Votes,43
+Henry,EDWIN METHODIST CH,Proposed Statewide Amendment 2,,,Under Votes,11
+Henry,GREATER SHILOH BAPT,Proposed Statewide Amendment 2,,,Under Votes,162
+Henry,HALEBURG CITY HALL,Proposed Statewide Amendment 2,,,Under Votes,35
+Henry,HEADLAND METHODIST,Proposed Statewide Amendment 2,,,Under Votes,149
+Henry,JACKSON'S CHAPEL CH,Proposed Statewide Amendment 2,,,Under Votes,41
+Henry,JUDSON BAPT CH,Proposed Statewide Amendment 2,,,Under Votes,102
+Henry,NEWVILLE SENIOR CTR,Proposed Statewide Amendment 2,,,Under Votes,77
+Henry,OLD ZION BAPTIST CH,Proposed Statewide Amendment 2,,,Under Votes,24
+Henry,PROVISIONAL,Proposed Statewide Amendment 2,,,Under Votes,0
+Henry,SARDIS BAPT CH-NORTH,Proposed Statewide Amendment 2,,,Under Votes,31
+Henry,SARDIS BAPT CH-SOUTH,Proposed Statewide Amendment 2,,,Under Votes,48
+Henry,SHORTERVILLE BAPT CH,Proposed Statewide Amendment 2,,,Under Votes,10
+Henry,UNION FREEWILL BAPT,Proposed Statewide Amendment 2,,,Under Votes,26
+Henry,ABBEVILLE 1ST BAPT CH,Proposed Statewide Amendment 3,,NON,Yes,536
+Henry,ABSENTEE,Proposed Statewide Amendment 3,,NON,Yes,108
+Henry,BALKUM BAPTIST CH,Proposed Statewide Amendment 3,,NON,Yes,236
+Henry,EDWIN METHODIST CH,Proposed Statewide Amendment 3,,NON,Yes,111
+Henry,GREATER SHILOH BAPT,Proposed Statewide Amendment 3,,NON,Yes,654
+Henry,HALEBURG CITY HALL,Proposed Statewide Amendment 3,,NON,Yes,140
+Henry,HEADLAND METHODIST,Proposed Statewide Amendment 3,,NON,Yes,1282
+Henry,JACKSON'S CHAPEL CH,Proposed Statewide Amendment 3,,NON,Yes,202
+Henry,JUDSON BAPT CH,Proposed Statewide Amendment 3,,NON,Yes,565
+Henry,NEWVILLE SENIOR CTR,Proposed Statewide Amendment 3,,NON,Yes,380
+Henry,OLD ZION BAPTIST CH,Proposed Statewide Amendment 3,,NON,Yes,132
+Henry,PROVISIONAL,Proposed Statewide Amendment 3,,NON,Yes,1
+Henry,SARDIS BAPT CH-NORTH,Proposed Statewide Amendment 3,,NON,Yes,105
+Henry,SARDIS BAPT CH-SOUTH,Proposed Statewide Amendment 3,,NON,Yes,211
+Henry,SHORTERVILLE BAPT CH,Proposed Statewide Amendment 3,,NON,Yes,101
+Henry,UNION FREEWILL BAPT,Proposed Statewide Amendment 3,,NON,Yes,134
+Henry,ABBEVILLE 1ST BAPT CH,Proposed Statewide Amendment 3,,NON,No,281
+Henry,ABSENTEE,Proposed Statewide Amendment 3,,NON,No,41
+Henry,BALKUM BAPTIST CH,Proposed Statewide Amendment 3,,NON,No,21
+Henry,EDWIN METHODIST CH,Proposed Statewide Amendment 3,,NON,No,32
+Henry,GREATER SHILOH BAPT,Proposed Statewide Amendment 3,,NON,No,201
+Henry,HALEBURG CITY HALL,Proposed Statewide Amendment 3,,NON,No,18
+Henry,HEADLAND METHODIST,Proposed Statewide Amendment 3,,NON,No,234
+Henry,JACKSON'S CHAPEL CH,Proposed Statewide Amendment 3,,NON,No,88
+Henry,JUDSON BAPT CH,Proposed Statewide Amendment 3,,NON,No,94
+Henry,NEWVILLE SENIOR CTR,Proposed Statewide Amendment 3,,NON,No,141
+Henry,OLD ZION BAPTIST CH,Proposed Statewide Amendment 3,,NON,No,41
+Henry,PROVISIONAL,Proposed Statewide Amendment 3,,NON,No,2
+Henry,SARDIS BAPT CH-NORTH,Proposed Statewide Amendment 3,,NON,No,39
+Henry,SARDIS BAPT CH-SOUTH,Proposed Statewide Amendment 3,,NON,No,37
+Henry,SHORTERVILLE BAPT CH,Proposed Statewide Amendment 3,,NON,No,38
+Henry,UNION FREEWILL BAPT,Proposed Statewide Amendment 3,,NON,No,21
+Henry,ABBEVILLE 1ST BAPT CH,Proposed Statewide Amendment 3,,,Over Votes,0
+Henry,ABSENTEE,Proposed Statewide Amendment 3,,,Over Votes,0
+Henry,BALKUM BAPTIST CH,Proposed Statewide Amendment 3,,,Over Votes,0
+Henry,EDWIN METHODIST CH,Proposed Statewide Amendment 3,,,Over Votes,0
+Henry,GREATER SHILOH BAPT,Proposed Statewide Amendment 3,,,Over Votes,0
+Henry,HALEBURG CITY HALL,Proposed Statewide Amendment 3,,,Over Votes,0
+Henry,HEADLAND METHODIST,Proposed Statewide Amendment 3,,,Over Votes,1
+Henry,JACKSON'S CHAPEL CH,Proposed Statewide Amendment 3,,,Over Votes,0
+Henry,JUDSON BAPT CH,Proposed Statewide Amendment 3,,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,Proposed Statewide Amendment 3,,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,Proposed Statewide Amendment 3,,,Over Votes,0
+Henry,PROVISIONAL,Proposed Statewide Amendment 3,,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,Proposed Statewide Amendment 3,,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,Proposed Statewide Amendment 3,,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,Proposed Statewide Amendment 3,,,Over Votes,0
+Henry,UNION FREEWILL BAPT,Proposed Statewide Amendment 3,,,Over Votes,1
+Henry,ABBEVILLE 1ST BAPT CH,Proposed Statewide Amendment 3,,,Under Votes,95
+Henry,ABSENTEE,Proposed Statewide Amendment 3,,,Under Votes,11
+Henry,BALKUM BAPTIST CH,Proposed Statewide Amendment 3,,,Under Votes,30
+Henry,EDWIN METHODIST CH,Proposed Statewide Amendment 3,,,Under Votes,6
+Henry,GREATER SHILOH BAPT,Proposed Statewide Amendment 3,,,Under Votes,131
+Henry,HALEBURG CITY HALL,Proposed Statewide Amendment 3,,,Under Votes,23
+Henry,HEADLAND METHODIST,Proposed Statewide Amendment 3,,,Under Votes,83
+Henry,JACKSON'S CHAPEL CH,Proposed Statewide Amendment 3,,,Under Votes,27
+Henry,JUDSON BAPT CH,Proposed Statewide Amendment 3,,,Under Votes,56
+Henry,NEWVILLE SENIOR CTR,Proposed Statewide Amendment 3,,,Under Votes,54
+Henry,OLD ZION BAPTIST CH,Proposed Statewide Amendment 3,,,Under Votes,19
+Henry,PROVISIONAL,Proposed Statewide Amendment 3,,,Under Votes,0
+Henry,SARDIS BAPT CH-NORTH,Proposed Statewide Amendment 3,,,Under Votes,25
+Henry,SARDIS BAPT CH-SOUTH,Proposed Statewide Amendment 3,,,Under Votes,30
+Henry,SHORTERVILLE BAPT CH,Proposed Statewide Amendment 3,,,Under Votes,2
+Henry,UNION FREEWILL BAPT,Proposed Statewide Amendment 3,,,Under Votes,19
+Henry,ABBEVILLE 1ST BAPT CH,Proposed Statewide Amendment 4,,NON,Yes,499
+Henry,ABSENTEE,Proposed Statewide Amendment 4,,NON,Yes,107
+Henry,BALKUM BAPTIST CH,Proposed Statewide Amendment 4,,NON,Yes,226
+Henry,EDWIN METHODIST CH,Proposed Statewide Amendment 4,,NON,Yes,98
+Henry,GREATER SHILOH BAPT,Proposed Statewide Amendment 4,,NON,Yes,601
+Henry,HALEBURG CITY HALL,Proposed Statewide Amendment 4,,NON,Yes,137
+Henry,HEADLAND METHODIST,Proposed Statewide Amendment 4,,NON,Yes,1232
+Henry,JACKSON'S CHAPEL CH,Proposed Statewide Amendment 4,,NON,Yes,187
+Henry,JUDSON BAPT CH,Proposed Statewide Amendment 4,,NON,Yes,565
+Henry,NEWVILLE SENIOR CTR,Proposed Statewide Amendment 4,,NON,Yes,349
+Henry,OLD ZION BAPTIST CH,Proposed Statewide Amendment 4,,NON,Yes,125
+Henry,PROVISIONAL,Proposed Statewide Amendment 4,,NON,Yes,1
+Henry,SARDIS BAPT CH-NORTH,Proposed Statewide Amendment 4,,NON,Yes,100
+Henry,SARDIS BAPT CH-SOUTH,Proposed Statewide Amendment 4,,NON,Yes,203
+Henry,SHORTERVILLE BAPT CH,Proposed Statewide Amendment 4,,NON,Yes,82
+Henry,UNION FREEWILL BAPT,Proposed Statewide Amendment 4,,NON,Yes,127
+Henry,ABBEVILLE 1ST BAPT CH,Proposed Statewide Amendment 4,,NON,No,317
+Henry,ABSENTEE,Proposed Statewide Amendment 4,,NON,No,39
+Henry,BALKUM BAPTIST CH,Proposed Statewide Amendment 4,,NON,No,29
+Henry,EDWIN METHODIST CH,Proposed Statewide Amendment 4,,NON,No,44
+Henry,GREATER SHILOH BAPT,Proposed Statewide Amendment 4,,NON,No,253
+Henry,HALEBURG CITY HALL,Proposed Statewide Amendment 4,,NON,No,19
+Henry,HEADLAND METHODIST,Proposed Statewide Amendment 4,,NON,No,282
+Henry,JACKSON'S CHAPEL CH,Proposed Statewide Amendment 4,,NON,No,104
+Henry,JUDSON BAPT CH,Proposed Statewide Amendment 4,,NON,No,91
+Henry,NEWVILLE SENIOR CTR,Proposed Statewide Amendment 4,,NON,No,164
+Henry,OLD ZION BAPTIST CH,Proposed Statewide Amendment 4,,NON,No,46
+Henry,PROVISIONAL,Proposed Statewide Amendment 4,,NON,No,2
+Henry,SARDIS BAPT CH-NORTH,Proposed Statewide Amendment 4,,NON,No,43
+Henry,SARDIS BAPT CH-SOUTH,Proposed Statewide Amendment 4,,NON,No,42
+Henry,SHORTERVILLE BAPT CH,Proposed Statewide Amendment 4,,NON,No,55
+Henry,UNION FREEWILL BAPT,Proposed Statewide Amendment 4,,NON,No,27
+Henry,ABBEVILLE 1ST BAPT CH,Proposed Statewide Amendment 4,,,Over Votes,0
+Henry,ABSENTEE,Proposed Statewide Amendment 4,,,Over Votes,0
+Henry,BALKUM BAPTIST CH,Proposed Statewide Amendment 4,,,Over Votes,0
+Henry,EDWIN METHODIST CH,Proposed Statewide Amendment 4,,,Over Votes,0
+Henry,GREATER SHILOH BAPT,Proposed Statewide Amendment 4,,,Over Votes,0
+Henry,HALEBURG CITY HALL,Proposed Statewide Amendment 4,,,Over Votes,0
+Henry,HEADLAND METHODIST,Proposed Statewide Amendment 4,,,Over Votes,0
+Henry,JACKSON'S CHAPEL CH,Proposed Statewide Amendment 4,,,Over Votes,0
+Henry,JUDSON BAPT CH,Proposed Statewide Amendment 4,,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,Proposed Statewide Amendment 4,,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,Proposed Statewide Amendment 4,,,Over Votes,0
+Henry,PROVISIONAL,Proposed Statewide Amendment 4,,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,Proposed Statewide Amendment 4,,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,Proposed Statewide Amendment 4,,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,Proposed Statewide Amendment 4,,,Over Votes,1
+Henry,UNION FREEWILL BAPT,Proposed Statewide Amendment 4,,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,Proposed Statewide Amendment 4,,,Under Votes,96
+Henry,ABSENTEE,Proposed Statewide Amendment 4,,,Under Votes,14
+Henry,BALKUM BAPTIST CH,Proposed Statewide Amendment 4,,,Under Votes,32
+Henry,EDWIN METHODIST CH,Proposed Statewide Amendment 4,,,Under Votes,7
+Henry,GREATER SHILOH BAPT,Proposed Statewide Amendment 4,,,Under Votes,132
+Henry,HALEBURG CITY HALL,Proposed Statewide Amendment 4,,,Under Votes,25
+Henry,HEADLAND METHODIST,Proposed Statewide Amendment 4,,,Under Votes,86
+Henry,JACKSON'S CHAPEL CH,Proposed Statewide Amendment 4,,,Under Votes,26
+Henry,JUDSON BAPT CH,Proposed Statewide Amendment 4,,,Under Votes,59
+Henry,NEWVILLE SENIOR CTR,Proposed Statewide Amendment 4,,,Under Votes,62
+Henry,OLD ZION BAPTIST CH,Proposed Statewide Amendment 4,,,Under Votes,21
+Henry,PROVISIONAL,Proposed Statewide Amendment 4,,,Under Votes,0
+Henry,SARDIS BAPT CH-NORTH,Proposed Statewide Amendment 4,,,Under Votes,26
+Henry,SARDIS BAPT CH-SOUTH,Proposed Statewide Amendment 4,,,Under Votes,33
+Henry,SHORTERVILLE BAPT CH,Proposed Statewide Amendment 4,,,Under Votes,3
+Henry,UNION FREEWILL BAPT,Proposed Statewide Amendment 4,,,Under Votes,21
+Henry,ABBEVILLE 1ST BAPT CH,Local Amendment 1,,NON,Yes,629
+Henry,ABSENTEE,Local Amendment 1,,NON,Yes,124
+Henry,BALKUM BAPTIST CH,Local Amendment 1,,NON,Yes,225
+Henry,EDWIN METHODIST CH,Local Amendment 1,,NON,Yes,112
+Henry,GREATER SHILOH BAPT,Local Amendment 1,,NON,Yes,671
+Henry,HALEBURG CITY HALL,Local Amendment 1,,NON,Yes,133
+Henry,HEADLAND METHODIST,Local Amendment 1,,NON,Yes,1324
+Henry,JACKSON'S CHAPEL CH,Local Amendment 1,,NON,Yes,237
+Henry,JUDSON BAPT CH,Local Amendment 1,,NON,Yes,579
+Henry,NEWVILLE SENIOR CTR,Local Amendment 1,,NON,Yes,408
+Henry,OLD ZION BAPTIST CH,Local Amendment 1,,NON,Yes,148
+Henry,PROVISIONAL,Local Amendment 1,,NON,Yes,3
+Henry,SARDIS BAPT CH-NORTH,Local Amendment 1,,NON,Yes,114
+Henry,SARDIS BAPT CH-SOUTH,Local Amendment 1,,NON,Yes,204
+Henry,SHORTERVILLE BAPT CH,Local Amendment 1,,NON,Yes,114
+Henry,UNION FREEWILL BAPT,Local Amendment 1,,NON,Yes,134
+Henry,ABBEVILLE 1ST BAPT CH,Local Amendment 1,,NON,No,187
+Henry,ABSENTEE,Local Amendment 1,,NON,No,17
+Henry,BALKUM BAPTIST CH,Local Amendment 1,,NON,No,30
+Henry,EDWIN METHODIST CH,Local Amendment 1,,NON,No,28
+Henry,GREATER SHILOH BAPT,Local Amendment 1,,NON,No,164
+Henry,HALEBURG CITY HALL,Local Amendment 1,,NON,No,25
+Henry,HEADLAND METHODIST,Local Amendment 1,,NON,No,154
+Henry,JACKSON'S CHAPEL CH,Local Amendment 1,,NON,No,52
+Henry,JUDSON BAPT CH,Local Amendment 1,,NON,No,72
+Henry,NEWVILLE SENIOR CTR,Local Amendment 1,,NON,No,107
+Henry,OLD ZION BAPTIST CH,Local Amendment 1,,NON,No,21
+Henry,PROVISIONAL,Local Amendment 1,,NON,No,0
+Henry,SARDIS BAPT CH-NORTH,Local Amendment 1,,NON,No,28
+Henry,SARDIS BAPT CH-SOUTH,Local Amendment 1,,NON,No,41
+Henry,SHORTERVILLE BAPT CH,Local Amendment 1,,NON,No,20
+Henry,UNION FREEWILL BAPT,Local Amendment 1,,NON,No,18
+Henry,ABBEVILLE 1ST BAPT CH,Local Amendment 1,,,Over Votes,1
+Henry,ABSENTEE,Local Amendment 1,,,Over Votes,1
+Henry,BALKUM BAPTIST CH,Local Amendment 1,,,Over Votes,0
+Henry,EDWIN METHODIST CH,Local Amendment 1,,,Over Votes,0
+Henry,GREATER SHILOH BAPT,Local Amendment 1,,,Over Votes,1
+Henry,HALEBURG CITY HALL,Local Amendment 1,,,Over Votes,0
+Henry,HEADLAND METHODIST,Local Amendment 1,,,Over Votes,1
+Henry,JACKSON'S CHAPEL CH,Local Amendment 1,,,Over Votes,0
+Henry,JUDSON BAPT CH,Local Amendment 1,,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,Local Amendment 1,,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,Local Amendment 1,,,Over Votes,0
+Henry,PROVISIONAL,Local Amendment 1,,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,Local Amendment 1,,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,Local Amendment 1,,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,Local Amendment 1,,,Over Votes,1
+Henry,UNION FREEWILL BAPT,Local Amendment 1,,,Over Votes,0
+Henry,ABBEVILLE 1ST BAPT CH,Local Amendment 1,,,Under Votes,95
+Henry,ABSENTEE,Local Amendment 1,,,Under Votes,18
+Henry,BALKUM BAPTIST CH,Local Amendment 1,,,Under Votes,32
+Henry,EDWIN METHODIST CH,Local Amendment 1,,,Under Votes,9
+Henry,GREATER SHILOH BAPT,Local Amendment 1,,,Under Votes,150
+Henry,HALEBURG CITY HALL,Local Amendment 1,,,Under Votes,23
+Henry,HEADLAND METHODIST,Local Amendment 1,,,Under Votes,121
+Henry,JACKSON'S CHAPEL CH,Local Amendment 1,,,Under Votes,28
+Henry,JUDSON BAPT CH,Local Amendment 1,,,Under Votes,64
+Henry,NEWVILLE SENIOR CTR,Local Amendment 1,,,Under Votes,60
+Henry,OLD ZION BAPTIST CH,Local Amendment 1,,,Under Votes,23
+Henry,PROVISIONAL,Local Amendment 1,,,Under Votes,0
+Henry,SARDIS BAPT CH-NORTH,Local Amendment 1,,,Under Votes,27
+Henry,SARDIS BAPT CH-SOUTH,Local Amendment 1,,,Under Votes,33
+Henry,SHORTERVILLE BAPT CH,Local Amendment 1,,,Under Votes,6
+Henry,UNION FREEWILL BAPT,Local Amendment 1,,,Under Votes,23
+Henry,ABBEVILLE 1ST BAPT CH,Local Amendment 2,,NON,Yes,257
+Henry,ABSENTEE,Local Amendment 2,,NON,Yes,63
+Henry,BALKUM BAPTIST CH,Local Amendment 2,,NON,Yes,90
+Henry,EDWIN METHODIST CH,Local Amendment 2,,NON,Yes,41
+Henry,GREATER SHILOH BAPT,Local Amendment 2,,NON,Yes,353
+Henry,HALEBURG CITY HALL,Local Amendment 2,,NON,Yes,55
+Henry,HEADLAND METHODIST,Local Amendment 2,,NON,Yes,694
+Henry,JACKSON'S CHAPEL CH,Local Amendment 2,,NON,Yes,98
+Henry,JUDSON BAPT CH,Local Amendment 2,,NON,Yes,250
+Henry,NEWVILLE SENIOR CTR,Local Amendment 2,,NON,Yes,185
+Henry,OLD ZION BAPTIST CH,Local Amendment 2,,NON,Yes,45
+Henry,PROVISIONAL,Local Amendment 2,,NON,Yes,0
+Henry,SARDIS BAPT CH-NORTH,Local Amendment 2,,NON,Yes,45
+Henry,SARDIS BAPT CH-SOUTH,Local Amendment 2,,NON,Yes,102
+Henry,SHORTERVILLE BAPT CH,Local Amendment 2,,NON,Yes,29
+Henry,UNION FREEWILL BAPT,Local Amendment 2,,NON,Yes,49
+Henry,ABBEVILLE 1ST BAPT CH,Local Amendment 2,,NON,No,529
+Henry,ABSENTEE,Local Amendment 2,,NON,No,78
+Henry,BALKUM BAPTIST CH,Local Amendment 2,,NON,No,163
+Henry,EDWIN METHODIST CH,Local Amendment 2,,NON,No,95
+Henry,GREATER SHILOH BAPT,Local Amendment 2,,NON,No,492
+Henry,HALEBURG CITY HALL,Local Amendment 2,,NON,No,102
+Henry,HEADLAND METHODIST,Local Amendment 2,,NON,No,785
+Henry,JACKSON'S CHAPEL CH,Local Amendment 2,,NON,No,182
+Henry,JUDSON BAPT CH,Local Amendment 2,,NON,No,366
+Henry,NEWVILLE SENIOR CTR,Local Amendment 2,,NON,No,318
+Henry,OLD ZION BAPTIST CH,Local Amendment 2,,NON,No,120
+Henry,PROVISIONAL,Local Amendment 2,,NON,No,3
+Henry,SARDIS BAPT CH-NORTH,Local Amendment 2,,NON,No,92
+Henry,SARDIS BAPT CH-SOUTH,Local Amendment 2,,NON,No,135
+Henry,SHORTERVILLE BAPT CH,Local Amendment 2,,NON,No,101
+Henry,UNION FREEWILL BAPT,Local Amendment 2,,NON,No,95
+Henry,ABBEVILLE 1ST BAPT CH,Local Amendment 2,,,Over Votes,2
+Henry,ABSENTEE,Local Amendment 2,,,Over Votes,0
+Henry,BALKUM BAPTIST CH,Local Amendment 2,,,Over Votes,0
+Henry,EDWIN METHODIST CH,Local Amendment 2,,,Over Votes,0
+Henry,GREATER SHILOH BAPT,Local Amendment 2,,,Over Votes,1
+Henry,HALEBURG CITY HALL,Local Amendment 2,,,Over Votes,0
+Henry,HEADLAND METHODIST,Local Amendment 2,,,Over Votes,2
+Henry,JACKSON'S CHAPEL CH,Local Amendment 2,,,Over Votes,0
+Henry,JUDSON BAPT CH,Local Amendment 2,,,Over Votes,0
+Henry,NEWVILLE SENIOR CTR,Local Amendment 2,,,Over Votes,0
+Henry,OLD ZION BAPTIST CH,Local Amendment 2,,,Over Votes,0
+Henry,PROVISIONAL,Local Amendment 2,,,Over Votes,0
+Henry,SARDIS BAPT CH-NORTH,Local Amendment 2,,,Over Votes,0
+Henry,SARDIS BAPT CH-SOUTH,Local Amendment 2,,,Over Votes,0
+Henry,SHORTERVILLE BAPT CH,Local Amendment 2,,,Over Votes,0
+Henry,UNION FREEWILL BAPT,Local Amendment 2,,,Over Votes,1
+Henry,ABBEVILLE 1ST BAPT CH,Local Amendment 2,,,Under Votes,124
+Henry,ABSENTEE,Local Amendment 2,,,Under Votes,19
+Henry,BALKUM BAPTIST CH,Local Amendment 2,,,Under Votes,34
+Henry,EDWIN METHODIST CH,Local Amendment 2,,,Under Votes,13
+Henry,GREATER SHILOH BAPT,Local Amendment 2,,,Under Votes,140
+Henry,HALEBURG CITY HALL,Local Amendment 2,,,Under Votes,24
+Henry,HEADLAND METHODIST,Local Amendment 2,,,Under Votes,119
+Henry,JACKSON'S CHAPEL CH,Local Amendment 2,,,Under Votes,37
+Henry,JUDSON BAPT CH,Local Amendment 2,,,Under Votes,99
+Henry,NEWVILLE SENIOR CTR,Local Amendment 2,,,Under Votes,72
+Henry,OLD ZION BAPTIST CH,Local Amendment 2,,,Under Votes,27
+Henry,PROVISIONAL,Local Amendment 2,,,Under Votes,0
+Henry,SARDIS BAPT CH-NORTH,Local Amendment 2,,,Under Votes,32
+Henry,SARDIS BAPT CH-SOUTH,Local Amendment 2,,,Under Votes,41
+Henry,SHORTERVILLE BAPT CH,Local Amendment 2,,,Under Votes,11
+Henry,UNION FREEWILL BAPT,Local Amendment 2,,,Under Votes,30

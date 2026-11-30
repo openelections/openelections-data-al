@@ -1,0 +1,1305 @@
+county,precinct,office,district,party,candidate,votes
+Bibb,ABSENTEE,Registered Voters,,,Registered Voters - Total,0
+Bibb,ALTERNATIVE SCHOOL,Registered Voters,,,Registered Voters - Total,3096
+Bibb,BRENT CITY HALL,Registered Voters,,,Registered Voters - Total,1577
+Bibb,CENTREVILLE ROCK BLDG,Registered Voters,,,Registered Voters - Total,1749
+Bibb,EOLINE FIRE DEPT_,Registered Voters,,,Registered Voters - Total,1107
+Bibb,GREENPOND FIRE DEPT_,Registered Voters,,,Registered Voters - Total,2976
+Bibb,LAWLEY COMM_ CTR_,Registered Voters,,,Registered Voters - Total,715
+Bibb,NATIONAL GUARD,Registered Voters,,,Registered Voters - Total,2201
+Bibb,PROVISIONAL,Registered Voters,,,Registered Voters - Total,0
+Bibb,SIX MILE COMM_ CTR_,Registered Voters,,,Registered Voters - Total,1588
+Bibb,ABSENTEE,Ballots Cast,,,Ballots Cast - Total,143
+Bibb,ALTERNATIVE SCHOOL,Ballots Cast,,,Ballots Cast - Total,1217
+Bibb,BRENT CITY HALL,Ballots Cast,,,Ballots Cast - Total,620
+Bibb,CENTREVILLE ROCK BLDG,Ballots Cast,,,Ballots Cast - Total,686
+Bibb,EOLINE FIRE DEPT_,Ballots Cast,,,Ballots Cast - Total,511
+Bibb,GREENPOND FIRE DEPT_,Ballots Cast,,,Ballots Cast - Total,1192
+Bibb,LAWLEY COMM_ CTR_,Ballots Cast,,,Ballots Cast - Total,318
+Bibb,NATIONAL GUARD,Ballots Cast,,,Ballots Cast - Total,916
+Bibb,PROVISIONAL,Ballots Cast,,,Ballots Cast - Total,7
+Bibb,SIX MILE COMM_ CTR_,Ballots Cast,,,Ballots Cast - Total,587
+Bibb,ABSENTEE,Ballots Cast,,,Ballots Cast - Total,1
+Bibb,ALTERNATIVE SCHOOL,Ballots Cast,,,Ballots Cast - Total,0
+Bibb,BRENT CITY HALL,Ballots Cast,,,Ballots Cast - Total,0
+Bibb,CENTREVILLE ROCK BLDG,Ballots Cast,,,Ballots Cast - Total,0
+Bibb,EOLINE FIRE DEPT_,Ballots Cast,,,Ballots Cast - Total,0
+Bibb,GREENPOND FIRE DEPT_,Ballots Cast,,,Ballots Cast - Total,0
+Bibb,LAWLEY COMM_ CTR_,Ballots Cast,,,Ballots Cast - Total,0
+Bibb,NATIONAL GUARD,Ballots Cast,,,Ballots Cast - Total,0
+Bibb,PROVISIONAL,Ballots Cast,,,Ballots Cast - Total,0
+Bibb,SIX MILE COMM_ CTR_,Ballots Cast,,,Ballots Cast - Total,0
+Bibb,ABSENTEE,Straight Party,,DEM,Alabama Democratic Party,30
+Bibb,ALTERNATIVE SCHOOL,Straight Party,,DEM,Alabama Democratic Party,232
+Bibb,BRENT CITY HALL,Straight Party,,DEM,Alabama Democratic Party,406
+Bibb,CENTREVILLE ROCK BLDG,Straight Party,,DEM,Alabama Democratic Party,126
+Bibb,EOLINE FIRE DEPT_,Straight Party,,DEM,Alabama Democratic Party,55
+Bibb,GREENPOND FIRE DEPT_,Straight Party,,DEM,Alabama Democratic Party,112
+Bibb,LAWLEY COMM_ CTR_,Straight Party,,DEM,Alabama Democratic Party,37
+Bibb,NATIONAL GUARD,Straight Party,,DEM,Alabama Democratic Party,226
+Bibb,PROVISIONAL,Straight Party,,DEM,Alabama Democratic Party,6
+Bibb,SIX MILE COMM_ CTR_,Straight Party,,DEM,Alabama Democratic Party,95
+Bibb,ABSENTEE,Straight Party,,REP,Alabama Republican Party,78
+Bibb,ALTERNATIVE SCHOOL,Straight Party,,REP,Alabama Republican Party,611
+Bibb,BRENT CITY HALL,Straight Party,,REP,Alabama Republican Party,132
+Bibb,CENTREVILLE ROCK BLDG,Straight Party,,REP,Alabama Republican Party,368
+Bibb,EOLINE FIRE DEPT_,Straight Party,,REP,Alabama Republican Party,324
+Bibb,GREENPOND FIRE DEPT_,Straight Party,,REP,Alabama Republican Party,757
+Bibb,LAWLEY COMM_ CTR_,Straight Party,,REP,Alabama Republican Party,192
+Bibb,NATIONAL GUARD,Straight Party,,REP,Alabama Republican Party,451
+Bibb,PROVISIONAL,Straight Party,,REP,Alabama Republican Party,1
+Bibb,SIX MILE COMM_ CTR_,Straight Party,,REP,Alabama Republican Party,342
+Bibb,ABSENTEE,Straight Party,,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,Straight Party,,,Over Votes,0
+Bibb,BRENT CITY HALL,Straight Party,,,Over Votes,0
+Bibb,CENTREVILLE ROCK BLDG,Straight Party,,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,Straight Party,,,Over Votes,0
+Bibb,GREENPOND FIRE DEPT_,Straight Party,,,Over Votes,0
+Bibb,LAWLEY COMM_ CTR_,Straight Party,,,Over Votes,0
+Bibb,NATIONAL GUARD,Straight Party,,,Over Votes,0
+Bibb,PROVISIONAL,Straight Party,,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,Straight Party,,,Over Votes,1
+Bibb,ABSENTEE,Straight Party,,,Under Votes,34
+Bibb,ALTERNATIVE SCHOOL,Straight Party,,,Under Votes,374
+Bibb,BRENT CITY HALL,Straight Party,,,Under Votes,82
+Bibb,CENTREVILLE ROCK BLDG,Straight Party,,,Under Votes,192
+Bibb,EOLINE FIRE DEPT_,Straight Party,,,Under Votes,132
+Bibb,GREENPOND FIRE DEPT_,Straight Party,,,Under Votes,323
+Bibb,LAWLEY COMM_ CTR_,Straight Party,,,Under Votes,89
+Bibb,NATIONAL GUARD,Straight Party,,,Under Votes,239
+Bibb,PROVISIONAL,Straight Party,,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,Straight Party,,,Under Votes,149
+Bibb,ABSENTEE,Governor,,DEM,Doug Jones,46
+Bibb,ALTERNATIVE SCHOOL,Governor,,DEM,Doug Jones,331
+Bibb,BRENT CITY HALL,Governor,,DEM,Doug Jones,450
+Bibb,CENTREVILLE ROCK BLDG,Governor,,DEM,Doug Jones,181
+Bibb,EOLINE FIRE DEPT_,Governor,,DEM,Doug Jones,86
+Bibb,GREENPOND FIRE DEPT_,Governor,,DEM,Doug Jones,205
+Bibb,LAWLEY COMM_ CTR_,Governor,,DEM,Doug Jones,55
+Bibb,NATIONAL GUARD,Governor,,DEM,Doug Jones,279
+Bibb,PROVISIONAL,Governor,,DEM,Doug Jones,6
+Bibb,SIX MILE COMM_ CTR_,Governor,,DEM,Doug Jones,148
+Bibb,ABSENTEE,Governor,,REP,Tommy Tuberville,96
+Bibb,ALTERNATIVE SCHOOL,Governor,,REP,Tommy Tuberville,872
+Bibb,BRENT CITY HALL,Governor,,REP,Tommy Tuberville,168
+Bibb,CENTREVILLE ROCK BLDG,Governor,,REP,Tommy Tuberville,498
+Bibb,EOLINE FIRE DEPT_,Governor,,REP,Tommy Tuberville,422
+Bibb,GREENPOND FIRE DEPT_,Governor,,REP,Tommy Tuberville,976
+Bibb,LAWLEY COMM_ CTR_,Governor,,REP,Tommy Tuberville,260
+Bibb,NATIONAL GUARD,Governor,,REP,Tommy Tuberville,629
+Bibb,PROVISIONAL,Governor,,REP,Tommy Tuberville,1
+Bibb,SIX MILE COMM_ CTR_,Governor,,REP,Tommy Tuberville,437
+Bibb,ABSENTEE,Governor,,NON,Write-ins,0
+Bibb,ALTERNATIVE SCHOOL,Governor,,NON,Write-ins,11
+Bibb,BRENT CITY HALL,Governor,,NON,Write-ins,0
+Bibb,CENTREVILLE ROCK BLDG,Governor,,NON,Write-ins,3
+Bibb,EOLINE FIRE DEPT_,Governor,,NON,Write-ins,3
+Bibb,GREENPOND FIRE DEPT_,Governor,,NON,Write-ins,7
+Bibb,LAWLEY COMM_ CTR_,Governor,,NON,Write-ins,2
+Bibb,NATIONAL GUARD,Governor,,NON,Write-ins,6
+Bibb,PROVISIONAL,Governor,,NON,Write-ins,0
+Bibb,SIX MILE COMM_ CTR_,Governor,,NON,Write-ins,1
+Bibb,ABSENTEE,Governor,,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,Governor,,,Over Votes,0
+Bibb,BRENT CITY HALL,Governor,,,Over Votes,0
+Bibb,CENTREVILLE ROCK BLDG,Governor,,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,Governor,,,Over Votes,0
+Bibb,GREENPOND FIRE DEPT_,Governor,,,Over Votes,0
+Bibb,LAWLEY COMM_ CTR_,Governor,,,Over Votes,0
+Bibb,NATIONAL GUARD,Governor,,,Over Votes,0
+Bibb,PROVISIONAL,Governor,,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,Governor,,,Over Votes,0
+Bibb,ABSENTEE,Governor,,,Under Votes,1
+Bibb,ALTERNATIVE SCHOOL,Governor,,,Under Votes,3
+Bibb,BRENT CITY HALL,Governor,,,Under Votes,2
+Bibb,CENTREVILLE ROCK BLDG,Governor,,,Under Votes,4
+Bibb,EOLINE FIRE DEPT_,Governor,,,Under Votes,0
+Bibb,GREENPOND FIRE DEPT_,Governor,,,Under Votes,4
+Bibb,LAWLEY COMM_ CTR_,Governor,,,Under Votes,1
+Bibb,NATIONAL GUARD,Governor,,,Under Votes,2
+Bibb,PROVISIONAL,Governor,,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,Governor,,,Under Votes,1
+Bibb,ABSENTEE,Lieutenant Governor,,DEM,Phillip Ensler,44
+Bibb,ALTERNATIVE SCHOOL,Lieutenant Governor,,DEM,Phillip Ensler,303
+Bibb,BRENT CITY HALL,Lieutenant Governor,,DEM,Phillip Ensler,441
+Bibb,CENTREVILLE ROCK BLDG,Lieutenant Governor,,DEM,Phillip Ensler,168
+Bibb,EOLINE FIRE DEPT_,Lieutenant Governor,,DEM,Phillip Ensler,79
+Bibb,GREENPOND FIRE DEPT_,Lieutenant Governor,,DEM,Phillip Ensler,192
+Bibb,LAWLEY COMM_ CTR_,Lieutenant Governor,,DEM,Phillip Ensler,55
+Bibb,NATIONAL GUARD,Lieutenant Governor,,DEM,Phillip Ensler,255
+Bibb,PROVISIONAL,Lieutenant Governor,,DEM,Phillip Ensler,6
+Bibb,SIX MILE COMM_ CTR_,Lieutenant Governor,,DEM,Phillip Ensler,139
+Bibb,ABSENTEE,Lieutenant Governor,,REP,John Wahl,97
+Bibb,ALTERNATIVE SCHOOL,Lieutenant Governor,,REP,John Wahl,905
+Bibb,BRENT CITY HALL,Lieutenant Governor,,REP,John Wahl,170
+Bibb,CENTREVILLE ROCK BLDG,Lieutenant Governor,,REP,John Wahl,508
+Bibb,EOLINE FIRE DEPT_,Lieutenant Governor,,REP,John Wahl,429
+Bibb,GREENPOND FIRE DEPT_,Lieutenant Governor,,REP,John Wahl,997
+Bibb,LAWLEY COMM_ CTR_,Lieutenant Governor,,REP,John Wahl,262
+Bibb,NATIONAL GUARD,Lieutenant Governor,,REP,John Wahl,655
+Bibb,PROVISIONAL,Lieutenant Governor,,REP,John Wahl,1
+Bibb,SIX MILE COMM_ CTR_,Lieutenant Governor,,REP,John Wahl,444
+Bibb,ABSENTEE,Lieutenant Governor,,NON,Write-ins,1
+Bibb,ALTERNATIVE SCHOOL,Lieutenant Governor,,NON,Write-ins,1
+Bibb,BRENT CITY HALL,Lieutenant Governor,,NON,Write-ins,1
+Bibb,CENTREVILLE ROCK BLDG,Lieutenant Governor,,NON,Write-ins,3
+Bibb,EOLINE FIRE DEPT_,Lieutenant Governor,,NON,Write-ins,1
+Bibb,GREENPOND FIRE DEPT_,Lieutenant Governor,,NON,Write-ins,1
+Bibb,LAWLEY COMM_ CTR_,Lieutenant Governor,,NON,Write-ins,0
+Bibb,NATIONAL GUARD,Lieutenant Governor,,NON,Write-ins,2
+Bibb,PROVISIONAL,Lieutenant Governor,,NON,Write-ins,0
+Bibb,SIX MILE COMM_ CTR_,Lieutenant Governor,,NON,Write-ins,0
+Bibb,ABSENTEE,Lieutenant Governor,,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,Lieutenant Governor,,,Over Votes,0
+Bibb,BRENT CITY HALL,Lieutenant Governor,,,Over Votes,0
+Bibb,CENTREVILLE ROCK BLDG,Lieutenant Governor,,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,Lieutenant Governor,,,Over Votes,0
+Bibb,GREENPOND FIRE DEPT_,Lieutenant Governor,,,Over Votes,0
+Bibb,LAWLEY COMM_ CTR_,Lieutenant Governor,,,Over Votes,0
+Bibb,NATIONAL GUARD,Lieutenant Governor,,,Over Votes,0
+Bibb,PROVISIONAL,Lieutenant Governor,,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,Lieutenant Governor,,,Over Votes,0
+Bibb,ABSENTEE,Lieutenant Governor,,,Under Votes,1
+Bibb,ALTERNATIVE SCHOOL,Lieutenant Governor,,,Under Votes,8
+Bibb,BRENT CITY HALL,Lieutenant Governor,,,Under Votes,8
+Bibb,CENTREVILLE ROCK BLDG,Lieutenant Governor,,,Under Votes,7
+Bibb,EOLINE FIRE DEPT_,Lieutenant Governor,,,Under Votes,2
+Bibb,GREENPOND FIRE DEPT_,Lieutenant Governor,,,Under Votes,2
+Bibb,LAWLEY COMM_ CTR_,Lieutenant Governor,,,Under Votes,1
+Bibb,NATIONAL GUARD,Lieutenant Governor,,,Under Votes,4
+Bibb,PROVISIONAL,Lieutenant Governor,,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,Lieutenant Governor,,,Under Votes,4
+Bibb,ABSENTEE,U.S. Senate,,DEM,Everett Wess,44
+Bibb,ALTERNATIVE SCHOOL,U.S. Senate,,DEM,Everett Wess,297
+Bibb,BRENT CITY HALL,U.S. Senate,,DEM,Everett Wess,441
+Bibb,CENTREVILLE ROCK BLDG,U.S. Senate,,DEM,Everett Wess,165
+Bibb,EOLINE FIRE DEPT_,U.S. Senate,,DEM,Everett Wess,77
+Bibb,GREENPOND FIRE DEPT_,U.S. Senate,,DEM,Everett Wess,186
+Bibb,LAWLEY COMM_ CTR_,U.S. Senate,,DEM,Everett Wess,54
+Bibb,NATIONAL GUARD,U.S. Senate,,DEM,Everett Wess,254
+Bibb,PROVISIONAL,U.S. Senate,,DEM,Everett Wess,6
+Bibb,SIX MILE COMM_ CTR_,U.S. Senate,,DEM,Everett Wess,138
+Bibb,ABSENTEE,U.S. Senate,,REP,Barry Moore,98
+Bibb,ALTERNATIVE SCHOOL,U.S. Senate,,REP,Barry Moore,913
+Bibb,BRENT CITY HALL,U.S. Senate,,REP,Barry Moore,171
+Bibb,CENTREVILLE ROCK BLDG,U.S. Senate,,REP,Barry Moore,508
+Bibb,EOLINE FIRE DEPT_,U.S. Senate,,REP,Barry Moore,429
+Bibb,GREENPOND FIRE DEPT_,U.S. Senate,,REP,Barry Moore,1002
+Bibb,LAWLEY COMM_ CTR_,U.S. Senate,,REP,Barry Moore,263
+Bibb,NATIONAL GUARD,U.S. Senate,,REP,Barry Moore,657
+Bibb,PROVISIONAL,U.S. Senate,,REP,Barry Moore,1
+Bibb,SIX MILE COMM_ CTR_,U.S. Senate,,REP,Barry Moore,448
+Bibb,ABSENTEE,U.S. Senate,,NON,Write-ins,0
+Bibb,ALTERNATIVE SCHOOL,U.S. Senate,,NON,Write-ins,1
+Bibb,BRENT CITY HALL,U.S. Senate,,NON,Write-ins,0
+Bibb,CENTREVILLE ROCK BLDG,U.S. Senate,,NON,Write-ins,3
+Bibb,EOLINE FIRE DEPT_,U.S. Senate,,NON,Write-ins,0
+Bibb,GREENPOND FIRE DEPT_,U.S. Senate,,NON,Write-ins,0
+Bibb,LAWLEY COMM_ CTR_,U.S. Senate,,NON,Write-ins,0
+Bibb,NATIONAL GUARD,U.S. Senate,,NON,Write-ins,1
+Bibb,PROVISIONAL,U.S. Senate,,NON,Write-ins,0
+Bibb,SIX MILE COMM_ CTR_,U.S. Senate,,NON,Write-ins,0
+Bibb,ABSENTEE,U.S. Senate,,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,U.S. Senate,,,Over Votes,0
+Bibb,BRENT CITY HALL,U.S. Senate,,,Over Votes,0
+Bibb,CENTREVILLE ROCK BLDG,U.S. Senate,,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,U.S. Senate,,,Over Votes,1
+Bibb,GREENPOND FIRE DEPT_,U.S. Senate,,,Over Votes,1
+Bibb,LAWLEY COMM_ CTR_,U.S. Senate,,,Over Votes,0
+Bibb,NATIONAL GUARD,U.S. Senate,,,Over Votes,0
+Bibb,PROVISIONAL,U.S. Senate,,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,U.S. Senate,,,Over Votes,0
+Bibb,ABSENTEE,U.S. Senate,,,Under Votes,1
+Bibb,ALTERNATIVE SCHOOL,U.S. Senate,,,Under Votes,6
+Bibb,BRENT CITY HALL,U.S. Senate,,,Under Votes,8
+Bibb,CENTREVILLE ROCK BLDG,U.S. Senate,,,Under Votes,10
+Bibb,EOLINE FIRE DEPT_,U.S. Senate,,,Under Votes,4
+Bibb,GREENPOND FIRE DEPT_,U.S. Senate,,,Under Votes,3
+Bibb,LAWLEY COMM_ CTR_,U.S. Senate,,,Under Votes,1
+Bibb,NATIONAL GUARD,U.S. Senate,,,Under Votes,4
+Bibb,PROVISIONAL,U.S. Senate,,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,U.S. Senate,,,Under Votes,1
+Bibb,ABSENTEE,U.S. House,6,DEM,Maurice Mercer,42
+Bibb,ALTERNATIVE SCHOOL,U.S. House,6,DEM,Maurice Mercer,296
+Bibb,BRENT CITY HALL,U.S. House,6,DEM,Maurice Mercer,442
+Bibb,CENTREVILLE ROCK BLDG,U.S. House,6,DEM,Maurice Mercer,163
+Bibb,EOLINE FIRE DEPT_,U.S. House,6,DEM,Maurice Mercer,74
+Bibb,GREENPOND FIRE DEPT_,U.S. House,6,DEM,Maurice Mercer,181
+Bibb,LAWLEY COMM_ CTR_,U.S. House,6,DEM,Maurice Mercer,54
+Bibb,NATIONAL GUARD,U.S. House,6,DEM,Maurice Mercer,245
+Bibb,PROVISIONAL,U.S. House,6,DEM,Maurice Mercer,6
+Bibb,SIX MILE COMM_ CTR_,U.S. House,6,DEM,Maurice Mercer,138
+Bibb,ABSENTEE,U.S. House,6,REP,Gary Palmer,100
+Bibb,ALTERNATIVE SCHOOL,U.S. House,6,REP,Gary Palmer,911
+Bibb,BRENT CITY HALL,U.S. House,6,REP,Gary Palmer,169
+Bibb,CENTREVILLE ROCK BLDG,U.S. House,6,REP,Gary Palmer,516
+Bibb,EOLINE FIRE DEPT_,U.S. House,6,REP,Gary Palmer,435
+Bibb,GREENPOND FIRE DEPT_,U.S. House,6,REP,Gary Palmer,1007
+Bibb,LAWLEY COMM_ CTR_,U.S. House,6,REP,Gary Palmer,263
+Bibb,NATIONAL GUARD,U.S. House,6,REP,Gary Palmer,666
+Bibb,PROVISIONAL,U.S. House,6,REP,Gary Palmer,1
+Bibb,SIX MILE COMM_ CTR_,U.S. House,6,REP,Gary Palmer,443
+Bibb,ABSENTEE,U.S. House,6,NON,Write-ins,0
+Bibb,ALTERNATIVE SCHOOL,U.S. House,6,NON,Write-ins,1
+Bibb,BRENT CITY HALL,U.S. House,6,NON,Write-ins,1
+Bibb,CENTREVILLE ROCK BLDG,U.S. House,6,NON,Write-ins,0
+Bibb,EOLINE FIRE DEPT_,U.S. House,6,NON,Write-ins,0
+Bibb,GREENPOND FIRE DEPT_,U.S. House,6,NON,Write-ins,0
+Bibb,LAWLEY COMM_ CTR_,U.S. House,6,NON,Write-ins,0
+Bibb,NATIONAL GUARD,U.S. House,6,NON,Write-ins,3
+Bibb,PROVISIONAL,U.S. House,6,NON,Write-ins,0
+Bibb,SIX MILE COMM_ CTR_,U.S. House,6,NON,Write-ins,1
+Bibb,ABSENTEE,U.S. House,6,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,U.S. House,6,,Over Votes,0
+Bibb,BRENT CITY HALL,U.S. House,6,,Over Votes,0
+Bibb,CENTREVILLE ROCK BLDG,U.S. House,6,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,U.S. House,6,,Over Votes,0
+Bibb,GREENPOND FIRE DEPT_,U.S. House,6,,Over Votes,0
+Bibb,LAWLEY COMM_ CTR_,U.S. House,6,,Over Votes,0
+Bibb,NATIONAL GUARD,U.S. House,6,,Over Votes,0
+Bibb,PROVISIONAL,U.S. House,6,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,U.S. House,6,,Over Votes,0
+Bibb,ABSENTEE,U.S. House,6,,Under Votes,1
+Bibb,ALTERNATIVE SCHOOL,U.S. House,6,,Under Votes,9
+Bibb,BRENT CITY HALL,U.S. House,6,,Under Votes,8
+Bibb,CENTREVILLE ROCK BLDG,U.S. House,6,,Under Votes,7
+Bibb,EOLINE FIRE DEPT_,U.S. House,6,,Under Votes,2
+Bibb,GREENPOND FIRE DEPT_,U.S. House,6,,Under Votes,4
+Bibb,LAWLEY COMM_ CTR_,U.S. House,6,,Under Votes,1
+Bibb,NATIONAL GUARD,U.S. House,6,,Under Votes,2
+Bibb,PROVISIONAL,U.S. House,6,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,U.S. House,6,,Under Votes,5
+Bibb,ABSENTEE,Attorney General,,DEM,Jeff McLaughlin,41
+Bibb,ALTERNATIVE SCHOOL,Attorney General,,DEM,Jeff McLaughlin,300
+Bibb,BRENT CITY HALL,Attorney General,,DEM,Jeff McLaughlin,442
+Bibb,CENTREVILLE ROCK BLDG,Attorney General,,DEM,Jeff McLaughlin,163
+Bibb,EOLINE FIRE DEPT_,Attorney General,,DEM,Jeff McLaughlin,76
+Bibb,GREENPOND FIRE DEPT_,Attorney General,,DEM,Jeff McLaughlin,178
+Bibb,LAWLEY COMM_ CTR_,Attorney General,,DEM,Jeff McLaughlin,50
+Bibb,NATIONAL GUARD,Attorney General,,DEM,Jeff McLaughlin,261
+Bibb,PROVISIONAL,Attorney General,,DEM,Jeff McLaughlin,6
+Bibb,SIX MILE COMM_ CTR_,Attorney General,,DEM,Jeff McLaughlin,141
+Bibb,ABSENTEE,Attorney General,,REP,Katherine Robertson,101
+Bibb,ALTERNATIVE SCHOOL,Attorney General,,REP,Katherine Robertson,905
+Bibb,BRENT CITY HALL,Attorney General,,REP,Katherine Robertson,170
+Bibb,CENTREVILLE ROCK BLDG,Attorney General,,REP,Katherine Robertson,516
+Bibb,EOLINE FIRE DEPT_,Attorney General,,REP,Katherine Robertson,433
+Bibb,GREENPOND FIRE DEPT_,Attorney General,,REP,Katherine Robertson,1011
+Bibb,LAWLEY COMM_ CTR_,Attorney General,,REP,Katherine Robertson,266
+Bibb,NATIONAL GUARD,Attorney General,,REP,Katherine Robertson,648
+Bibb,PROVISIONAL,Attorney General,,REP,Katherine Robertson,1
+Bibb,SIX MILE COMM_ CTR_,Attorney General,,REP,Katherine Robertson,441
+Bibb,ABSENTEE,Attorney General,,NON,Write-ins,0
+Bibb,ALTERNATIVE SCHOOL,Attorney General,,NON,Write-ins,2
+Bibb,BRENT CITY HALL,Attorney General,,NON,Write-ins,0
+Bibb,CENTREVILLE ROCK BLDG,Attorney General,,NON,Write-ins,0
+Bibb,EOLINE FIRE DEPT_,Attorney General,,NON,Write-ins,0
+Bibb,GREENPOND FIRE DEPT_,Attorney General,,NON,Write-ins,0
+Bibb,LAWLEY COMM_ CTR_,Attorney General,,NON,Write-ins,0
+Bibb,NATIONAL GUARD,Attorney General,,NON,Write-ins,0
+Bibb,PROVISIONAL,Attorney General,,NON,Write-ins,0
+Bibb,SIX MILE COMM_ CTR_,Attorney General,,NON,Write-ins,0
+Bibb,ABSENTEE,Attorney General,,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,Attorney General,,,Over Votes,0
+Bibb,BRENT CITY HALL,Attorney General,,,Over Votes,0
+Bibb,CENTREVILLE ROCK BLDG,Attorney General,,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,Attorney General,,,Over Votes,0
+Bibb,GREENPOND FIRE DEPT_,Attorney General,,,Over Votes,0
+Bibb,LAWLEY COMM_ CTR_,Attorney General,,,Over Votes,0
+Bibb,NATIONAL GUARD,Attorney General,,,Over Votes,0
+Bibb,PROVISIONAL,Attorney General,,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,Attorney General,,,Over Votes,0
+Bibb,ABSENTEE,Attorney General,,,Under Votes,1
+Bibb,ALTERNATIVE SCHOOL,Attorney General,,,Under Votes,10
+Bibb,BRENT CITY HALL,Attorney General,,,Under Votes,8
+Bibb,CENTREVILLE ROCK BLDG,Attorney General,,,Under Votes,7
+Bibb,EOLINE FIRE DEPT_,Attorney General,,,Under Votes,2
+Bibb,GREENPOND FIRE DEPT_,Attorney General,,,Under Votes,3
+Bibb,LAWLEY COMM_ CTR_,Attorney General,,,Under Votes,2
+Bibb,NATIONAL GUARD,Attorney General,,,Under Votes,7
+Bibb,PROVISIONAL,Attorney General,,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,Attorney General,,,Under Votes,5
+Bibb,ABSENTEE,"Associate Justice Of The Supreme Court, Place 7",,REP,Brad Mendheim,107
+Bibb,ALTERNATIVE SCHOOL,"Associate Justice Of The Supreme Court, Place 7",,REP,Brad Mendheim,943
+Bibb,BRENT CITY HALL,"Associate Justice Of The Supreme Court, Place 7",,REP,Brad Mendheim,214
+Bibb,CENTREVILLE ROCK BLDG,"Associate Justice Of The Supreme Court, Place 7",,REP,Brad Mendheim,533
+Bibb,EOLINE FIRE DEPT_,"Associate Justice Of The Supreme Court, Place 7",,REP,Brad Mendheim,439
+Bibb,GREENPOND FIRE DEPT_,"Associate Justice Of The Supreme Court, Place 7",,REP,Brad Mendheim,1047
+Bibb,LAWLEY COMM_ CTR_,"Associate Justice Of The Supreme Court, Place 7",,REP,Brad Mendheim,276
+Bibb,NATIONAL GUARD,"Associate Justice Of The Supreme Court, Place 7",,REP,Brad Mendheim,673
+Bibb,PROVISIONAL,"Associate Justice Of The Supreme Court, Place 7",,REP,Brad Mendheim,1
+Bibb,SIX MILE COMM_ CTR_,"Associate Justice Of The Supreme Court, Place 7",,REP,Brad Mendheim,460
+Bibb,ABSENTEE,"Associate Justice Of The Supreme Court, Place 7",,NON,Write-ins,1
+Bibb,ALTERNATIVE SCHOOL,"Associate Justice Of The Supreme Court, Place 7",,NON,Write-ins,16
+Bibb,BRENT CITY HALL,"Associate Justice Of The Supreme Court, Place 7",,NON,Write-ins,10
+Bibb,CENTREVILLE ROCK BLDG,"Associate Justice Of The Supreme Court, Place 7",,NON,Write-ins,4
+Bibb,EOLINE FIRE DEPT_,"Associate Justice Of The Supreme Court, Place 7",,NON,Write-ins,6
+Bibb,GREENPOND FIRE DEPT_,"Associate Justice Of The Supreme Court, Place 7",,NON,Write-ins,12
+Bibb,LAWLEY COMM_ CTR_,"Associate Justice Of The Supreme Court, Place 7",,NON,Write-ins,2
+Bibb,NATIONAL GUARD,"Associate Justice Of The Supreme Court, Place 7",,NON,Write-ins,6
+Bibb,PROVISIONAL,"Associate Justice Of The Supreme Court, Place 7",,NON,Write-ins,0
+Bibb,SIX MILE COMM_ CTR_,"Associate Justice Of The Supreme Court, Place 7",,NON,Write-ins,11
+Bibb,ABSENTEE,"Associate Justice Of The Supreme Court, Place 7",,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,"Associate Justice Of The Supreme Court, Place 7",,,Over Votes,0
+Bibb,BRENT CITY HALL,"Associate Justice Of The Supreme Court, Place 7",,,Over Votes,0
+Bibb,CENTREVILLE ROCK BLDG,"Associate Justice Of The Supreme Court, Place 7",,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,"Associate Justice Of The Supreme Court, Place 7",,,Over Votes,0
+Bibb,GREENPOND FIRE DEPT_,"Associate Justice Of The Supreme Court, Place 7",,,Over Votes,0
+Bibb,LAWLEY COMM_ CTR_,"Associate Justice Of The Supreme Court, Place 7",,,Over Votes,0
+Bibb,NATIONAL GUARD,"Associate Justice Of The Supreme Court, Place 7",,,Over Votes,0
+Bibb,PROVISIONAL,"Associate Justice Of The Supreme Court, Place 7",,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,"Associate Justice Of The Supreme Court, Place 7",,,Over Votes,0
+Bibb,ABSENTEE,"Associate Justice Of The Supreme Court, Place 7",,,Under Votes,35
+Bibb,ALTERNATIVE SCHOOL,"Associate Justice Of The Supreme Court, Place 7",,,Under Votes,258
+Bibb,BRENT CITY HALL,"Associate Justice Of The Supreme Court, Place 7",,,Under Votes,396
+Bibb,CENTREVILLE ROCK BLDG,"Associate Justice Of The Supreme Court, Place 7",,,Under Votes,149
+Bibb,EOLINE FIRE DEPT_,"Associate Justice Of The Supreme Court, Place 7",,,Under Votes,66
+Bibb,GREENPOND FIRE DEPT_,"Associate Justice Of The Supreme Court, Place 7",,,Under Votes,133
+Bibb,LAWLEY COMM_ CTR_,"Associate Justice Of The Supreme Court, Place 7",,,Under Votes,40
+Bibb,NATIONAL GUARD,"Associate Justice Of The Supreme Court, Place 7",,,Under Votes,237
+Bibb,PROVISIONAL,"Associate Justice Of The Supreme Court, Place 7",,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,"Associate Justice Of The Supreme Court, Place 7",,,Under Votes,116
+Bibb,ABSENTEE,"Associate Justice Of The Supreme Court, Place 8",,DEM,Ashleigh Meyer Dunham,42
+Bibb,ALTERNATIVE SCHOOL,"Associate Justice Of The Supreme Court, Place 8",,DEM,Ashleigh Meyer Dunham,302
+Bibb,BRENT CITY HALL,"Associate Justice Of The Supreme Court, Place 8",,DEM,Ashleigh Meyer Dunham,440
+Bibb,CENTREVILLE ROCK BLDG,"Associate Justice Of The Supreme Court, Place 8",,DEM,Ashleigh Meyer Dunham,166
+Bibb,EOLINE FIRE DEPT_,"Associate Justice Of The Supreme Court, Place 8",,DEM,Ashleigh Meyer Dunham,76
+Bibb,GREENPOND FIRE DEPT_,"Associate Justice Of The Supreme Court, Place 8",,DEM,Ashleigh Meyer Dunham,189
+Bibb,LAWLEY COMM_ CTR_,"Associate Justice Of The Supreme Court, Place 8",,DEM,Ashleigh Meyer Dunham,55
+Bibb,NATIONAL GUARD,"Associate Justice Of The Supreme Court, Place 8",,DEM,Ashleigh Meyer Dunham,255
+Bibb,PROVISIONAL,"Associate Justice Of The Supreme Court, Place 8",,DEM,Ashleigh Meyer Dunham,6
+Bibb,SIX MILE COMM_ CTR_,"Associate Justice Of The Supreme Court, Place 8",,DEM,Ashleigh Meyer Dunham,135
+Bibb,ABSENTEE,"Associate Justice Of The Supreme Court, Place 8",,REP,Greg Shaw,100
+Bibb,ALTERNATIVE SCHOOL,"Associate Justice Of The Supreme Court, Place 8",,REP,Greg Shaw,902
+Bibb,BRENT CITY HALL,"Associate Justice Of The Supreme Court, Place 8",,REP,Greg Shaw,171
+Bibb,CENTREVILLE ROCK BLDG,"Associate Justice Of The Supreme Court, Place 8",,REP,Greg Shaw,510
+Bibb,EOLINE FIRE DEPT_,"Associate Justice Of The Supreme Court, Place 8",,REP,Greg Shaw,431
+Bibb,GREENPOND FIRE DEPT_,"Associate Justice Of The Supreme Court, Place 8",,REP,Greg Shaw,994
+Bibb,LAWLEY COMM_ CTR_,"Associate Justice Of The Supreme Court, Place 8",,REP,Greg Shaw,261
+Bibb,NATIONAL GUARD,"Associate Justice Of The Supreme Court, Place 8",,REP,Greg Shaw,652
+Bibb,PROVISIONAL,"Associate Justice Of The Supreme Court, Place 8",,REP,Greg Shaw,1
+Bibb,SIX MILE COMM_ CTR_,"Associate Justice Of The Supreme Court, Place 8",,REP,Greg Shaw,448
+Bibb,ABSENTEE,"Associate Justice Of The Supreme Court, Place 8",,NON,Write-ins,0
+Bibb,ALTERNATIVE SCHOOL,"Associate Justice Of The Supreme Court, Place 8",,NON,Write-ins,2
+Bibb,BRENT CITY HALL,"Associate Justice Of The Supreme Court, Place 8",,NON,Write-ins,0
+Bibb,CENTREVILLE ROCK BLDG,"Associate Justice Of The Supreme Court, Place 8",,NON,Write-ins,0
+Bibb,EOLINE FIRE DEPT_,"Associate Justice Of The Supreme Court, Place 8",,NON,Write-ins,0
+Bibb,GREENPOND FIRE DEPT_,"Associate Justice Of The Supreme Court, Place 8",,NON,Write-ins,1
+Bibb,LAWLEY COMM_ CTR_,"Associate Justice Of The Supreme Court, Place 8",,NON,Write-ins,0
+Bibb,NATIONAL GUARD,"Associate Justice Of The Supreme Court, Place 8",,NON,Write-ins,0
+Bibb,PROVISIONAL,"Associate Justice Of The Supreme Court, Place 8",,NON,Write-ins,0
+Bibb,SIX MILE COMM_ CTR_,"Associate Justice Of The Supreme Court, Place 8",,NON,Write-ins,0
+Bibb,ABSENTEE,"Associate Justice Of The Supreme Court, Place 8",,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,"Associate Justice Of The Supreme Court, Place 8",,,Over Votes,1
+Bibb,BRENT CITY HALL,"Associate Justice Of The Supreme Court, Place 8",,,Over Votes,0
+Bibb,CENTREVILLE ROCK BLDG,"Associate Justice Of The Supreme Court, Place 8",,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,"Associate Justice Of The Supreme Court, Place 8",,,Over Votes,0
+Bibb,GREENPOND FIRE DEPT_,"Associate Justice Of The Supreme Court, Place 8",,,Over Votes,0
+Bibb,LAWLEY COMM_ CTR_,"Associate Justice Of The Supreme Court, Place 8",,,Over Votes,1
+Bibb,NATIONAL GUARD,"Associate Justice Of The Supreme Court, Place 8",,,Over Votes,0
+Bibb,PROVISIONAL,"Associate Justice Of The Supreme Court, Place 8",,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,"Associate Justice Of The Supreme Court, Place 8",,,Over Votes,0
+Bibb,ABSENTEE,"Associate Justice Of The Supreme Court, Place 8",,,Under Votes,1
+Bibb,ALTERNATIVE SCHOOL,"Associate Justice Of The Supreme Court, Place 8",,,Under Votes,10
+Bibb,BRENT CITY HALL,"Associate Justice Of The Supreme Court, Place 8",,,Under Votes,9
+Bibb,CENTREVILLE ROCK BLDG,"Associate Justice Of The Supreme Court, Place 8",,,Under Votes,10
+Bibb,EOLINE FIRE DEPT_,"Associate Justice Of The Supreme Court, Place 8",,,Under Votes,4
+Bibb,GREENPOND FIRE DEPT_,"Associate Justice Of The Supreme Court, Place 8",,,Under Votes,8
+Bibb,LAWLEY COMM_ CTR_,"Associate Justice Of The Supreme Court, Place 8",,,Under Votes,1
+Bibb,NATIONAL GUARD,"Associate Justice Of The Supreme Court, Place 8",,,Under Votes,9
+Bibb,PROVISIONAL,"Associate Justice Of The Supreme Court, Place 8",,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,"Associate Justice Of The Supreme Court, Place 8",,,Under Votes,4
+Bibb,ABSENTEE,Secretary of State,,DEM,Wayne Rogers,42
+Bibb,ALTERNATIVE SCHOOL,Secretary of State,,DEM,Wayne Rogers,310
+Bibb,BRENT CITY HALL,Secretary of State,,DEM,Wayne Rogers,438
+Bibb,CENTREVILLE ROCK BLDG,Secretary of State,,DEM,Wayne Rogers,166
+Bibb,EOLINE FIRE DEPT_,Secretary of State,,DEM,Wayne Rogers,78
+Bibb,GREENPOND FIRE DEPT_,Secretary of State,,DEM,Wayne Rogers,184
+Bibb,LAWLEY COMM_ CTR_,Secretary of State,,DEM,Wayne Rogers,58
+Bibb,NATIONAL GUARD,Secretary of State,,DEM,Wayne Rogers,262
+Bibb,PROVISIONAL,Secretary of State,,DEM,Wayne Rogers,6
+Bibb,SIX MILE COMM_ CTR_,Secretary of State,,DEM,Wayne Rogers,138
+Bibb,ABSENTEE,Secretary of State,,REP,Caroleene Dobson,98
+Bibb,ALTERNATIVE SCHOOL,Secretary of State,,REP,Caroleene Dobson,892
+Bibb,BRENT CITY HALL,Secretary of State,,REP,Caroleene Dobson,173
+Bibb,CENTREVILLE ROCK BLDG,Secretary of State,,REP,Caroleene Dobson,510
+Bibb,EOLINE FIRE DEPT_,Secretary of State,,REP,Caroleene Dobson,429
+Bibb,GREENPOND FIRE DEPT_,Secretary of State,,REP,Caroleene Dobson,1000
+Bibb,LAWLEY COMM_ CTR_,Secretary of State,,REP,Caroleene Dobson,256
+Bibb,NATIONAL GUARD,Secretary of State,,REP,Caroleene Dobson,644
+Bibb,PROVISIONAL,Secretary of State,,REP,Caroleene Dobson,1
+Bibb,SIX MILE COMM_ CTR_,Secretary of State,,REP,Caroleene Dobson,444
+Bibb,ABSENTEE,Secretary of State,,NON,Write-ins,0
+Bibb,ALTERNATIVE SCHOOL,Secretary of State,,NON,Write-ins,1
+Bibb,BRENT CITY HALL,Secretary of State,,NON,Write-ins,0
+Bibb,CENTREVILLE ROCK BLDG,Secretary of State,,NON,Write-ins,0
+Bibb,EOLINE FIRE DEPT_,Secretary of State,,NON,Write-ins,0
+Bibb,GREENPOND FIRE DEPT_,Secretary of State,,NON,Write-ins,0
+Bibb,LAWLEY COMM_ CTR_,Secretary of State,,NON,Write-ins,0
+Bibb,NATIONAL GUARD,Secretary of State,,NON,Write-ins,1
+Bibb,PROVISIONAL,Secretary of State,,NON,Write-ins,0
+Bibb,SIX MILE COMM_ CTR_,Secretary of State,,NON,Write-ins,0
+Bibb,ABSENTEE,Secretary of State,,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,Secretary of State,,,Over Votes,0
+Bibb,BRENT CITY HALL,Secretary of State,,,Over Votes,0
+Bibb,CENTREVILLE ROCK BLDG,Secretary of State,,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,Secretary of State,,,Over Votes,0
+Bibb,GREENPOND FIRE DEPT_,Secretary of State,,,Over Votes,0
+Bibb,LAWLEY COMM_ CTR_,Secretary of State,,,Over Votes,0
+Bibb,NATIONAL GUARD,Secretary of State,,,Over Votes,0
+Bibb,PROVISIONAL,Secretary of State,,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,Secretary of State,,,Over Votes,0
+Bibb,ABSENTEE,Secretary of State,,,Under Votes,3
+Bibb,ALTERNATIVE SCHOOL,Secretary of State,,,Under Votes,14
+Bibb,BRENT CITY HALL,Secretary of State,,,Under Votes,9
+Bibb,CENTREVILLE ROCK BLDG,Secretary of State,,,Under Votes,10
+Bibb,EOLINE FIRE DEPT_,Secretary of State,,,Under Votes,4
+Bibb,GREENPOND FIRE DEPT_,Secretary of State,,,Under Votes,8
+Bibb,LAWLEY COMM_ CTR_,Secretary of State,,,Under Votes,4
+Bibb,NATIONAL GUARD,Secretary of State,,,Under Votes,9
+Bibb,PROVISIONAL,Secretary of State,,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,Secretary of State,,,Under Votes,5
+Bibb,ABSENTEE,State Treasurer,,DEM,Rosilyn Houston,40
+Bibb,ALTERNATIVE SCHOOL,State Treasurer,,DEM,Rosilyn Houston,303
+Bibb,BRENT CITY HALL,State Treasurer,,DEM,Rosilyn Houston,440
+Bibb,CENTREVILLE ROCK BLDG,State Treasurer,,DEM,Rosilyn Houston,162
+Bibb,EOLINE FIRE DEPT_,State Treasurer,,DEM,Rosilyn Houston,77
+Bibb,GREENPOND FIRE DEPT_,State Treasurer,,DEM,Rosilyn Houston,180
+Bibb,LAWLEY COMM_ CTR_,State Treasurer,,DEM,Rosilyn Houston,55
+Bibb,NATIONAL GUARD,State Treasurer,,DEM,Rosilyn Houston,249
+Bibb,PROVISIONAL,State Treasurer,,DEM,Rosilyn Houston,6
+Bibb,SIX MILE COMM_ CTR_,State Treasurer,,DEM,Rosilyn Houston,137
+Bibb,ABSENTEE,State Treasurer,,REP,Young Boozer,102
+Bibb,ALTERNATIVE SCHOOL,State Treasurer,,REP,Young Boozer,903
+Bibb,BRENT CITY HALL,State Treasurer,,REP,Young Boozer,173
+Bibb,CENTREVILLE ROCK BLDG,State Treasurer,,REP,Young Boozer,516
+Bibb,EOLINE FIRE DEPT_,State Treasurer,,REP,Young Boozer,429
+Bibb,GREENPOND FIRE DEPT_,State Treasurer,,REP,Young Boozer,1006
+Bibb,LAWLEY COMM_ CTR_,State Treasurer,,REP,Young Boozer,262
+Bibb,NATIONAL GUARD,State Treasurer,,REP,Young Boozer,658
+Bibb,PROVISIONAL,State Treasurer,,REP,Young Boozer,1
+Bibb,SIX MILE COMM_ CTR_,State Treasurer,,REP,Young Boozer,440
+Bibb,ABSENTEE,State Treasurer,,NON,Write-ins,0
+Bibb,ALTERNATIVE SCHOOL,State Treasurer,,NON,Write-ins,2
+Bibb,BRENT CITY HALL,State Treasurer,,NON,Write-ins,0
+Bibb,CENTREVILLE ROCK BLDG,State Treasurer,,NON,Write-ins,0
+Bibb,EOLINE FIRE DEPT_,State Treasurer,,NON,Write-ins,0
+Bibb,GREENPOND FIRE DEPT_,State Treasurer,,NON,Write-ins,1
+Bibb,LAWLEY COMM_ CTR_,State Treasurer,,NON,Write-ins,0
+Bibb,NATIONAL GUARD,State Treasurer,,NON,Write-ins,0
+Bibb,PROVISIONAL,State Treasurer,,NON,Write-ins,0
+Bibb,SIX MILE COMM_ CTR_,State Treasurer,,NON,Write-ins,0
+Bibb,ABSENTEE,State Treasurer,,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,State Treasurer,,,Over Votes,0
+Bibb,BRENT CITY HALL,State Treasurer,,,Over Votes,0
+Bibb,CENTREVILLE ROCK BLDG,State Treasurer,,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,State Treasurer,,,Over Votes,0
+Bibb,GREENPOND FIRE DEPT_,State Treasurer,,,Over Votes,0
+Bibb,LAWLEY COMM_ CTR_,State Treasurer,,,Over Votes,0
+Bibb,NATIONAL GUARD,State Treasurer,,,Over Votes,0
+Bibb,PROVISIONAL,State Treasurer,,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,State Treasurer,,,Over Votes,0
+Bibb,ABSENTEE,State Treasurer,,,Under Votes,1
+Bibb,ALTERNATIVE SCHOOL,State Treasurer,,,Under Votes,9
+Bibb,BRENT CITY HALL,State Treasurer,,,Under Votes,7
+Bibb,CENTREVILLE ROCK BLDG,State Treasurer,,,Under Votes,8
+Bibb,EOLINE FIRE DEPT_,State Treasurer,,,Under Votes,5
+Bibb,GREENPOND FIRE DEPT_,State Treasurer,,,Under Votes,5
+Bibb,LAWLEY COMM_ CTR_,State Treasurer,,,Under Votes,1
+Bibb,NATIONAL GUARD,State Treasurer,,,Under Votes,9
+Bibb,PROVISIONAL,State Treasurer,,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,State Treasurer,,,Under Votes,10
+Bibb,ABSENTEE,State Auditor,,DEM,Violet Edwards,40
+Bibb,ALTERNATIVE SCHOOL,State Auditor,,DEM,Violet Edwards,297
+Bibb,BRENT CITY HALL,State Auditor,,DEM,Violet Edwards,442
+Bibb,CENTREVILLE ROCK BLDG,State Auditor,,DEM,Violet Edwards,161
+Bibb,EOLINE FIRE DEPT_,State Auditor,,DEM,Violet Edwards,75
+Bibb,GREENPOND FIRE DEPT_,State Auditor,,DEM,Violet Edwards,181
+Bibb,LAWLEY COMM_ CTR_,State Auditor,,DEM,Violet Edwards,55
+Bibb,NATIONAL GUARD,State Auditor,,DEM,Violet Edwards,251
+Bibb,PROVISIONAL,State Auditor,,DEM,Violet Edwards,6
+Bibb,SIX MILE COMM_ CTR_,State Auditor,,DEM,Violet Edwards,137
+Bibb,ABSENTEE,State Auditor,,REP,Andrew Sorrell,102
+Bibb,ALTERNATIVE SCHOOL,State Auditor,,REP,Andrew Sorrell,904
+Bibb,BRENT CITY HALL,State Auditor,,REP,Andrew Sorrell,168
+Bibb,CENTREVILLE ROCK BLDG,State Auditor,,REP,Andrew Sorrell,515
+Bibb,EOLINE FIRE DEPT_,State Auditor,,REP,Andrew Sorrell,432
+Bibb,GREENPOND FIRE DEPT_,State Auditor,,REP,Andrew Sorrell,1002
+Bibb,LAWLEY COMM_ CTR_,State Auditor,,REP,Andrew Sorrell,261
+Bibb,NATIONAL GUARD,State Auditor,,REP,Andrew Sorrell,655
+Bibb,PROVISIONAL,State Auditor,,REP,Andrew Sorrell,1
+Bibb,SIX MILE COMM_ CTR_,State Auditor,,REP,Andrew Sorrell,440
+Bibb,ABSENTEE,State Auditor,,NON,Write-ins,0
+Bibb,ALTERNATIVE SCHOOL,State Auditor,,NON,Write-ins,1
+Bibb,BRENT CITY HALL,State Auditor,,NON,Write-ins,0
+Bibb,CENTREVILLE ROCK BLDG,State Auditor,,NON,Write-ins,0
+Bibb,EOLINE FIRE DEPT_,State Auditor,,NON,Write-ins,0
+Bibb,GREENPOND FIRE DEPT_,State Auditor,,NON,Write-ins,0
+Bibb,LAWLEY COMM_ CTR_,State Auditor,,NON,Write-ins,0
+Bibb,NATIONAL GUARD,State Auditor,,NON,Write-ins,0
+Bibb,PROVISIONAL,State Auditor,,NON,Write-ins,0
+Bibb,SIX MILE COMM_ CTR_,State Auditor,,NON,Write-ins,0
+Bibb,ABSENTEE,State Auditor,,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,State Auditor,,,Over Votes,0
+Bibb,BRENT CITY HALL,State Auditor,,,Over Votes,1
+Bibb,CENTREVILLE ROCK BLDG,State Auditor,,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,State Auditor,,,Over Votes,0
+Bibb,GREENPOND FIRE DEPT_,State Auditor,,,Over Votes,0
+Bibb,LAWLEY COMM_ CTR_,State Auditor,,,Over Votes,0
+Bibb,NATIONAL GUARD,State Auditor,,,Over Votes,0
+Bibb,PROVISIONAL,State Auditor,,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,State Auditor,,,Over Votes,0
+Bibb,ABSENTEE,State Auditor,,,Under Votes,1
+Bibb,ALTERNATIVE SCHOOL,State Auditor,,,Under Votes,15
+Bibb,BRENT CITY HALL,State Auditor,,,Under Votes,9
+Bibb,CENTREVILLE ROCK BLDG,State Auditor,,,Under Votes,10
+Bibb,EOLINE FIRE DEPT_,State Auditor,,,Under Votes,4
+Bibb,GREENPOND FIRE DEPT_,State Auditor,,,Under Votes,9
+Bibb,LAWLEY COMM_ CTR_,State Auditor,,,Under Votes,2
+Bibb,NATIONAL GUARD,State Auditor,,,Under Votes,10
+Bibb,PROVISIONAL,State Auditor,,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,State Auditor,,,Under Votes,10
+Bibb,ABSENTEE,Commissioner of Agriculture and Industries,,DEM,Ron Sparks,44
+Bibb,ALTERNATIVE SCHOOL,Commissioner of Agriculture and Industries,,DEM,Ron Sparks,307
+Bibb,BRENT CITY HALL,Commissioner of Agriculture and Industries,,DEM,Ron Sparks,441
+Bibb,CENTREVILLE ROCK BLDG,Commissioner of Agriculture and Industries,,DEM,Ron Sparks,174
+Bibb,EOLINE FIRE DEPT_,Commissioner of Agriculture and Industries,,DEM,Ron Sparks,85
+Bibb,GREENPOND FIRE DEPT_,Commissioner of Agriculture and Industries,,DEM,Ron Sparks,189
+Bibb,LAWLEY COMM_ CTR_,Commissioner of Agriculture and Industries,,DEM,Ron Sparks,56
+Bibb,NATIONAL GUARD,Commissioner of Agriculture and Industries,,DEM,Ron Sparks,265
+Bibb,PROVISIONAL,Commissioner of Agriculture and Industries,,DEM,Ron Sparks,6
+Bibb,SIX MILE COMM_ CTR_,Commissioner of Agriculture and Industries,,DEM,Ron Sparks,139
+Bibb,ABSENTEE,Commissioner of Agriculture and Industries,,REP,Corey Hill,98
+Bibb,ALTERNATIVE SCHOOL,Commissioner of Agriculture and Industries,,REP,Corey Hill,896
+Bibb,BRENT CITY HALL,Commissioner of Agriculture and Industries,,REP,Corey Hill,169
+Bibb,CENTREVILLE ROCK BLDG,Commissioner of Agriculture and Industries,,REP,Corey Hill,503
+Bibb,EOLINE FIRE DEPT_,Commissioner of Agriculture and Industries,,REP,Corey Hill,424
+Bibb,GREENPOND FIRE DEPT_,Commissioner of Agriculture and Industries,,REP,Corey Hill,996
+Bibb,LAWLEY COMM_ CTR_,Commissioner of Agriculture and Industries,,REP,Corey Hill,261
+Bibb,NATIONAL GUARD,Commissioner of Agriculture and Industries,,REP,Corey Hill,643
+Bibb,PROVISIONAL,Commissioner of Agriculture and Industries,,REP,Corey Hill,1
+Bibb,SIX MILE COMM_ CTR_,Commissioner of Agriculture and Industries,,REP,Corey Hill,441
+Bibb,ABSENTEE,Commissioner of Agriculture and Industries,,NON,Write-ins,0
+Bibb,ALTERNATIVE SCHOOL,Commissioner of Agriculture and Industries,,NON,Write-ins,1
+Bibb,BRENT CITY HALL,Commissioner of Agriculture and Industries,,NON,Write-ins,0
+Bibb,CENTREVILLE ROCK BLDG,Commissioner of Agriculture and Industries,,NON,Write-ins,1
+Bibb,EOLINE FIRE DEPT_,Commissioner of Agriculture and Industries,,NON,Write-ins,0
+Bibb,GREENPOND FIRE DEPT_,Commissioner of Agriculture and Industries,,NON,Write-ins,1
+Bibb,LAWLEY COMM_ CTR_,Commissioner of Agriculture and Industries,,NON,Write-ins,0
+Bibb,NATIONAL GUARD,Commissioner of Agriculture and Industries,,NON,Write-ins,1
+Bibb,PROVISIONAL,Commissioner of Agriculture and Industries,,NON,Write-ins,0
+Bibb,SIX MILE COMM_ CTR_,Commissioner of Agriculture and Industries,,NON,Write-ins,0
+Bibb,ABSENTEE,Commissioner of Agriculture and Industries,,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,Commissioner of Agriculture and Industries,,,Over Votes,0
+Bibb,BRENT CITY HALL,Commissioner of Agriculture and Industries,,,Over Votes,0
+Bibb,CENTREVILLE ROCK BLDG,Commissioner of Agriculture and Industries,,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,Commissioner of Agriculture and Industries,,,Over Votes,0
+Bibb,GREENPOND FIRE DEPT_,Commissioner of Agriculture and Industries,,,Over Votes,0
+Bibb,LAWLEY COMM_ CTR_,Commissioner of Agriculture and Industries,,,Over Votes,0
+Bibb,NATIONAL GUARD,Commissioner of Agriculture and Industries,,,Over Votes,0
+Bibb,PROVISIONAL,Commissioner of Agriculture and Industries,,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,Commissioner of Agriculture and Industries,,,Over Votes,0
+Bibb,ABSENTEE,Commissioner of Agriculture and Industries,,,Under Votes,1
+Bibb,ALTERNATIVE SCHOOL,Commissioner of Agriculture and Industries,,,Under Votes,13
+Bibb,BRENT CITY HALL,Commissioner of Agriculture and Industries,,,Under Votes,10
+Bibb,CENTREVILLE ROCK BLDG,Commissioner of Agriculture and Industries,,,Under Votes,8
+Bibb,EOLINE FIRE DEPT_,Commissioner of Agriculture and Industries,,,Under Votes,2
+Bibb,GREENPOND FIRE DEPT_,Commissioner of Agriculture and Industries,,,Under Votes,6
+Bibb,LAWLEY COMM_ CTR_,Commissioner of Agriculture and Industries,,,Under Votes,1
+Bibb,NATIONAL GUARD,Commissioner of Agriculture and Industries,,,Under Votes,7
+Bibb,PROVISIONAL,Commissioner of Agriculture and Industries,,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,Commissioner of Agriculture and Industries,,,Under Votes,7
+Bibb,ABSENTEE,"Court Of Civil Appeals Judge, Place 4",,REP,Benjamin M. Bowden,105
+Bibb,ALTERNATIVE SCHOOL,"Court Of Civil Appeals Judge, Place 4",,REP,Benjamin M. Bowden,943
+Bibb,BRENT CITY HALL,"Court Of Civil Appeals Judge, Place 4",,REP,Benjamin M. Bowden,207
+Bibb,CENTREVILLE ROCK BLDG,"Court Of Civil Appeals Judge, Place 4",,REP,Benjamin M. Bowden,532
+Bibb,EOLINE FIRE DEPT_,"Court Of Civil Appeals Judge, Place 4",,REP,Benjamin M. Bowden,442
+Bibb,GREENPOND FIRE DEPT_,"Court Of Civil Appeals Judge, Place 4",,REP,Benjamin M. Bowden,1046
+Bibb,LAWLEY COMM_ CTR_,"Court Of Civil Appeals Judge, Place 4",,REP,Benjamin M. Bowden,273
+Bibb,NATIONAL GUARD,"Court Of Civil Appeals Judge, Place 4",,REP,Benjamin M. Bowden,678
+Bibb,PROVISIONAL,"Court Of Civil Appeals Judge, Place 4",,REP,Benjamin M. Bowden,1
+Bibb,SIX MILE COMM_ CTR_,"Court Of Civil Appeals Judge, Place 4",,REP,Benjamin M. Bowden,457
+Bibb,ABSENTEE,"Court Of Civil Appeals Judge, Place 4",,NON,Write-ins,2
+Bibb,ALTERNATIVE SCHOOL,"Court Of Civil Appeals Judge, Place 4",,NON,Write-ins,18
+Bibb,BRENT CITY HALL,"Court Of Civil Appeals Judge, Place 4",,NON,Write-ins,10
+Bibb,CENTREVILLE ROCK BLDG,"Court Of Civil Appeals Judge, Place 4",,NON,Write-ins,4
+Bibb,EOLINE FIRE DEPT_,"Court Of Civil Appeals Judge, Place 4",,NON,Write-ins,7
+Bibb,GREENPOND FIRE DEPT_,"Court Of Civil Appeals Judge, Place 4",,NON,Write-ins,9
+Bibb,LAWLEY COMM_ CTR_,"Court Of Civil Appeals Judge, Place 4",,NON,Write-ins,1
+Bibb,NATIONAL GUARD,"Court Of Civil Appeals Judge, Place 4",,NON,Write-ins,5
+Bibb,PROVISIONAL,"Court Of Civil Appeals Judge, Place 4",,NON,Write-ins,0
+Bibb,SIX MILE COMM_ CTR_,"Court Of Civil Appeals Judge, Place 4",,NON,Write-ins,11
+Bibb,ABSENTEE,"Court Of Civil Appeals Judge, Place 4",,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,"Court Of Civil Appeals Judge, Place 4",,,Over Votes,0
+Bibb,BRENT CITY HALL,"Court Of Civil Appeals Judge, Place 4",,,Over Votes,0
+Bibb,CENTREVILLE ROCK BLDG,"Court Of Civil Appeals Judge, Place 4",,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,"Court Of Civil Appeals Judge, Place 4",,,Over Votes,0
+Bibb,GREENPOND FIRE DEPT_,"Court Of Civil Appeals Judge, Place 4",,,Over Votes,0
+Bibb,LAWLEY COMM_ CTR_,"Court Of Civil Appeals Judge, Place 4",,,Over Votes,0
+Bibb,NATIONAL GUARD,"Court Of Civil Appeals Judge, Place 4",,,Over Votes,0
+Bibb,PROVISIONAL,"Court Of Civil Appeals Judge, Place 4",,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,"Court Of Civil Appeals Judge, Place 4",,,Over Votes,0
+Bibb,ABSENTEE,"Court Of Civil Appeals Judge, Place 4",,,Under Votes,36
+Bibb,ALTERNATIVE SCHOOL,"Court Of Civil Appeals Judge, Place 4",,,Under Votes,256
+Bibb,BRENT CITY HALL,"Court Of Civil Appeals Judge, Place 4",,,Under Votes,403
+Bibb,CENTREVILLE ROCK BLDG,"Court Of Civil Appeals Judge, Place 4",,,Under Votes,150
+Bibb,EOLINE FIRE DEPT_,"Court Of Civil Appeals Judge, Place 4",,,Under Votes,62
+Bibb,GREENPOND FIRE DEPT_,"Court Of Civil Appeals Judge, Place 4",,,Under Votes,137
+Bibb,LAWLEY COMM_ CTR_,"Court Of Civil Appeals Judge, Place 4",,,Under Votes,44
+Bibb,NATIONAL GUARD,"Court Of Civil Appeals Judge, Place 4",,,Under Votes,233
+Bibb,PROVISIONAL,"Court Of Civil Appeals Judge, Place 4",,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,"Court Of Civil Appeals Judge, Place 4",,,Under Votes,119
+Bibb,ABSENTEE,"Court Of Civil Appeals Judge, Place 5",,REP,Matt Fridy,107
+Bibb,ALTERNATIVE SCHOOL,"Court Of Civil Appeals Judge, Place 5",,REP,Matt Fridy,942
+Bibb,BRENT CITY HALL,"Court Of Civil Appeals Judge, Place 5",,REP,Matt Fridy,206
+Bibb,CENTREVILLE ROCK BLDG,"Court Of Civil Appeals Judge, Place 5",,REP,Matt Fridy,535
+Bibb,EOLINE FIRE DEPT_,"Court Of Civil Appeals Judge, Place 5",,REP,Matt Fridy,444
+Bibb,GREENPOND FIRE DEPT_,"Court Of Civil Appeals Judge, Place 5",,REP,Matt Fridy,1045
+Bibb,LAWLEY COMM_ CTR_,"Court Of Civil Appeals Judge, Place 5",,REP,Matt Fridy,272
+Bibb,NATIONAL GUARD,"Court Of Civil Appeals Judge, Place 5",,REP,Matt Fridy,680
+Bibb,PROVISIONAL,"Court Of Civil Appeals Judge, Place 5",,REP,Matt Fridy,1
+Bibb,SIX MILE COMM_ CTR_,"Court Of Civil Appeals Judge, Place 5",,REP,Matt Fridy,459
+Bibb,ABSENTEE,"Court Of Civil Appeals Judge, Place 5",,NON,Write-ins,1
+Bibb,ALTERNATIVE SCHOOL,"Court Of Civil Appeals Judge, Place 5",,NON,Write-ins,16
+Bibb,BRENT CITY HALL,"Court Of Civil Appeals Judge, Place 5",,NON,Write-ins,12
+Bibb,CENTREVILLE ROCK BLDG,"Court Of Civil Appeals Judge, Place 5",,NON,Write-ins,3
+Bibb,EOLINE FIRE DEPT_,"Court Of Civil Appeals Judge, Place 5",,NON,Write-ins,5
+Bibb,GREENPOND FIRE DEPT_,"Court Of Civil Appeals Judge, Place 5",,NON,Write-ins,10
+Bibb,LAWLEY COMM_ CTR_,"Court Of Civil Appeals Judge, Place 5",,NON,Write-ins,1
+Bibb,NATIONAL GUARD,"Court Of Civil Appeals Judge, Place 5",,NON,Write-ins,4
+Bibb,PROVISIONAL,"Court Of Civil Appeals Judge, Place 5",,NON,Write-ins,0
+Bibb,SIX MILE COMM_ CTR_,"Court Of Civil Appeals Judge, Place 5",,NON,Write-ins,11
+Bibb,ABSENTEE,"Court Of Civil Appeals Judge, Place 5",,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,"Court Of Civil Appeals Judge, Place 5",,,Over Votes,0
+Bibb,BRENT CITY HALL,"Court Of Civil Appeals Judge, Place 5",,,Over Votes,0
+Bibb,CENTREVILLE ROCK BLDG,"Court Of Civil Appeals Judge, Place 5",,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,"Court Of Civil Appeals Judge, Place 5",,,Over Votes,0
+Bibb,GREENPOND FIRE DEPT_,"Court Of Civil Appeals Judge, Place 5",,,Over Votes,0
+Bibb,LAWLEY COMM_ CTR_,"Court Of Civil Appeals Judge, Place 5",,,Over Votes,0
+Bibb,NATIONAL GUARD,"Court Of Civil Appeals Judge, Place 5",,,Over Votes,0
+Bibb,PROVISIONAL,"Court Of Civil Appeals Judge, Place 5",,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,"Court Of Civil Appeals Judge, Place 5",,,Over Votes,1
+Bibb,ABSENTEE,"Court Of Civil Appeals Judge, Place 5",,,Under Votes,35
+Bibb,ALTERNATIVE SCHOOL,"Court Of Civil Appeals Judge, Place 5",,,Under Votes,259
+Bibb,BRENT CITY HALL,"Court Of Civil Appeals Judge, Place 5",,,Under Votes,402
+Bibb,CENTREVILLE ROCK BLDG,"Court Of Civil Appeals Judge, Place 5",,,Under Votes,148
+Bibb,EOLINE FIRE DEPT_,"Court Of Civil Appeals Judge, Place 5",,,Under Votes,62
+Bibb,GREENPOND FIRE DEPT_,"Court Of Civil Appeals Judge, Place 5",,,Under Votes,137
+Bibb,LAWLEY COMM_ CTR_,"Court Of Civil Appeals Judge, Place 5",,,Under Votes,45
+Bibb,NATIONAL GUARD,"Court Of Civil Appeals Judge, Place 5",,,Under Votes,232
+Bibb,PROVISIONAL,"Court Of Civil Appeals Judge, Place 5",,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,"Court Of Civil Appeals Judge, Place 5",,,Under Votes,116
+Bibb,ABSENTEE,"Court Of Criminal Appeals Judge, Place 4",,REP,Mary Windom,107
+Bibb,ALTERNATIVE SCHOOL,"Court Of Criminal Appeals Judge, Place 4",,REP,Mary Windom,941
+Bibb,BRENT CITY HALL,"Court Of Criminal Appeals Judge, Place 4",,REP,Mary Windom,206
+Bibb,CENTREVILLE ROCK BLDG,"Court Of Criminal Appeals Judge, Place 4",,REP,Mary Windom,535
+Bibb,EOLINE FIRE DEPT_,"Court Of Criminal Appeals Judge, Place 4",,REP,Mary Windom,444
+Bibb,GREENPOND FIRE DEPT_,"Court Of Criminal Appeals Judge, Place 4",,REP,Mary Windom,1044
+Bibb,LAWLEY COMM_ CTR_,"Court Of Criminal Appeals Judge, Place 4",,REP,Mary Windom,269
+Bibb,NATIONAL GUARD,"Court Of Criminal Appeals Judge, Place 4",,REP,Mary Windom,682
+Bibb,PROVISIONAL,"Court Of Criminal Appeals Judge, Place 4",,REP,Mary Windom,1
+Bibb,SIX MILE COMM_ CTR_,"Court Of Criminal Appeals Judge, Place 4",,REP,Mary Windom,458
+Bibb,ABSENTEE,"Court Of Criminal Appeals Judge, Place 4",,NON,Write-ins,1
+Bibb,ALTERNATIVE SCHOOL,"Court Of Criminal Appeals Judge, Place 4",,NON,Write-ins,14
+Bibb,BRENT CITY HALL,"Court Of Criminal Appeals Judge, Place 4",,NON,Write-ins,10
+Bibb,CENTREVILLE ROCK BLDG,"Court Of Criminal Appeals Judge, Place 4",,NON,Write-ins,4
+Bibb,EOLINE FIRE DEPT_,"Court Of Criminal Appeals Judge, Place 4",,NON,Write-ins,5
+Bibb,GREENPOND FIRE DEPT_,"Court Of Criminal Appeals Judge, Place 4",,NON,Write-ins,10
+Bibb,LAWLEY COMM_ CTR_,"Court Of Criminal Appeals Judge, Place 4",,NON,Write-ins,3
+Bibb,NATIONAL GUARD,"Court Of Criminal Appeals Judge, Place 4",,NON,Write-ins,4
+Bibb,PROVISIONAL,"Court Of Criminal Appeals Judge, Place 4",,NON,Write-ins,0
+Bibb,SIX MILE COMM_ CTR_,"Court Of Criminal Appeals Judge, Place 4",,NON,Write-ins,11
+Bibb,ABSENTEE,"Court Of Criminal Appeals Judge, Place 4",,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,"Court Of Criminal Appeals Judge, Place 4",,,Over Votes,0
+Bibb,BRENT CITY HALL,"Court Of Criminal Appeals Judge, Place 4",,,Over Votes,0
+Bibb,CENTREVILLE ROCK BLDG,"Court Of Criminal Appeals Judge, Place 4",,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,"Court Of Criminal Appeals Judge, Place 4",,,Over Votes,0
+Bibb,GREENPOND FIRE DEPT_,"Court Of Criminal Appeals Judge, Place 4",,,Over Votes,0
+Bibb,LAWLEY COMM_ CTR_,"Court Of Criminal Appeals Judge, Place 4",,,Over Votes,0
+Bibb,NATIONAL GUARD,"Court Of Criminal Appeals Judge, Place 4",,,Over Votes,0
+Bibb,PROVISIONAL,"Court Of Criminal Appeals Judge, Place 4",,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,"Court Of Criminal Appeals Judge, Place 4",,,Over Votes,0
+Bibb,ABSENTEE,"Court Of Criminal Appeals Judge, Place 4",,,Under Votes,35
+Bibb,ALTERNATIVE SCHOOL,"Court Of Criminal Appeals Judge, Place 4",,,Under Votes,262
+Bibb,BRENT CITY HALL,"Court Of Criminal Appeals Judge, Place 4",,,Under Votes,404
+Bibb,CENTREVILLE ROCK BLDG,"Court Of Criminal Appeals Judge, Place 4",,,Under Votes,147
+Bibb,EOLINE FIRE DEPT_,"Court Of Criminal Appeals Judge, Place 4",,,Under Votes,62
+Bibb,GREENPOND FIRE DEPT_,"Court Of Criminal Appeals Judge, Place 4",,,Under Votes,138
+Bibb,LAWLEY COMM_ CTR_,"Court Of Criminal Appeals Judge, Place 4",,,Under Votes,46
+Bibb,NATIONAL GUARD,"Court Of Criminal Appeals Judge, Place 4",,,Under Votes,230
+Bibb,PROVISIONAL,"Court Of Criminal Appeals Judge, Place 4",,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,"Court Of Criminal Appeals Judge, Place 4",,,Under Votes,118
+Bibb,ABSENTEE,"Court Of Criminal Appeals Judge, Place 5",,REP,Riggs Walker,107
+Bibb,ALTERNATIVE SCHOOL,"Court Of Criminal Appeals Judge, Place 5",,REP,Riggs Walker,942
+Bibb,BRENT CITY HALL,"Court Of Criminal Appeals Judge, Place 5",,REP,Riggs Walker,206
+Bibb,CENTREVILLE ROCK BLDG,"Court Of Criminal Appeals Judge, Place 5",,REP,Riggs Walker,531
+Bibb,EOLINE FIRE DEPT_,"Court Of Criminal Appeals Judge, Place 5",,REP,Riggs Walker,442
+Bibb,GREENPOND FIRE DEPT_,"Court Of Criminal Appeals Judge, Place 5",,REP,Riggs Walker,1042
+Bibb,LAWLEY COMM_ CTR_,"Court Of Criminal Appeals Judge, Place 5",,REP,Riggs Walker,271
+Bibb,NATIONAL GUARD,"Court Of Criminal Appeals Judge, Place 5",,REP,Riggs Walker,678
+Bibb,PROVISIONAL,"Court Of Criminal Appeals Judge, Place 5",,REP,Riggs Walker,1
+Bibb,SIX MILE COMM_ CTR_,"Court Of Criminal Appeals Judge, Place 5",,REP,Riggs Walker,456
+Bibb,ABSENTEE,"Court Of Criminal Appeals Judge, Place 5",,NON,Write-ins,1
+Bibb,ALTERNATIVE SCHOOL,"Court Of Criminal Appeals Judge, Place 5",,NON,Write-ins,14
+Bibb,BRENT CITY HALL,"Court Of Criminal Appeals Judge, Place 5",,NON,Write-ins,10
+Bibb,CENTREVILLE ROCK BLDG,"Court Of Criminal Appeals Judge, Place 5",,NON,Write-ins,3
+Bibb,EOLINE FIRE DEPT_,"Court Of Criminal Appeals Judge, Place 5",,NON,Write-ins,5
+Bibb,GREENPOND FIRE DEPT_,"Court Of Criminal Appeals Judge, Place 5",,NON,Write-ins,10
+Bibb,LAWLEY COMM_ CTR_,"Court Of Criminal Appeals Judge, Place 5",,NON,Write-ins,3
+Bibb,NATIONAL GUARD,"Court Of Criminal Appeals Judge, Place 5",,NON,Write-ins,4
+Bibb,PROVISIONAL,"Court Of Criminal Appeals Judge, Place 5",,NON,Write-ins,0
+Bibb,SIX MILE COMM_ CTR_,"Court Of Criminal Appeals Judge, Place 5",,NON,Write-ins,12
+Bibb,ABSENTEE,"Court Of Criminal Appeals Judge, Place 5",,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,"Court Of Criminal Appeals Judge, Place 5",,,Over Votes,0
+Bibb,BRENT CITY HALL,"Court Of Criminal Appeals Judge, Place 5",,,Over Votes,0
+Bibb,CENTREVILLE ROCK BLDG,"Court Of Criminal Appeals Judge, Place 5",,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,"Court Of Criminal Appeals Judge, Place 5",,,Over Votes,1
+Bibb,GREENPOND FIRE DEPT_,"Court Of Criminal Appeals Judge, Place 5",,,Over Votes,0
+Bibb,LAWLEY COMM_ CTR_,"Court Of Criminal Appeals Judge, Place 5",,,Over Votes,0
+Bibb,NATIONAL GUARD,"Court Of Criminal Appeals Judge, Place 5",,,Over Votes,0
+Bibb,PROVISIONAL,"Court Of Criminal Appeals Judge, Place 5",,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,"Court Of Criminal Appeals Judge, Place 5",,,Over Votes,0
+Bibb,ABSENTEE,"Court Of Criminal Appeals Judge, Place 5",,,Under Votes,35
+Bibb,ALTERNATIVE SCHOOL,"Court Of Criminal Appeals Judge, Place 5",,,Under Votes,261
+Bibb,BRENT CITY HALL,"Court Of Criminal Appeals Judge, Place 5",,,Under Votes,404
+Bibb,CENTREVILLE ROCK BLDG,"Court Of Criminal Appeals Judge, Place 5",,,Under Votes,152
+Bibb,EOLINE FIRE DEPT_,"Court Of Criminal Appeals Judge, Place 5",,,Under Votes,63
+Bibb,GREENPOND FIRE DEPT_,"Court Of Criminal Appeals Judge, Place 5",,,Under Votes,140
+Bibb,LAWLEY COMM_ CTR_,"Court Of Criminal Appeals Judge, Place 5",,,Under Votes,44
+Bibb,NATIONAL GUARD,"Court Of Criminal Appeals Judge, Place 5",,,Under Votes,234
+Bibb,PROVISIONAL,"Court Of Criminal Appeals Judge, Place 5",,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,"Court Of Criminal Appeals Judge, Place 5",,,Under Votes,119
+Bibb,ABSENTEE,"Public Service Commission, Place 1",,DEM,James O. Gordon,41
+Bibb,ALTERNATIVE SCHOOL,"Public Service Commission, Place 1",,DEM,James O. Gordon,295
+Bibb,BRENT CITY HALL,"Public Service Commission, Place 1",,DEM,James O. Gordon,439
+Bibb,CENTREVILLE ROCK BLDG,"Public Service Commission, Place 1",,DEM,James O. Gordon,164
+Bibb,EOLINE FIRE DEPT_,"Public Service Commission, Place 1",,DEM,James O. Gordon,76
+Bibb,GREENPOND FIRE DEPT_,"Public Service Commission, Place 1",,DEM,James O. Gordon,177
+Bibb,LAWLEY COMM_ CTR_,"Public Service Commission, Place 1",,DEM,James O. Gordon,56
+Bibb,NATIONAL GUARD,"Public Service Commission, Place 1",,DEM,James O. Gordon,252
+Bibb,PROVISIONAL,"Public Service Commission, Place 1",,DEM,James O. Gordon,6
+Bibb,SIX MILE COMM_ CTR_,"Public Service Commission, Place 1",,DEM,James O. Gordon,136
+Bibb,ABSENTEE,"Public Service Commission, Place 1",,REP,Matt Gentry,101
+Bibb,ALTERNATIVE SCHOOL,"Public Service Commission, Place 1",,REP,Matt Gentry,909
+Bibb,BRENT CITY HALL,"Public Service Commission, Place 1",,REP,Matt Gentry,170
+Bibb,CENTREVILLE ROCK BLDG,"Public Service Commission, Place 1",,REP,Matt Gentry,512
+Bibb,EOLINE FIRE DEPT_,"Public Service Commission, Place 1",,REP,Matt Gentry,427
+Bibb,GREENPOND FIRE DEPT_,"Public Service Commission, Place 1",,REP,Matt Gentry,1003
+Bibb,LAWLEY COMM_ CTR_,"Public Service Commission, Place 1",,REP,Matt Gentry,259
+Bibb,NATIONAL GUARD,"Public Service Commission, Place 1",,REP,Matt Gentry,651
+Bibb,PROVISIONAL,"Public Service Commission, Place 1",,REP,Matt Gentry,1
+Bibb,SIX MILE COMM_ CTR_,"Public Service Commission, Place 1",,REP,Matt Gentry,442
+Bibb,ABSENTEE,"Public Service Commission, Place 1",,NON,Write-ins,0
+Bibb,ALTERNATIVE SCHOOL,"Public Service Commission, Place 1",,NON,Write-ins,2
+Bibb,BRENT CITY HALL,"Public Service Commission, Place 1",,NON,Write-ins,0
+Bibb,CENTREVILLE ROCK BLDG,"Public Service Commission, Place 1",,NON,Write-ins,0
+Bibb,EOLINE FIRE DEPT_,"Public Service Commission, Place 1",,NON,Write-ins,1
+Bibb,GREENPOND FIRE DEPT_,"Public Service Commission, Place 1",,NON,Write-ins,0
+Bibb,LAWLEY COMM_ CTR_,"Public Service Commission, Place 1",,NON,Write-ins,0
+Bibb,NATIONAL GUARD,"Public Service Commission, Place 1",,NON,Write-ins,2
+Bibb,PROVISIONAL,"Public Service Commission, Place 1",,NON,Write-ins,0
+Bibb,SIX MILE COMM_ CTR_,"Public Service Commission, Place 1",,NON,Write-ins,0
+Bibb,ABSENTEE,"Public Service Commission, Place 1",,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,"Public Service Commission, Place 1",,,Over Votes,0
+Bibb,BRENT CITY HALL,"Public Service Commission, Place 1",,,Over Votes,1
+Bibb,CENTREVILLE ROCK BLDG,"Public Service Commission, Place 1",,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,"Public Service Commission, Place 1",,,Over Votes,0
+Bibb,GREENPOND FIRE DEPT_,"Public Service Commission, Place 1",,,Over Votes,0
+Bibb,LAWLEY COMM_ CTR_,"Public Service Commission, Place 1",,,Over Votes,0
+Bibb,NATIONAL GUARD,"Public Service Commission, Place 1",,,Over Votes,0
+Bibb,PROVISIONAL,"Public Service Commission, Place 1",,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,"Public Service Commission, Place 1",,,Over Votes,0
+Bibb,ABSENTEE,"Public Service Commission, Place 1",,,Under Votes,1
+Bibb,ALTERNATIVE SCHOOL,"Public Service Commission, Place 1",,,Under Votes,11
+Bibb,BRENT CITY HALL,"Public Service Commission, Place 1",,,Under Votes,10
+Bibb,CENTREVILLE ROCK BLDG,"Public Service Commission, Place 1",,,Under Votes,10
+Bibb,EOLINE FIRE DEPT_,"Public Service Commission, Place 1",,,Under Votes,7
+Bibb,GREENPOND FIRE DEPT_,"Public Service Commission, Place 1",,,Under Votes,12
+Bibb,LAWLEY COMM_ CTR_,"Public Service Commission, Place 1",,,Under Votes,3
+Bibb,NATIONAL GUARD,"Public Service Commission, Place 1",,,Under Votes,11
+Bibb,PROVISIONAL,"Public Service Commission, Place 1",,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,"Public Service Commission, Place 1",,,Under Votes,9
+Bibb,ABSENTEE,"Public Service Commission, Place 2",,DEM,Sheila D. McNeil,41
+Bibb,ALTERNATIVE SCHOOL,"Public Service Commission, Place 2",,DEM,Sheila D. McNeil,305
+Bibb,BRENT CITY HALL,"Public Service Commission, Place 2",,DEM,Sheila D. McNeil,441
+Bibb,CENTREVILLE ROCK BLDG,"Public Service Commission, Place 2",,DEM,Sheila D. McNeil,165
+Bibb,EOLINE FIRE DEPT_,"Public Service Commission, Place 2",,DEM,Sheila D. McNeil,74
+Bibb,GREENPOND FIRE DEPT_,"Public Service Commission, Place 2",,DEM,Sheila D. McNeil,183
+Bibb,LAWLEY COMM_ CTR_,"Public Service Commission, Place 2",,DEM,Sheila D. McNeil,55
+Bibb,NATIONAL GUARD,"Public Service Commission, Place 2",,DEM,Sheila D. McNeil,260
+Bibb,PROVISIONAL,"Public Service Commission, Place 2",,DEM,Sheila D. McNeil,6
+Bibb,SIX MILE COMM_ CTR_,"Public Service Commission, Place 2",,DEM,Sheila D. McNeil,139
+Bibb,ABSENTEE,"Public Service Commission, Place 2",,REP,Jim Zig Zeigler,100
+Bibb,ALTERNATIVE SCHOOL,"Public Service Commission, Place 2",,REP,Jim Zig Zeigler,898
+Bibb,BRENT CITY HALL,"Public Service Commission, Place 2",,REP,Jim Zig Zeigler,171
+Bibb,CENTREVILLE ROCK BLDG,"Public Service Commission, Place 2",,REP,Jim Zig Zeigler,511
+Bibb,EOLINE FIRE DEPT_,"Public Service Commission, Place 2",,REP,Jim Zig Zeigler,430
+Bibb,GREENPOND FIRE DEPT_,"Public Service Commission, Place 2",,REP,Jim Zig Zeigler,1001
+Bibb,LAWLEY COMM_ CTR_,"Public Service Commission, Place 2",,REP,Jim Zig Zeigler,262
+Bibb,NATIONAL GUARD,"Public Service Commission, Place 2",,REP,Jim Zig Zeigler,645
+Bibb,PROVISIONAL,"Public Service Commission, Place 2",,REP,Jim Zig Zeigler,1
+Bibb,SIX MILE COMM_ CTR_,"Public Service Commission, Place 2",,REP,Jim Zig Zeigler,439
+Bibb,ABSENTEE,"Public Service Commission, Place 2",,NON,Write-ins,0
+Bibb,ALTERNATIVE SCHOOL,"Public Service Commission, Place 2",,NON,Write-ins,2
+Bibb,BRENT CITY HALL,"Public Service Commission, Place 2",,NON,Write-ins,1
+Bibb,CENTREVILLE ROCK BLDG,"Public Service Commission, Place 2",,NON,Write-ins,0
+Bibb,EOLINE FIRE DEPT_,"Public Service Commission, Place 2",,NON,Write-ins,0
+Bibb,GREENPOND FIRE DEPT_,"Public Service Commission, Place 2",,NON,Write-ins,0
+Bibb,LAWLEY COMM_ CTR_,"Public Service Commission, Place 2",,NON,Write-ins,0
+Bibb,NATIONAL GUARD,"Public Service Commission, Place 2",,NON,Write-ins,1
+Bibb,PROVISIONAL,"Public Service Commission, Place 2",,NON,Write-ins,0
+Bibb,SIX MILE COMM_ CTR_,"Public Service Commission, Place 2",,NON,Write-ins,0
+Bibb,ABSENTEE,"Public Service Commission, Place 2",,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,"Public Service Commission, Place 2",,,Over Votes,0
+Bibb,BRENT CITY HALL,"Public Service Commission, Place 2",,,Over Votes,0
+Bibb,CENTREVILLE ROCK BLDG,"Public Service Commission, Place 2",,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,"Public Service Commission, Place 2",,,Over Votes,1
+Bibb,GREENPOND FIRE DEPT_,"Public Service Commission, Place 2",,,Over Votes,0
+Bibb,LAWLEY COMM_ CTR_,"Public Service Commission, Place 2",,,Over Votes,0
+Bibb,NATIONAL GUARD,"Public Service Commission, Place 2",,,Over Votes,0
+Bibb,PROVISIONAL,"Public Service Commission, Place 2",,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,"Public Service Commission, Place 2",,,Over Votes,0
+Bibb,ABSENTEE,"Public Service Commission, Place 2",,,Under Votes,2
+Bibb,ALTERNATIVE SCHOOL,"Public Service Commission, Place 2",,,Under Votes,12
+Bibb,BRENT CITY HALL,"Public Service Commission, Place 2",,,Under Votes,7
+Bibb,CENTREVILLE ROCK BLDG,"Public Service Commission, Place 2",,,Under Votes,10
+Bibb,EOLINE FIRE DEPT_,"Public Service Commission, Place 2",,,Under Votes,6
+Bibb,GREENPOND FIRE DEPT_,"Public Service Commission, Place 2",,,Under Votes,8
+Bibb,LAWLEY COMM_ CTR_,"Public Service Commission, Place 2",,,Under Votes,1
+Bibb,NATIONAL GUARD,"Public Service Commission, Place 2",,,Under Votes,10
+Bibb,PROVISIONAL,"Public Service Commission, Place 2",,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,"Public Service Commission, Place 2",,,Under Votes,9
+Bibb,ABSENTEE,State Senate,14,DEM,Mandie Ledkins,41
+Bibb,ALTERNATIVE SCHOOL,State Senate,14,DEM,Mandie Ledkins,292
+Bibb,BRENT CITY HALL,State Senate,14,DEM,Mandie Ledkins,438
+Bibb,CENTREVILLE ROCK BLDG,State Senate,14,DEM,Mandie Ledkins,158
+Bibb,EOLINE FIRE DEPT_,State Senate,14,DEM,Mandie Ledkins,70
+Bibb,GREENPOND FIRE DEPT_,State Senate,14,DEM,Mandie Ledkins,176
+Bibb,LAWLEY COMM_ CTR_,State Senate,14,DEM,Mandie Ledkins,50
+Bibb,NATIONAL GUARD,State Senate,14,DEM,Mandie Ledkins,238
+Bibb,PROVISIONAL,State Senate,14,DEM,Mandie Ledkins,6
+Bibb,SIX MILE COMM_ CTR_,State Senate,14,DEM,Mandie Ledkins,134
+Bibb,ABSENTEE,State Senate,14,REP,April Weaver,100
+Bibb,ALTERNATIVE SCHOOL,State Senate,14,REP,April Weaver,913
+Bibb,BRENT CITY HALL,State Senate,14,REP,April Weaver,175
+Bibb,CENTREVILLE ROCK BLDG,State Senate,14,REP,April Weaver,521
+Bibb,EOLINE FIRE DEPT_,State Senate,14,REP,April Weaver,438
+Bibb,GREENPOND FIRE DEPT_,State Senate,14,REP,April Weaver,1012
+Bibb,LAWLEY COMM_ CTR_,State Senate,14,REP,April Weaver,265
+Bibb,NATIONAL GUARD,State Senate,14,REP,April Weaver,674
+Bibb,PROVISIONAL,State Senate,14,REP,April Weaver,1
+Bibb,SIX MILE COMM_ CTR_,State Senate,14,REP,April Weaver,449
+Bibb,ABSENTEE,State Senate,14,NON,Write-ins,1
+Bibb,ALTERNATIVE SCHOOL,State Senate,14,NON,Write-ins,3
+Bibb,BRENT CITY HALL,State Senate,14,NON,Write-ins,0
+Bibb,CENTREVILLE ROCK BLDG,State Senate,14,NON,Write-ins,0
+Bibb,EOLINE FIRE DEPT_,State Senate,14,NON,Write-ins,0
+Bibb,GREENPOND FIRE DEPT_,State Senate,14,NON,Write-ins,1
+Bibb,LAWLEY COMM_ CTR_,State Senate,14,NON,Write-ins,1
+Bibb,NATIONAL GUARD,State Senate,14,NON,Write-ins,0
+Bibb,PROVISIONAL,State Senate,14,NON,Write-ins,0
+Bibb,SIX MILE COMM_ CTR_,State Senate,14,NON,Write-ins,0
+Bibb,ABSENTEE,State Senate,14,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,State Senate,14,,Over Votes,2
+Bibb,BRENT CITY HALL,State Senate,14,,Over Votes,0
+Bibb,CENTREVILLE ROCK BLDG,State Senate,14,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,State Senate,14,,Over Votes,0
+Bibb,GREENPOND FIRE DEPT_,State Senate,14,,Over Votes,0
+Bibb,LAWLEY COMM_ CTR_,State Senate,14,,Over Votes,0
+Bibb,NATIONAL GUARD,State Senate,14,,Over Votes,0
+Bibb,PROVISIONAL,State Senate,14,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,State Senate,14,,Over Votes,0
+Bibb,ABSENTEE,State Senate,14,,Under Votes,1
+Bibb,ALTERNATIVE SCHOOL,State Senate,14,,Under Votes,7
+Bibb,BRENT CITY HALL,State Senate,14,,Under Votes,7
+Bibb,CENTREVILLE ROCK BLDG,State Senate,14,,Under Votes,7
+Bibb,EOLINE FIRE DEPT_,State Senate,14,,Under Votes,3
+Bibb,GREENPOND FIRE DEPT_,State Senate,14,,Under Votes,3
+Bibb,LAWLEY COMM_ CTR_,State Senate,14,,Under Votes,2
+Bibb,NATIONAL GUARD,State Senate,14,,Under Votes,4
+Bibb,PROVISIONAL,State Senate,14,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,State Senate,14,,Under Votes,4
+Bibb,ABSENTEE,State House,49,REP,Russell Bedsole,58
+Bibb,ALTERNATIVE SCHOOL,State House,49,REP,Russell Bedsole,945
+Bibb,CENTREVILLE ROCK BLDG,State House,49,REP,Russell Bedsole,539
+Bibb,GREENPOND FIRE DEPT_,State House,49,REP,Russell Bedsole,1049
+Bibb,LAWLEY COMM_ CTR_,State House,49,REP,Russell Bedsole,273
+Bibb,PROVISIONAL,State House,49,REP,Russell Bedsole,1
+Bibb,SIX MILE COMM_ CTR_,State House,49,REP,Russell Bedsole,461
+Bibb,ABSENTEE,State House,49,NON,Write-ins,2
+Bibb,ALTERNATIVE SCHOOL,State House,49,NON,Write-ins,18
+Bibb,CENTREVILLE ROCK BLDG,State House,49,NON,Write-ins,3
+Bibb,GREENPOND FIRE DEPT_,State House,49,NON,Write-ins,11
+Bibb,LAWLEY COMM_ CTR_,State House,49,NON,Write-ins,2
+Bibb,PROVISIONAL,State House,49,NON,Write-ins,0
+Bibb,SIX MILE COMM_ CTR_,State House,49,NON,Write-ins,11
+Bibb,ABSENTEE,State House,49,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,State House,49,,Over Votes,0
+Bibb,CENTREVILLE ROCK BLDG,State House,49,,Over Votes,0
+Bibb,GREENPOND FIRE DEPT_,State House,49,,Over Votes,0
+Bibb,LAWLEY COMM_ CTR_,State House,49,,Over Votes,0
+Bibb,PROVISIONAL,State House,49,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,State House,49,,Over Votes,1
+Bibb,ABSENTEE,State House,49,,Under Votes,10
+Bibb,ALTERNATIVE SCHOOL,State House,49,,Under Votes,254
+Bibb,CENTREVILLE ROCK BLDG,State House,49,,Under Votes,144
+Bibb,GREENPOND FIRE DEPT_,State House,49,,Under Votes,132
+Bibb,LAWLEY COMM_ CTR_,State House,49,,Under Votes,43
+Bibb,PROVISIONAL,State House,49,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,State House,49,,Under Votes,114
+Bibb,ABSENTEE,State House,72,DEM,Curtis L Travis,32
+Bibb,BRENT CITY HALL,State House,72,DEM,Curtis L Travis,466
+Bibb,EOLINE FIRE DEPT_,State House,72,DEM,Curtis L Travis,128
+Bibb,NATIONAL GUARD,State House,72,DEM,Curtis L Travis,324
+Bibb,PROVISIONAL,State House,72,DEM,Curtis L Travis,6
+Bibb,ABSENTEE,State House,72,NON,Write-ins,2
+Bibb,BRENT CITY HALL,State House,72,NON,Write-ins,7
+Bibb,EOLINE FIRE DEPT_,State House,72,NON,Write-ins,22
+Bibb,NATIONAL GUARD,State House,72,NON,Write-ins,37
+Bibb,PROVISIONAL,State House,72,NON,Write-ins,0
+Bibb,ABSENTEE,State House,72,,Over Votes,0
+Bibb,BRENT CITY HALL,State House,72,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,State House,72,,Over Votes,0
+Bibb,NATIONAL GUARD,State House,72,,Over Votes,0
+Bibb,PROVISIONAL,State House,72,,Over Votes,0
+Bibb,ABSENTEE,State House,72,,Under Votes,39
+Bibb,BRENT CITY HALL,State House,72,,Under Votes,147
+Bibb,EOLINE FIRE DEPT_,State House,72,,Under Votes,361
+Bibb,NATIONAL GUARD,State House,72,,Under Votes,555
+Bibb,PROVISIONAL,State House,72,,Under Votes,0
+Bibb,ABSENTEE,Bibb County Tax Assessor/Collector,,REP,Angie Downs Langston,111
+Bibb,ALTERNATIVE SCHOOL,Bibb County Tax Assessor/Collector,,REP,Angie Downs Langston,963
+Bibb,BRENT CITY HALL,Bibb County Tax Assessor/Collector,,REP,Angie Downs Langston,225
+Bibb,CENTREVILLE ROCK BLDG,Bibb County Tax Assessor/Collector,,REP,Angie Downs Langston,542
+Bibb,EOLINE FIRE DEPT_,Bibb County Tax Assessor/Collector,,REP,Angie Downs Langston,447
+Bibb,GREENPOND FIRE DEPT_,Bibb County Tax Assessor/Collector,,REP,Angie Downs Langston,1061
+Bibb,LAWLEY COMM_ CTR_,Bibb County Tax Assessor/Collector,,REP,Angie Downs Langston,272
+Bibb,NATIONAL GUARD,Bibb County Tax Assessor/Collector,,REP,Angie Downs Langston,702
+Bibb,PROVISIONAL,Bibb County Tax Assessor/Collector,,REP,Angie Downs Langston,1
+Bibb,SIX MILE COMM_ CTR_,Bibb County Tax Assessor/Collector,,REP,Angie Downs Langston,467
+Bibb,ABSENTEE,Bibb County Tax Assessor/Collector,,NON,Write-ins,0
+Bibb,ALTERNATIVE SCHOOL,Bibb County Tax Assessor/Collector,,NON,Write-ins,15
+Bibb,BRENT CITY HALL,Bibb County Tax Assessor/Collector,,NON,Write-ins,11
+Bibb,CENTREVILLE ROCK BLDG,Bibb County Tax Assessor/Collector,,NON,Write-ins,4
+Bibb,EOLINE FIRE DEPT_,Bibb County Tax Assessor/Collector,,NON,Write-ins,1
+Bibb,GREENPOND FIRE DEPT_,Bibb County Tax Assessor/Collector,,NON,Write-ins,10
+Bibb,LAWLEY COMM_ CTR_,Bibb County Tax Assessor/Collector,,NON,Write-ins,2
+Bibb,NATIONAL GUARD,Bibb County Tax Assessor/Collector,,NON,Write-ins,5
+Bibb,PROVISIONAL,Bibb County Tax Assessor/Collector,,NON,Write-ins,0
+Bibb,SIX MILE COMM_ CTR_,Bibb County Tax Assessor/Collector,,NON,Write-ins,9
+Bibb,ABSENTEE,Bibb County Tax Assessor/Collector,,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,Bibb County Tax Assessor/Collector,,,Over Votes,0
+Bibb,BRENT CITY HALL,Bibb County Tax Assessor/Collector,,,Over Votes,0
+Bibb,CENTREVILLE ROCK BLDG,Bibb County Tax Assessor/Collector,,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,Bibb County Tax Assessor/Collector,,,Over Votes,0
+Bibb,GREENPOND FIRE DEPT_,Bibb County Tax Assessor/Collector,,,Over Votes,0
+Bibb,LAWLEY COMM_ CTR_,Bibb County Tax Assessor/Collector,,,Over Votes,0
+Bibb,NATIONAL GUARD,Bibb County Tax Assessor/Collector,,,Over Votes,0
+Bibb,PROVISIONAL,Bibb County Tax Assessor/Collector,,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,Bibb County Tax Assessor/Collector,,,Over Votes,0
+Bibb,ABSENTEE,Bibb County Tax Assessor/Collector,,,Under Votes,32
+Bibb,ALTERNATIVE SCHOOL,Bibb County Tax Assessor/Collector,,,Under Votes,239
+Bibb,BRENT CITY HALL,Bibb County Tax Assessor/Collector,,,Under Votes,384
+Bibb,CENTREVILLE ROCK BLDG,Bibb County Tax Assessor/Collector,,,Under Votes,140
+Bibb,EOLINE FIRE DEPT_,Bibb County Tax Assessor/Collector,,,Under Votes,63
+Bibb,GREENPOND FIRE DEPT_,Bibb County Tax Assessor/Collector,,,Under Votes,121
+Bibb,LAWLEY COMM_ CTR_,Bibb County Tax Assessor/Collector,,,Under Votes,44
+Bibb,NATIONAL GUARD,Bibb County Tax Assessor/Collector,,,Under Votes,209
+Bibb,PROVISIONAL,Bibb County Tax Assessor/Collector,,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,Bibb County Tax Assessor/Collector,,,Under Votes,111
+Bibb,ABSENTEE,"Member, Bibb County Commission, District No. 2",,REP,Gary Uber,40
+Bibb,EOLINE FIRE DEPT_,"Member, Bibb County Commission, District No. 2",,REP,Gary Uber,432
+Bibb,NATIONAL GUARD,"Member, Bibb County Commission, District No. 2",,REP,Gary Uber,694
+Bibb,PROVISIONAL,"Member, Bibb County Commission, District No. 2",,REP,Gary Uber,0
+Bibb,ABSENTEE,"Member, Bibb County Commission, District No. 2",,NON,Write-ins,0
+Bibb,EOLINE FIRE DEPT_,"Member, Bibb County Commission, District No. 2",,NON,Write-ins,13
+Bibb,NATIONAL GUARD,"Member, Bibb County Commission, District No. 2",,NON,Write-ins,4
+Bibb,PROVISIONAL,"Member, Bibb County Commission, District No. 2",,NON,Write-ins,0
+Bibb,ABSENTEE,"Member, Bibb County Commission, District No. 2",,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,"Member, Bibb County Commission, District No. 2",,,Over Votes,0
+Bibb,NATIONAL GUARD,"Member, Bibb County Commission, District No. 2",,,Over Votes,0
+Bibb,PROVISIONAL,"Member, Bibb County Commission, District No. 2",,,Over Votes,0
+Bibb,ABSENTEE,"Member, Bibb County Commission, District No. 2",,,Under Votes,13
+Bibb,EOLINE FIRE DEPT_,"Member, Bibb County Commission, District No. 2",,,Under Votes,66
+Bibb,NATIONAL GUARD,"Member, Bibb County Commission, District No. 2",,,Under Votes,218
+Bibb,PROVISIONAL,"Member, Bibb County Commission, District No. 2",,,Under Votes,0
+Bibb,ABSENTEE,"Member, Bibb County Commission, District No. 4",,REP,Ty Corbell,7
+Bibb,ALTERNATIVE SCHOOL,"Member, Bibb County Commission, District No. 4",,REP,Ty Corbell,110
+Bibb,GREENPOND FIRE DEPT_,"Member, Bibb County Commission, District No. 4",,REP,Ty Corbell,875
+Bibb,PROVISIONAL,"Member, Bibb County Commission, District No. 4",,REP,Ty Corbell,0
+Bibb,SIX MILE COMM_ CTR_,"Member, Bibb County Commission, District No. 4",,REP,Ty Corbell,105
+Bibb,ABSENTEE,"Member, Bibb County Commission, District No. 4",,NON,Write-ins,0
+Bibb,ALTERNATIVE SCHOOL,"Member, Bibb County Commission, District No. 4",,NON,Write-ins,1
+Bibb,GREENPOND FIRE DEPT_,"Member, Bibb County Commission, District No. 4",,NON,Write-ins,11
+Bibb,PROVISIONAL,"Member, Bibb County Commission, District No. 4",,NON,Write-ins,0
+Bibb,SIX MILE COMM_ CTR_,"Member, Bibb County Commission, District No. 4",,NON,Write-ins,4
+Bibb,ABSENTEE,"Member, Bibb County Commission, District No. 4",,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,"Member, Bibb County Commission, District No. 4",,,Over Votes,0
+Bibb,GREENPOND FIRE DEPT_,"Member, Bibb County Commission, District No. 4",,,Over Votes,0
+Bibb,PROVISIONAL,"Member, Bibb County Commission, District No. 4",,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,"Member, Bibb County Commission, District No. 4",,,Over Votes,0
+Bibb,ABSENTEE,"Member, Bibb County Commission, District No. 4",,,Under Votes,7
+Bibb,ALTERNATIVE SCHOOL,"Member, Bibb County Commission, District No. 4",,,Under Votes,8
+Bibb,GREENPOND FIRE DEPT_,"Member, Bibb County Commission, District No. 4",,,Under Votes,103
+Bibb,PROVISIONAL,"Member, Bibb County Commission, District No. 4",,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,"Member, Bibb County Commission, District No. 4",,,Under Votes,32
+Bibb,ABSENTEE,Bibb County Sheriff,,REP,Jody Wade,110
+Bibb,ALTERNATIVE SCHOOL,Bibb County Sheriff,,REP,Jody Wade,960
+Bibb,BRENT CITY HALL,Bibb County Sheriff,,REP,Jody Wade,228
+Bibb,CENTREVILLE ROCK BLDG,Bibb County Sheriff,,REP,Jody Wade,541
+Bibb,EOLINE FIRE DEPT_,Bibb County Sheriff,,REP,Jody Wade,437
+Bibb,GREENPOND FIRE DEPT_,Bibb County Sheriff,,REP,Jody Wade,1055
+Bibb,LAWLEY COMM_ CTR_,Bibb County Sheriff,,REP,Jody Wade,275
+Bibb,NATIONAL GUARD,Bibb County Sheriff,,REP,Jody Wade,694
+Bibb,PROVISIONAL,Bibb County Sheriff,,REP,Jody Wade,1
+Bibb,SIX MILE COMM_ CTR_,Bibb County Sheriff,,REP,Jody Wade,467
+Bibb,ABSENTEE,Bibb County Sheriff,,NON,Write-ins,0
+Bibb,ALTERNATIVE SCHOOL,Bibb County Sheriff,,NON,Write-ins,20
+Bibb,BRENT CITY HALL,Bibb County Sheriff,,NON,Write-ins,11
+Bibb,CENTREVILLE ROCK BLDG,Bibb County Sheriff,,NON,Write-ins,8
+Bibb,EOLINE FIRE DEPT_,Bibb County Sheriff,,NON,Write-ins,11
+Bibb,GREENPOND FIRE DEPT_,Bibb County Sheriff,,NON,Write-ins,13
+Bibb,LAWLEY COMM_ CTR_,Bibb County Sheriff,,NON,Write-ins,2
+Bibb,NATIONAL GUARD,Bibb County Sheriff,,NON,Write-ins,8
+Bibb,PROVISIONAL,Bibb County Sheriff,,NON,Write-ins,0
+Bibb,SIX MILE COMM_ CTR_,Bibb County Sheriff,,NON,Write-ins,12
+Bibb,ABSENTEE,Bibb County Sheriff,,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,Bibb County Sheriff,,,Over Votes,0
+Bibb,BRENT CITY HALL,Bibb County Sheriff,,,Over Votes,0
+Bibb,CENTREVILLE ROCK BLDG,Bibb County Sheriff,,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,Bibb County Sheriff,,,Over Votes,0
+Bibb,GREENPOND FIRE DEPT_,Bibb County Sheriff,,,Over Votes,0
+Bibb,LAWLEY COMM_ CTR_,Bibb County Sheriff,,,Over Votes,0
+Bibb,NATIONAL GUARD,Bibb County Sheriff,,,Over Votes,0
+Bibb,PROVISIONAL,Bibb County Sheriff,,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,Bibb County Sheriff,,,Over Votes,1
+Bibb,ABSENTEE,Bibb County Sheriff,,,Under Votes,33
+Bibb,ALTERNATIVE SCHOOL,Bibb County Sheriff,,,Under Votes,237
+Bibb,BRENT CITY HALL,Bibb County Sheriff,,,Under Votes,381
+Bibb,CENTREVILLE ROCK BLDG,Bibb County Sheriff,,,Under Votes,137
+Bibb,EOLINE FIRE DEPT_,Bibb County Sheriff,,,Under Votes,63
+Bibb,GREENPOND FIRE DEPT_,Bibb County Sheriff,,,Under Votes,124
+Bibb,LAWLEY COMM_ CTR_,Bibb County Sheriff,,,Under Votes,41
+Bibb,NATIONAL GUARD,Bibb County Sheriff,,,Under Votes,214
+Bibb,PROVISIONAL,Bibb County Sheriff,,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,Bibb County Sheriff,,,Under Votes,107
+Bibb,ABSENTEE,"Superintendent, Bibb County Board Of Education",,REP,Kevin Cotner,105
+Bibb,ALTERNATIVE SCHOOL,"Superintendent, Bibb County Board Of Education",,REP,Kevin Cotner,948
+Bibb,BRENT CITY HALL,"Superintendent, Bibb County Board Of Education",,REP,Kevin Cotner,222
+Bibb,CENTREVILLE ROCK BLDG,"Superintendent, Bibb County Board Of Education",,REP,Kevin Cotner,527
+Bibb,EOLINE FIRE DEPT_,"Superintendent, Bibb County Board Of Education",,REP,Kevin Cotner,436
+Bibb,GREENPOND FIRE DEPT_,"Superintendent, Bibb County Board Of Education",,REP,Kevin Cotner,1062
+Bibb,LAWLEY COMM_ CTR_,"Superintendent, Bibb County Board Of Education",,REP,Kevin Cotner,272
+Bibb,NATIONAL GUARD,"Superintendent, Bibb County Board Of Education",,REP,Kevin Cotner,681
+Bibb,PROVISIONAL,"Superintendent, Bibb County Board Of Education",,REP,Kevin Cotner,1
+Bibb,SIX MILE COMM_ CTR_,"Superintendent, Bibb County Board Of Education",,REP,Kevin Cotner,453
+Bibb,ABSENTEE,"Superintendent, Bibb County Board Of Education",,NON,Write-ins,6
+Bibb,ALTERNATIVE SCHOOL,"Superintendent, Bibb County Board Of Education",,NON,Write-ins,29
+Bibb,BRENT CITY HALL,"Superintendent, Bibb County Board Of Education",,NON,Write-ins,14
+Bibb,CENTREVILLE ROCK BLDG,"Superintendent, Bibb County Board Of Education",,NON,Write-ins,19
+Bibb,EOLINE FIRE DEPT_,"Superintendent, Bibb County Board Of Education",,NON,Write-ins,12
+Bibb,GREENPOND FIRE DEPT_,"Superintendent, Bibb County Board Of Education",,NON,Write-ins,9
+Bibb,LAWLEY COMM_ CTR_,"Superintendent, Bibb County Board Of Education",,NON,Write-ins,5
+Bibb,NATIONAL GUARD,"Superintendent, Bibb County Board Of Education",,NON,Write-ins,17
+Bibb,PROVISIONAL,"Superintendent, Bibb County Board Of Education",,NON,Write-ins,0
+Bibb,SIX MILE COMM_ CTR_,"Superintendent, Bibb County Board Of Education",,NON,Write-ins,18
+Bibb,ABSENTEE,"Superintendent, Bibb County Board Of Education",,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,"Superintendent, Bibb County Board Of Education",,,Over Votes,0
+Bibb,BRENT CITY HALL,"Superintendent, Bibb County Board Of Education",,,Over Votes,0
+Bibb,CENTREVILLE ROCK BLDG,"Superintendent, Bibb County Board Of Education",,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,"Superintendent, Bibb County Board Of Education",,,Over Votes,0
+Bibb,GREENPOND FIRE DEPT_,"Superintendent, Bibb County Board Of Education",,,Over Votes,0
+Bibb,LAWLEY COMM_ CTR_,"Superintendent, Bibb County Board Of Education",,,Over Votes,0
+Bibb,NATIONAL GUARD,"Superintendent, Bibb County Board Of Education",,,Over Votes,0
+Bibb,PROVISIONAL,"Superintendent, Bibb County Board Of Education",,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,"Superintendent, Bibb County Board Of Education",,,Over Votes,0
+Bibb,ABSENTEE,"Superintendent, Bibb County Board Of Education",,,Under Votes,32
+Bibb,ALTERNATIVE SCHOOL,"Superintendent, Bibb County Board Of Education",,,Under Votes,240
+Bibb,BRENT CITY HALL,"Superintendent, Bibb County Board Of Education",,,Under Votes,384
+Bibb,CENTREVILLE ROCK BLDG,"Superintendent, Bibb County Board Of Education",,,Under Votes,140
+Bibb,EOLINE FIRE DEPT_,"Superintendent, Bibb County Board Of Education",,,Under Votes,63
+Bibb,GREENPOND FIRE DEPT_,"Superintendent, Bibb County Board Of Education",,,Under Votes,121
+Bibb,LAWLEY COMM_ CTR_,"Superintendent, Bibb County Board Of Education",,,Under Votes,41
+Bibb,NATIONAL GUARD,"Superintendent, Bibb County Board Of Education",,,Under Votes,218
+Bibb,PROVISIONAL,"Superintendent, Bibb County Board Of Education",,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,"Superintendent, Bibb County Board Of Education",,,Under Votes,116
+Bibb,ABSENTEE,"Member, Bibb County Board Of Education, District No. 1",,DEM,Morris Moody,0
+Bibb,ALTERNATIVE SCHOOL,"Member, Bibb County Board Of Education, District No. 1",,DEM,Morris Moody,340
+Bibb,GREENPOND FIRE DEPT_,"Member, Bibb County Board Of Education, District No. 1",,DEM,Morris Moody,32
+Bibb,PROVISIONAL,"Member, Bibb County Board Of Education, District No. 1",,DEM,Morris Moody,0
+Bibb,ABSENTEE,"Member, Bibb County Board Of Education, District No. 1",,REP,Candice Deerman Rice,17
+Bibb,ALTERNATIVE SCHOOL,"Member, Bibb County Board Of Education, District No. 1",,REP,Candice Deerman Rice,755
+Bibb,GREENPOND FIRE DEPT_,"Member, Bibb County Board Of Education, District No. 1",,REP,Candice Deerman Rice,170
+Bibb,PROVISIONAL,"Member, Bibb County Board Of Education, District No. 1",,REP,Candice Deerman Rice,1
+Bibb,ABSENTEE,"Member, Bibb County Board Of Education, District No. 1",,NON,Write-ins,0
+Bibb,ALTERNATIVE SCHOOL,"Member, Bibb County Board Of Education, District No. 1",,NON,Write-ins,2
+Bibb,GREENPOND FIRE DEPT_,"Member, Bibb County Board Of Education, District No. 1",,NON,Write-ins,1
+Bibb,PROVISIONAL,"Member, Bibb County Board Of Education, District No. 1",,NON,Write-ins,0
+Bibb,ABSENTEE,"Member, Bibb County Board Of Education, District No. 1",,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,"Member, Bibb County Board Of Education, District No. 1",,,Over Votes,0
+Bibb,GREENPOND FIRE DEPT_,"Member, Bibb County Board Of Education, District No. 1",,,Over Votes,0
+Bibb,PROVISIONAL,"Member, Bibb County Board Of Education, District No. 1",,,Over Votes,0
+Bibb,ABSENTEE,"Member, Bibb County Board Of Education, District No. 1",,,Under Votes,0
+Bibb,ALTERNATIVE SCHOOL,"Member, Bibb County Board Of Education, District No. 1",,,Under Votes,1
+Bibb,GREENPOND FIRE DEPT_,"Member, Bibb County Board Of Education, District No. 1",,,Under Votes,0
+Bibb,PROVISIONAL,"Member, Bibb County Board Of Education, District No. 1",,,Under Votes,0
+Bibb,ABSENTEE,Proposed Statewide Amendment 1,,NON,Yes,72
+Bibb,ALTERNATIVE SCHOOL,Proposed Statewide Amendment 1,,NON,Yes,663
+Bibb,BRENT CITY HALL,Proposed Statewide Amendment 1,,NON,Yes,345
+Bibb,CENTREVILLE ROCK BLDG,Proposed Statewide Amendment 1,,NON,Yes,381
+Bibb,EOLINE FIRE DEPT_,Proposed Statewide Amendment 1,,NON,Yes,261
+Bibb,GREENPOND FIRE DEPT_,Proposed Statewide Amendment 1,,NON,Yes,700
+Bibb,LAWLEY COMM_ CTR_,Proposed Statewide Amendment 1,,NON,Yes,178
+Bibb,NATIONAL GUARD,Proposed Statewide Amendment 1,,NON,Yes,499
+Bibb,PROVISIONAL,Proposed Statewide Amendment 1,,NON,Yes,3
+Bibb,SIX MILE COMM_ CTR_,Proposed Statewide Amendment 1,,NON,Yes,359
+Bibb,ABSENTEE,Proposed Statewide Amendment 1,,NON,No,27
+Bibb,ALTERNATIVE SCHOOL,Proposed Statewide Amendment 1,,NON,No,424
+Bibb,BRENT CITY HALL,Proposed Statewide Amendment 1,,NON,No,190
+Bibb,CENTREVILLE ROCK BLDG,Proposed Statewide Amendment 1,,NON,No,231
+Bibb,EOLINE FIRE DEPT_,Proposed Statewide Amendment 1,,NON,No,193
+Bibb,GREENPOND FIRE DEPT_,Proposed Statewide Amendment 1,,NON,No,402
+Bibb,LAWLEY COMM_ CTR_,Proposed Statewide Amendment 1,,NON,No,99
+Bibb,NATIONAL GUARD,Proposed Statewide Amendment 1,,NON,No,304
+Bibb,PROVISIONAL,Proposed Statewide Amendment 1,,NON,No,4
+Bibb,SIX MILE COMM_ CTR_,Proposed Statewide Amendment 1,,NON,No,178
+Bibb,ABSENTEE,Proposed Statewide Amendment 1,,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,Proposed Statewide Amendment 1,,,Over Votes,1
+Bibb,BRENT CITY HALL,Proposed Statewide Amendment 1,,,Over Votes,0
+Bibb,CENTREVILLE ROCK BLDG,Proposed Statewide Amendment 1,,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,Proposed Statewide Amendment 1,,,Over Votes,1
+Bibb,GREENPOND FIRE DEPT_,Proposed Statewide Amendment 1,,,Over Votes,0
+Bibb,LAWLEY COMM_ CTR_,Proposed Statewide Amendment 1,,,Over Votes,0
+Bibb,NATIONAL GUARD,Proposed Statewide Amendment 1,,,Over Votes,0
+Bibb,PROVISIONAL,Proposed Statewide Amendment 1,,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,Proposed Statewide Amendment 1,,,Over Votes,0
+Bibb,ABSENTEE,Proposed Statewide Amendment 1,,,Under Votes,43
+Bibb,ALTERNATIVE SCHOOL,Proposed Statewide Amendment 1,,,Under Votes,129
+Bibb,BRENT CITY HALL,Proposed Statewide Amendment 1,,,Under Votes,85
+Bibb,CENTREVILLE ROCK BLDG,Proposed Statewide Amendment 1,,,Under Votes,74
+Bibb,EOLINE FIRE DEPT_,Proposed Statewide Amendment 1,,,Under Votes,56
+Bibb,GREENPOND FIRE DEPT_,Proposed Statewide Amendment 1,,,Under Votes,90
+Bibb,LAWLEY COMM_ CTR_,Proposed Statewide Amendment 1,,,Under Votes,41
+Bibb,NATIONAL GUARD,Proposed Statewide Amendment 1,,,Under Votes,113
+Bibb,PROVISIONAL,Proposed Statewide Amendment 1,,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,Proposed Statewide Amendment 1,,,Under Votes,50
+Bibb,ABSENTEE,Proposed Statewide Amendment 2,,NON,Yes,57
+Bibb,ALTERNATIVE SCHOOL,Proposed Statewide Amendment 2,,NON,Yes,511
+Bibb,BRENT CITY HALL,Proposed Statewide Amendment 2,,NON,Yes,169
+Bibb,CENTREVILLE ROCK BLDG,Proposed Statewide Amendment 2,,NON,Yes,266
+Bibb,EOLINE FIRE DEPT_,Proposed Statewide Amendment 2,,NON,Yes,206
+Bibb,GREENPOND FIRE DEPT_,Proposed Statewide Amendment 2,,NON,Yes,581
+Bibb,LAWLEY COMM_ CTR_,Proposed Statewide Amendment 2,,NON,Yes,136
+Bibb,NATIONAL GUARD,Proposed Statewide Amendment 2,,NON,Yes,359
+Bibb,PROVISIONAL,Proposed Statewide Amendment 2,,NON,Yes,2
+Bibb,SIX MILE COMM_ CTR_,Proposed Statewide Amendment 2,,NON,Yes,295
+Bibb,ABSENTEE,Proposed Statewide Amendment 2,,NON,No,39
+Bibb,ALTERNATIVE SCHOOL,Proposed Statewide Amendment 2,,NON,No,565
+Bibb,BRENT CITY HALL,Proposed Statewide Amendment 2,,NON,No,364
+Bibb,CENTREVILLE ROCK BLDG,Proposed Statewide Amendment 2,,NON,No,343
+Bibb,EOLINE FIRE DEPT_,Proposed Statewide Amendment 2,,NON,No,237
+Bibb,GREENPOND FIRE DEPT_,Proposed Statewide Amendment 2,,NON,No,513
+Bibb,LAWLEY COMM_ CTR_,Proposed Statewide Amendment 2,,NON,No,141
+Bibb,NATIONAL GUARD,Proposed Statewide Amendment 2,,NON,No,440
+Bibb,PROVISIONAL,Proposed Statewide Amendment 2,,NON,No,5
+Bibb,SIX MILE COMM_ CTR_,Proposed Statewide Amendment 2,,NON,No,240
+Bibb,ABSENTEE,Proposed Statewide Amendment 2,,,Over Votes,1
+Bibb,ALTERNATIVE SCHOOL,Proposed Statewide Amendment 2,,,Over Votes,0
+Bibb,BRENT CITY HALL,Proposed Statewide Amendment 2,,,Over Votes,0
+Bibb,CENTREVILLE ROCK BLDG,Proposed Statewide Amendment 2,,,Over Votes,1
+Bibb,EOLINE FIRE DEPT_,Proposed Statewide Amendment 2,,,Over Votes,0
+Bibb,GREENPOND FIRE DEPT_,Proposed Statewide Amendment 2,,,Over Votes,0
+Bibb,LAWLEY COMM_ CTR_,Proposed Statewide Amendment 2,,,Over Votes,0
+Bibb,NATIONAL GUARD,Proposed Statewide Amendment 2,,,Over Votes,2
+Bibb,PROVISIONAL,Proposed Statewide Amendment 2,,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,Proposed Statewide Amendment 2,,,Over Votes,0
+Bibb,ABSENTEE,Proposed Statewide Amendment 2,,,Under Votes,45
+Bibb,ALTERNATIVE SCHOOL,Proposed Statewide Amendment 2,,,Under Votes,141
+Bibb,BRENT CITY HALL,Proposed Statewide Amendment 2,,,Under Votes,87
+Bibb,CENTREVILLE ROCK BLDG,Proposed Statewide Amendment 2,,,Under Votes,76
+Bibb,EOLINE FIRE DEPT_,Proposed Statewide Amendment 2,,,Under Votes,68
+Bibb,GREENPOND FIRE DEPT_,Proposed Statewide Amendment 2,,,Under Votes,98
+Bibb,LAWLEY COMM_ CTR_,Proposed Statewide Amendment 2,,,Under Votes,41
+Bibb,NATIONAL GUARD,Proposed Statewide Amendment 2,,,Under Votes,115
+Bibb,PROVISIONAL,Proposed Statewide Amendment 2,,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,Proposed Statewide Amendment 2,,,Under Votes,52
+Bibb,ABSENTEE,Proposed Statewide Amendment 3,,NON,Yes,77
+Bibb,ALTERNATIVE SCHOOL,Proposed Statewide Amendment 3,,NON,Yes,859
+Bibb,BRENT CITY HALL,Proposed Statewide Amendment 3,,NON,Yes,270
+Bibb,CENTREVILLE ROCK BLDG,Proposed Statewide Amendment 3,,NON,Yes,480
+Bibb,EOLINE FIRE DEPT_,Proposed Statewide Amendment 3,,NON,Yes,386
+Bibb,GREENPOND FIRE DEPT_,Proposed Statewide Amendment 3,,NON,Yes,933
+Bibb,LAWLEY COMM_ CTR_,Proposed Statewide Amendment 3,,NON,Yes,251
+Bibb,NATIONAL GUARD,Proposed Statewide Amendment 3,,NON,Yes,648
+Bibb,PROVISIONAL,Proposed Statewide Amendment 3,,NON,Yes,2
+Bibb,SIX MILE COMM_ CTR_,Proposed Statewide Amendment 3,,NON,Yes,424
+Bibb,ABSENTEE,Proposed Statewide Amendment 3,,NON,No,27
+Bibb,ALTERNATIVE SCHOOL,Proposed Statewide Amendment 3,,NON,No,264
+Bibb,BRENT CITY HALL,Proposed Statewide Amendment 3,,NON,No,278
+Bibb,CENTREVILLE ROCK BLDG,Proposed Statewide Amendment 3,,NON,No,153
+Bibb,EOLINE FIRE DEPT_,Proposed Statewide Amendment 3,,NON,No,79
+Bibb,GREENPOND FIRE DEPT_,Proposed Statewide Amendment 3,,NON,No,221
+Bibb,LAWLEY COMM_ CTR_,Proposed Statewide Amendment 3,,NON,No,47
+Bibb,NATIONAL GUARD,Proposed Statewide Amendment 3,,NON,No,201
+Bibb,PROVISIONAL,Proposed Statewide Amendment 3,,NON,No,5
+Bibb,SIX MILE COMM_ CTR_,Proposed Statewide Amendment 3,,NON,No,133
+Bibb,ABSENTEE,Proposed Statewide Amendment 3,,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,Proposed Statewide Amendment 3,,,Over Votes,0
+Bibb,BRENT CITY HALL,Proposed Statewide Amendment 3,,,Over Votes,0
+Bibb,CENTREVILLE ROCK BLDG,Proposed Statewide Amendment 3,,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,Proposed Statewide Amendment 3,,,Over Votes,2
+Bibb,GREENPOND FIRE DEPT_,Proposed Statewide Amendment 3,,,Over Votes,0
+Bibb,LAWLEY COMM_ CTR_,Proposed Statewide Amendment 3,,,Over Votes,0
+Bibb,NATIONAL GUARD,Proposed Statewide Amendment 3,,,Over Votes,1
+Bibb,PROVISIONAL,Proposed Statewide Amendment 3,,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,Proposed Statewide Amendment 3,,,Over Votes,0
+Bibb,ABSENTEE,Proposed Statewide Amendment 3,,,Under Votes,38
+Bibb,ALTERNATIVE SCHOOL,Proposed Statewide Amendment 3,,,Under Votes,94
+Bibb,BRENT CITY HALL,Proposed Statewide Amendment 3,,,Under Votes,72
+Bibb,CENTREVILLE ROCK BLDG,Proposed Statewide Amendment 3,,,Under Votes,53
+Bibb,EOLINE FIRE DEPT_,Proposed Statewide Amendment 3,,,Under Votes,44
+Bibb,GREENPOND FIRE DEPT_,Proposed Statewide Amendment 3,,,Under Votes,38
+Bibb,LAWLEY COMM_ CTR_,Proposed Statewide Amendment 3,,,Under Votes,20
+Bibb,NATIONAL GUARD,Proposed Statewide Amendment 3,,,Under Votes,66
+Bibb,PROVISIONAL,Proposed Statewide Amendment 3,,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,Proposed Statewide Amendment 3,,,Under Votes,30
+Bibb,ABSENTEE,Proposed Statewide Amendment 4,,NON,Yes,76
+Bibb,ALTERNATIVE SCHOOL,Proposed Statewide Amendment 4,,NON,Yes,829
+Bibb,BRENT CITY HALL,Proposed Statewide Amendment 4,,NON,Yes,254
+Bibb,CENTREVILLE ROCK BLDG,Proposed Statewide Amendment 4,,NON,Yes,472
+Bibb,EOLINE FIRE DEPT_,Proposed Statewide Amendment 4,,NON,Yes,376
+Bibb,GREENPOND FIRE DEPT_,Proposed Statewide Amendment 4,,NON,Yes,917
+Bibb,LAWLEY COMM_ CTR_,Proposed Statewide Amendment 4,,NON,Yes,248
+Bibb,NATIONAL GUARD,Proposed Statewide Amendment 4,,NON,Yes,641
+Bibb,PROVISIONAL,Proposed Statewide Amendment 4,,NON,Yes,2
+Bibb,SIX MILE COMM_ CTR_,Proposed Statewide Amendment 4,,NON,Yes,416
+Bibb,ABSENTEE,Proposed Statewide Amendment 4,,NON,No,27
+Bibb,ALTERNATIVE SCHOOL,Proposed Statewide Amendment 4,,NON,No,297
+Bibb,BRENT CITY HALL,Proposed Statewide Amendment 4,,NON,No,292
+Bibb,CENTREVILLE ROCK BLDG,Proposed Statewide Amendment 4,,NON,No,157
+Bibb,EOLINE FIRE DEPT_,Proposed Statewide Amendment 4,,NON,No,87
+Bibb,GREENPOND FIRE DEPT_,Proposed Statewide Amendment 4,,NON,No,230
+Bibb,LAWLEY COMM_ CTR_,Proposed Statewide Amendment 4,,NON,No,47
+Bibb,NATIONAL GUARD,Proposed Statewide Amendment 4,,NON,No,208
+Bibb,PROVISIONAL,Proposed Statewide Amendment 4,,NON,No,5
+Bibb,SIX MILE COMM_ CTR_,Proposed Statewide Amendment 4,,NON,No,141
+Bibb,ABSENTEE,Proposed Statewide Amendment 4,,,Over Votes,0
+Bibb,ALTERNATIVE SCHOOL,Proposed Statewide Amendment 4,,,Over Votes,0
+Bibb,BRENT CITY HALL,Proposed Statewide Amendment 4,,,Over Votes,0
+Bibb,CENTREVILLE ROCK BLDG,Proposed Statewide Amendment 4,,,Over Votes,0
+Bibb,EOLINE FIRE DEPT_,Proposed Statewide Amendment 4,,,Over Votes,0
+Bibb,GREENPOND FIRE DEPT_,Proposed Statewide Amendment 4,,,Over Votes,0
+Bibb,LAWLEY COMM_ CTR_,Proposed Statewide Amendment 4,,,Over Votes,0
+Bibb,NATIONAL GUARD,Proposed Statewide Amendment 4,,,Over Votes,0
+Bibb,PROVISIONAL,Proposed Statewide Amendment 4,,,Over Votes,0
+Bibb,SIX MILE COMM_ CTR_,Proposed Statewide Amendment 4,,,Over Votes,0
+Bibb,ABSENTEE,Proposed Statewide Amendment 4,,,Under Votes,39
+Bibb,ALTERNATIVE SCHOOL,Proposed Statewide Amendment 4,,,Under Votes,91
+Bibb,BRENT CITY HALL,Proposed Statewide Amendment 4,,,Under Votes,74
+Bibb,CENTREVILLE ROCK BLDG,Proposed Statewide Amendment 4,,,Under Votes,57
+Bibb,EOLINE FIRE DEPT_,Proposed Statewide Amendment 4,,,Under Votes,48
+Bibb,GREENPOND FIRE DEPT_,Proposed Statewide Amendment 4,,,Under Votes,45
+Bibb,LAWLEY COMM_ CTR_,Proposed Statewide Amendment 4,,,Under Votes,23
+Bibb,NATIONAL GUARD,Proposed Statewide Amendment 4,,,Under Votes,67
+Bibb,PROVISIONAL,Proposed Statewide Amendment 4,,,Under Votes,0
+Bibb,SIX MILE COMM_ CTR_,Proposed Statewide Amendment 4,,,Under Votes,30
